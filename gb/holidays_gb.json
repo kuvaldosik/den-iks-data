@@ -1,0 +1,926 @@
+{
+  "schema": 2,
+  "version": 2026122801,
+  "country": "gb",
+  "years": [
+    2026,
+    2027
+  ],
+  "events": [
+    {
+      "id": "gb-new-year",
+      "date": "2026-01-01",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Новый год",
+        "en": "New Year’s Day"
+      },
+      "nonWorking": true,
+      "region": "england-and-wales"
+    },
+    {
+      "id": "gb-good-friday",
+      "date": "2026-04-03",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Страстная пятница",
+        "en": "Good Friday"
+      },
+      "nonWorking": true,
+      "region": "england-and-wales"
+    },
+    {
+      "id": "gb-easter-monday",
+      "date": "2026-04-06",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Пасхальный понедельник",
+        "en": "Easter Monday"
+      },
+      "nonWorking": true,
+      "region": "england-and-wales"
+    },
+    {
+      "id": "gb-early-may",
+      "date": "2026-05-04",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Майский банковский выходной",
+        "en": "Early May bank holiday"
+      },
+      "nonWorking": true,
+      "region": "england-and-wales"
+    },
+    {
+      "id": "gb-spring",
+      "date": "2026-05-25",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Весенний банковский выходной",
+        "en": "Spring bank holiday"
+      },
+      "nonWorking": true,
+      "region": "england-and-wales"
+    },
+    {
+      "id": "gb-summer",
+      "date": "2026-08-31",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Летний банковский выходной",
+        "en": "Summer bank holiday"
+      },
+      "nonWorking": true,
+      "region": "england-and-wales"
+    },
+    {
+      "id": "gb-christmas",
+      "date": "2026-12-25",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Рождество",
+        "en": "Christmas Day"
+      },
+      "nonWorking": true,
+      "region": "england-and-wales"
+    },
+    {
+      "id": "gb-boxing",
+      "date": "2026-12-26",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День подарков",
+        "en": "Boxing Day"
+      },
+      "nonWorking": true,
+      "region": "england-and-wales"
+    },
+    {
+      "id": "gb-boxing-observed",
+      "date": "2026-12-28",
+      "type": "off",
+      "category": "official",
+      "name": {
+        "ru": "Перенос · День подарков",
+        "en": "Observed · Boxing Day"
+      },
+      "nonWorking": true,
+      "region": "england-and-wales",
+      "observedFor": "2026-12-26"
+    },
+    {
+      "id": "gb-new-year",
+      "date": "2027-01-01",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Новый год",
+        "en": "New Year’s Day"
+      },
+      "nonWorking": true,
+      "region": "england-and-wales"
+    },
+    {
+      "id": "gb-good-friday",
+      "date": "2027-03-26",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Страстная пятница",
+        "en": "Good Friday"
+      },
+      "nonWorking": true,
+      "region": "england-and-wales"
+    },
+    {
+      "id": "gb-easter-monday",
+      "date": "2027-03-29",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Пасхальный понедельник",
+        "en": "Easter Monday"
+      },
+      "nonWorking": true,
+      "region": "england-and-wales"
+    },
+    {
+      "id": "gb-early-may",
+      "date": "2027-05-03",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Майский банковский выходной",
+        "en": "Early May bank holiday"
+      },
+      "nonWorking": true,
+      "region": "england-and-wales"
+    },
+    {
+      "id": "gb-spring",
+      "date": "2027-05-31",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Весенний банковский выходной",
+        "en": "Spring bank holiday"
+      },
+      "nonWorking": true,
+      "region": "england-and-wales"
+    },
+    {
+      "id": "gb-summer",
+      "date": "2027-08-30",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Летний банковский выходной",
+        "en": "Summer bank holiday"
+      },
+      "nonWorking": true,
+      "region": "england-and-wales"
+    },
+    {
+      "id": "gb-christmas",
+      "date": "2027-12-25",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Рождество",
+        "en": "Christmas Day"
+      },
+      "nonWorking": true,
+      "region": "england-and-wales"
+    },
+    {
+      "id": "gb-boxing",
+      "date": "2027-12-26",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День подарков",
+        "en": "Boxing Day"
+      },
+      "nonWorking": true,
+      "region": "england-and-wales"
+    },
+    {
+      "id": "gb-christmas-observed",
+      "date": "2027-12-27",
+      "type": "off",
+      "category": "official",
+      "name": {
+        "ru": "Перенос · Рождество",
+        "en": "Observed · Christmas Day"
+      },
+      "nonWorking": true,
+      "region": "england-and-wales",
+      "observedFor": "2027-12-25"
+    },
+    {
+      "id": "gb-boxing-observed",
+      "date": "2027-12-28",
+      "type": "off",
+      "category": "official",
+      "name": {
+        "ru": "Перенос · День подарков",
+        "en": "Observed · Boxing Day"
+      },
+      "nonWorking": true,
+      "region": "england-and-wales",
+      "observedFor": "2027-12-26"
+    },
+    {
+      "id": "gb-new-year",
+      "date": "2026-01-01",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Новый год",
+        "en": "New Year’s Day"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-patrick",
+      "date": "2026-03-17",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День святого Патрика",
+        "en": "St Patrick’s Day"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-good-friday",
+      "date": "2026-04-03",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Страстная пятница",
+        "en": "Good Friday"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-easter-monday",
+      "date": "2026-04-06",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Пасхальный понедельник",
+        "en": "Easter Monday"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-early-may",
+      "date": "2026-05-04",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Майский банковский выходной",
+        "en": "Early May bank holiday"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-spring",
+      "date": "2026-05-25",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Весенний банковский выходной",
+        "en": "Spring bank holiday"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-boyne",
+      "date": "2026-07-12",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Годовщина битвы на реке Бойн",
+        "en": "Battle of the Boyne (Orangemen’s Day)"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-boyne-observed",
+      "date": "2026-07-13",
+      "type": "off",
+      "category": "official",
+      "name": {
+        "ru": "Перенос · Годовщина битвы на реке Бойн",
+        "en": "Observed · Battle of the Boyne (Orangemen’s Day)"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland",
+      "observedFor": "2026-07-12"
+    },
+    {
+      "id": "gb-summer",
+      "date": "2026-08-31",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Летний банковский выходной",
+        "en": "Summer bank holiday"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-christmas",
+      "date": "2026-12-25",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Рождество",
+        "en": "Christmas Day"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-boxing",
+      "date": "2026-12-26",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День подарков",
+        "en": "Boxing Day"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-boxing-observed",
+      "date": "2026-12-28",
+      "type": "off",
+      "category": "official",
+      "name": {
+        "ru": "Перенос · День подарков",
+        "en": "Observed · Boxing Day"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland",
+      "observedFor": "2026-12-26"
+    },
+    {
+      "id": "gb-new-year",
+      "date": "2027-01-01",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Новый год",
+        "en": "New Year’s Day"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-patrick",
+      "date": "2027-03-17",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День святого Патрика",
+        "en": "St Patrick’s Day"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-good-friday",
+      "date": "2027-03-26",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Страстная пятница",
+        "en": "Good Friday"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-easter-monday",
+      "date": "2027-03-29",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Пасхальный понедельник",
+        "en": "Easter Monday"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-early-may",
+      "date": "2027-05-03",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Майский банковский выходной",
+        "en": "Early May bank holiday"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-spring",
+      "date": "2027-05-31",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Весенний банковский выходной",
+        "en": "Spring bank holiday"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-boyne",
+      "date": "2027-07-12",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Годовщина битвы на реке Бойн",
+        "en": "Battle of the Boyne (Orangemen’s Day)"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-summer",
+      "date": "2027-08-30",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Летний банковский выходной",
+        "en": "Summer bank holiday"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-christmas",
+      "date": "2027-12-25",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Рождество",
+        "en": "Christmas Day"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-boxing",
+      "date": "2027-12-26",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День подарков",
+        "en": "Boxing Day"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland"
+    },
+    {
+      "id": "gb-christmas-observed",
+      "date": "2027-12-27",
+      "type": "off",
+      "category": "official",
+      "name": {
+        "ru": "Перенос · Рождество",
+        "en": "Observed · Christmas Day"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland",
+      "observedFor": "2027-12-25"
+    },
+    {
+      "id": "gb-boxing-observed",
+      "date": "2027-12-28",
+      "type": "off",
+      "category": "official",
+      "name": {
+        "ru": "Перенос · День подарков",
+        "en": "Observed · Boxing Day"
+      },
+      "nonWorking": true,
+      "region": "northern-ireland",
+      "observedFor": "2027-12-26"
+    },
+    {
+      "id": "gb-new-year",
+      "date": "2026-01-01",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Новый год",
+        "en": "New Year’s Day"
+      },
+      "nonWorking": true,
+      "region": "scotland"
+    },
+    {
+      "id": "gb-second-january",
+      "date": "2026-01-02",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Второе января",
+        "en": "2nd January"
+      },
+      "nonWorking": true,
+      "region": "scotland"
+    },
+    {
+      "id": "gb-good-friday",
+      "date": "2026-04-03",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Страстная пятница",
+        "en": "Good Friday"
+      },
+      "nonWorking": true,
+      "region": "scotland"
+    },
+    {
+      "id": "gb-early-may",
+      "date": "2026-05-04",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Майский банковский выходной",
+        "en": "Early May bank holiday"
+      },
+      "nonWorking": true,
+      "region": "scotland"
+    },
+    {
+      "id": "gb-spring",
+      "date": "2026-05-25",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Весенний банковский выходной",
+        "en": "Spring bank holiday"
+      },
+      "nonWorking": true,
+      "region": "scotland"
+    },
+    {
+      "id": "gb-world-cup-2026",
+      "date": "2026-06-15",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Выходной в честь чемпионата мира по футболу",
+        "en": "World Cup bank holiday"
+      },
+      "nonWorking": true,
+      "region": "scotland"
+    },
+    {
+      "id": "gb-summer",
+      "date": "2026-08-03",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Летний банковский выходной",
+        "en": "Summer bank holiday"
+      },
+      "nonWorking": true,
+      "region": "scotland"
+    },
+    {
+      "id": "gb-andrew",
+      "date": "2026-11-30",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День святого Андрея",
+        "en": "St Andrew’s Day"
+      },
+      "nonWorking": true,
+      "region": "scotland"
+    },
+    {
+      "id": "gb-christmas",
+      "date": "2026-12-25",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Рождество",
+        "en": "Christmas Day"
+      },
+      "nonWorking": true,
+      "region": "scotland"
+    },
+    {
+      "id": "gb-boxing",
+      "date": "2026-12-26",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День подарков",
+        "en": "Boxing Day"
+      },
+      "nonWorking": true,
+      "region": "scotland"
+    },
+    {
+      "id": "gb-boxing-observed",
+      "date": "2026-12-28",
+      "type": "off",
+      "category": "official",
+      "name": {
+        "ru": "Перенос · День подарков",
+        "en": "Observed · Boxing Day"
+      },
+      "nonWorking": true,
+      "region": "scotland",
+      "observedFor": "2026-12-26"
+    },
+    {
+      "id": "gb-new-year",
+      "date": "2027-01-01",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Новый год",
+        "en": "New Year’s Day"
+      },
+      "nonWorking": true,
+      "region": "scotland"
+    },
+    {
+      "id": "gb-second-january",
+      "date": "2027-01-02",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Второе января",
+        "en": "2nd January"
+      },
+      "nonWorking": true,
+      "region": "scotland"
+    },
+    {
+      "id": "gb-second-january-observed",
+      "date": "2027-01-04",
+      "type": "off",
+      "category": "official",
+      "name": {
+        "ru": "Перенос · Второе января",
+        "en": "Observed · 2nd January"
+      },
+      "nonWorking": true,
+      "region": "scotland",
+      "observedFor": "2027-01-02"
+    },
+    {
+      "id": "gb-good-friday",
+      "date": "2027-03-26",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Страстная пятница",
+        "en": "Good Friday"
+      },
+      "nonWorking": true,
+      "region": "scotland"
+    },
+    {
+      "id": "gb-early-may",
+      "date": "2027-05-03",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Майский банковский выходной",
+        "en": "Early May bank holiday"
+      },
+      "nonWorking": true,
+      "region": "scotland"
+    },
+    {
+      "id": "gb-spring",
+      "date": "2027-05-31",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Весенний банковский выходной",
+        "en": "Spring bank holiday"
+      },
+      "nonWorking": true,
+      "region": "scotland"
+    },
+    {
+      "id": "gb-summer",
+      "date": "2027-08-02",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Летний банковский выходной",
+        "en": "Summer bank holiday"
+      },
+      "nonWorking": true,
+      "region": "scotland"
+    },
+    {
+      "id": "gb-andrew",
+      "date": "2027-11-30",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День святого Андрея",
+        "en": "St Andrew’s Day"
+      },
+      "nonWorking": true,
+      "region": "scotland"
+    },
+    {
+      "id": "gb-christmas",
+      "date": "2027-12-25",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Рождество",
+        "en": "Christmas Day"
+      },
+      "nonWorking": true,
+      "region": "scotland"
+    },
+    {
+      "id": "gb-boxing",
+      "date": "2027-12-26",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День подарков",
+        "en": "Boxing Day"
+      },
+      "nonWorking": true,
+      "region": "scotland"
+    },
+    {
+      "id": "gb-christmas-observed",
+      "date": "2027-12-27",
+      "type": "off",
+      "category": "official",
+      "name": {
+        "ru": "Перенос · Рождество",
+        "en": "Observed · Christmas Day"
+      },
+      "nonWorking": true,
+      "region": "scotland",
+      "observedFor": "2027-12-25"
+    },
+    {
+      "id": "gb-boxing-observed",
+      "date": "2027-12-28",
+      "type": "off",
+      "category": "official",
+      "name": {
+        "ru": "Перенос · День подарков",
+        "en": "Observed · Boxing Day"
+      },
+      "nonWorking": true,
+      "region": "scotland",
+      "observedFor": "2027-12-26"
+    }
+  ],
+  "observances": [
+    {
+      "id": "gb-holocaust",
+      "date": "2026-01-27",
+      "type": "observance",
+      "category": "memorial",
+      "name": {
+        "ru": "Международный день памяти жертв Холокоста",
+        "en": "International Holocaust Remembrance Day"
+      },
+      "nonWorking": false
+    },
+    {
+      "id": "gb-nurses",
+      "date": "2026-05-12",
+      "type": "observance",
+      "category": "professional",
+      "name": {
+        "ru": "Международный день медицинской сестры",
+        "en": "International Nurses Day"
+      },
+      "nonWorking": false
+    },
+    {
+      "id": "gb-teachers",
+      "date": "2026-10-05",
+      "type": "observance",
+      "category": "professional",
+      "name": {
+        "ru": "Всемирный день учителя",
+        "en": "World Teachers’ Day"
+      },
+      "nonWorking": false
+    },
+    {
+      "id": "gb-bonfire",
+      "date": "2026-11-05",
+      "type": "observance",
+      "category": "cultural",
+      "name": {
+        "ru": "Ночь Гая Фокса",
+        "en": "Bonfire Night"
+      },
+      "nonWorking": false
+    },
+    {
+      "id": "gb-armistice",
+      "date": "2026-11-11",
+      "type": "observance",
+      "category": "memorial",
+      "name": {
+        "ru": "День перемирия",
+        "en": "Armistice Day"
+      },
+      "nonWorking": false
+    },
+    {
+      "id": "gb-holocaust",
+      "date": "2027-01-27",
+      "type": "observance",
+      "category": "memorial",
+      "name": {
+        "ru": "Международный день памяти жертв Холокоста",
+        "en": "International Holocaust Remembrance Day"
+      },
+      "nonWorking": false
+    },
+    {
+      "id": "gb-nurses",
+      "date": "2027-05-12",
+      "type": "observance",
+      "category": "professional",
+      "name": {
+        "ru": "Международный день медицинской сестры",
+        "en": "International Nurses Day"
+      },
+      "nonWorking": false
+    },
+    {
+      "id": "gb-teachers",
+      "date": "2027-10-05",
+      "type": "observance",
+      "category": "professional",
+      "name": {
+        "ru": "Всемирный день учителя",
+        "en": "World Teachers’ Day"
+      },
+      "nonWorking": false
+    },
+    {
+      "id": "gb-bonfire",
+      "date": "2027-11-05",
+      "type": "observance",
+      "category": "cultural",
+      "name": {
+        "ru": "Ночь Гая Фокса",
+        "en": "Bonfire Night"
+      },
+      "nonWorking": false
+    },
+    {
+      "id": "gb-armistice",
+      "date": "2027-11-11",
+      "type": "observance",
+      "category": "memorial",
+      "name": {
+        "ru": "День перемирия",
+        "en": "Armistice Day"
+      },
+      "nonWorking": false
+    }
+  ]
+}

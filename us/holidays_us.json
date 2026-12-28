@@ -1,0 +1,425 @@
+{
+  "schema": 2,
+  "version": 2026122801,
+  "country": "us",
+  "years": [
+    2026,
+    2027
+  ],
+  "events": [
+    {
+      "id": "us-new-year",
+      "date": "2026-01-01",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Новый год",
+        "en": "New Year’s Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-mlk",
+      "date": "2026-01-19",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День Мартина Лютера Кинга",
+        "en": "Martin Luther King Jr. Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-washington",
+      "date": "2026-02-16",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День рождения Вашингтона",
+        "en": "Washington’s Birthday"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-memorial",
+      "date": "2026-05-25",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День памяти",
+        "en": "Memorial Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-juneteenth",
+      "date": "2026-06-19",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День освобождения от рабства",
+        "en": "Juneteenth National Independence Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-independence-observed",
+      "date": "2026-07-03",
+      "type": "off",
+      "category": "official",
+      "name": {
+        "ru": "Перенос · День независимости",
+        "en": "Observed · Independence Day"
+      },
+      "nonWorking": true,
+      "observedFor": "2026-07-04"
+    },
+    {
+      "id": "us-independence",
+      "date": "2026-07-04",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День независимости",
+        "en": "Independence Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-labor",
+      "date": "2026-09-07",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День труда",
+        "en": "Labor Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-columbus",
+      "date": "2026-10-12",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День Колумба",
+        "en": "Columbus Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-veterans",
+      "date": "2026-11-11",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День ветеранов",
+        "en": "Veterans Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-thanksgiving",
+      "date": "2026-11-26",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День благодарения",
+        "en": "Thanksgiving Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-christmas",
+      "date": "2026-12-25",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Рождество",
+        "en": "Christmas Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-new-year",
+      "date": "2027-01-01",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Новый год",
+        "en": "New Year’s Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-mlk",
+      "date": "2027-01-18",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День Мартина Лютера Кинга",
+        "en": "Martin Luther King Jr. Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-washington",
+      "date": "2027-02-15",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День рождения Вашингтона",
+        "en": "Washington’s Birthday"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-memorial",
+      "date": "2027-05-31",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День памяти",
+        "en": "Memorial Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-juneteenth-observed",
+      "date": "2027-06-18",
+      "type": "off",
+      "category": "official",
+      "name": {
+        "ru": "Перенос · День освобождения от рабства",
+        "en": "Observed · Juneteenth National Independence Day"
+      },
+      "nonWorking": true,
+      "observedFor": "2027-06-19"
+    },
+    {
+      "id": "us-juneteenth",
+      "date": "2027-06-19",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День освобождения от рабства",
+        "en": "Juneteenth National Independence Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-independence",
+      "date": "2027-07-04",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День независимости",
+        "en": "Independence Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-independence-observed",
+      "date": "2027-07-05",
+      "type": "off",
+      "category": "official",
+      "name": {
+        "ru": "Перенос · День независимости",
+        "en": "Observed · Independence Day"
+      },
+      "nonWorking": true,
+      "observedFor": "2027-07-04"
+    },
+    {
+      "id": "us-labor",
+      "date": "2027-09-06",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День труда",
+        "en": "Labor Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-columbus",
+      "date": "2027-10-11",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День Колумба",
+        "en": "Columbus Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-veterans",
+      "date": "2027-11-11",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День ветеранов",
+        "en": "Veterans Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-thanksgiving",
+      "date": "2027-11-25",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "День благодарения",
+        "en": "Thanksgiving Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-christmas-observed",
+      "date": "2027-12-24",
+      "type": "off",
+      "category": "official",
+      "name": {
+        "ru": "Перенос · Рождество",
+        "en": "Observed · Christmas Day"
+      },
+      "nonWorking": true,
+      "observedFor": "2027-12-25"
+    },
+    {
+      "id": "us-christmas",
+      "date": "2027-12-25",
+      "type": "holiday",
+      "category": "official",
+      "name": {
+        "ru": "Рождество",
+        "en": "Christmas Day"
+      },
+      "nonWorking": true
+    },
+    {
+      "id": "us-new-year-observed",
+      "date": "2027-12-31",
+      "type": "off",
+      "category": "official",
+      "name": {
+        "ru": "Перенос · Новый год",
+        "en": "Observed · New Year’s Day"
+      },
+      "nonWorking": true,
+      "observedFor": "2028-01-01"
+    }
+  ],
+  "observances": [
+    {
+      "id": "us-holocaust",
+      "date": "2026-01-27",
+      "type": "observance",
+      "category": "memorial",
+      "name": {
+        "ru": "Международный день памяти жертв Холокоста",
+        "en": "International Holocaust Remembrance Day"
+      },
+      "nonWorking": false
+    },
+    {
+      "id": "us-nurses",
+      "date": "2026-05-12",
+      "type": "observance",
+      "category": "professional",
+      "name": {
+        "ru": "Международный день медицинской сестры",
+        "en": "International Nurses Day"
+      },
+      "nonWorking": false
+    },
+    {
+      "id": "us-patriot",
+      "date": "2026-09-11",
+      "type": "observance",
+      "category": "memorial",
+      "name": {
+        "ru": "День патриота",
+        "en": "Patriot Day"
+      },
+      "nonWorking": false
+    },
+    {
+      "id": "us-teachers",
+      "date": "2026-10-05",
+      "type": "observance",
+      "category": "professional",
+      "name": {
+        "ru": "Всемирный день учителя",
+        "en": "World Teachers’ Day"
+      },
+      "nonWorking": false
+    },
+    {
+      "id": "us-halloween",
+      "date": "2026-10-31",
+      "type": "observance",
+      "category": "cultural",
+      "name": {
+        "ru": "Хэллоуин",
+        "en": "Halloween"
+      },
+      "nonWorking": false
+    },
+    {
+      "id": "us-holocaust",
+      "date": "2027-01-27",
+      "type": "observance",
+      "category": "memorial",
+      "name": {
+        "ru": "Международный день памяти жертв Холокоста",
+        "en": "International Holocaust Remembrance Day"
+      },
+      "nonWorking": false
+    },
+    {
+      "id": "us-nurses",
+      "date": "2027-05-12",
+      "type": "observance",
+      "category": "professional",
+      "name": {
+        "ru": "Международный день медицинской сестры",
+        "en": "International Nurses Day"
+      },
+      "nonWorking": false
+    },
+    {
+      "id": "us-patriot",
+      "date": "2027-09-11",
+      "type": "observance",
+      "category": "memorial",
+      "name": {
+        "ru": "День патриота",
+        "en": "Patriot Day"
+      },
+      "nonWorking": false
+    },
+    {
+      "id": "us-teachers",
+      "date": "2027-10-05",
+      "type": "observance",
+      "category": "professional",
+      "name": {
+        "ru": "Всемирный день учителя",
+        "en": "World Teachers’ Day"
+      },
+      "nonWorking": false
+    },
+    {
+      "id": "us-halloween",
+      "date": "2027-10-31",
+      "type": "observance",
+      "category": "cultural",
+      "name": {
+        "ru": "Хэллоуин",
+        "en": "Halloween"
+      },
+      "nonWorking": false
+    }
+  ]
+}
