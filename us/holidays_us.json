@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "version": 2026122802,
+  "version": 2026122901,
   "country": "us",
   "years": [
     2026,
@@ -24,7 +24,8 @@
       "texts": [
         "В полночь на Таймс-сквер тысячи людей следят за спуском светящегося шара. Утром зрителей у настенного календаря куда меньше, зато вопрос серьёзнее. С чего начать?",
         "Первая запись в новом ежедневнике может стать маленьким подарком себе. Выберите ничем не примечательный вторник и договоритесь пообедать с тем, по кому соскучились."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-mlk",
@@ -41,7 +42,8 @@
       ],
       "texts": [
         "В День Мартина Лютера Кинга многие американцы становятся волонтёрами. Утро за разбором продуктов для нуждающихся порой знакомит с соседями, которые годами жили через дорогу."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-washington",
@@ -58,7 +60,8 @@
       ],
       "texts": [
         "На февральских витринах в США пишут «День президентов», а в федеральном календаре стоит «День рождения Вашингтона». Забавно, что третий понедельник февраля никогда не выпадает на 22-е, когда он родился."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-memorial",
@@ -75,7 +78,8 @@
       ],
       "texts": [
         "В последний понедельник мая на военных кладбищах США у надгробий появляются маленькие флаги. В этот день вспоминают тех, кто погиб во время службы."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-juneteenth",
@@ -92,7 +96,8 @@
       ],
       "texts": [
         "Название Juneteenth соединяет два английских слова — июнь и девятнадцатое. В этот день в 1865 году в Галвестоне, штат Техас, объявили об освобождении порабощённых людей. Переезжая, семьи увозили с собой и традицию отмечать эту дату."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-independence-observed",
@@ -110,7 +115,8 @@
       ],
       "texts": [
         "Праздник выпал на выходной (04.07.2026). Сегодня перенесённый выходной для федеральных служащих с пятидневной рабочей неделей.\n\nПервый залп салюта — и все на пикнике одновременно поднимают головы. Четвёртого июля в США отмечают принятие Декларации независимости в 1776 году."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-independence",
@@ -127,7 +133,8 @@
       ],
       "texts": [
         "Первый залп салюта — и все на пикнике одновременно поднимают головы. Четвёртого июля в США отмечают принятие Декларации независимости в 1776 году."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-labor",
@@ -144,7 +151,8 @@
       ],
       "texts": [
         "Сентябрьскими длинными выходными американцы во многом обязаны поколениям людей, боровшихся за лучшие условия труда. А для многих семей это ещё и последний шанс перед осенью привезти с пляжа полный багажник песка."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-columbus",
@@ -161,7 +169,8 @@
       ],
       "texts": [
         "В федеральном календаре США второй понедельник октября — День Колумба. Во многих городах в этот же день отмечают День коренных народов и рассказывают, кто жил на этих землях задолго до появления города."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-veterans",
@@ -178,7 +187,8 @@
       ],
       "texts": [
         "11 ноября в США чествуют ветеранов вооружённых сил. Дата связана с перемирием 1918 года, когда на Западном фронте Первой мировой прекратились боевые действия."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-thanksgiving",
@@ -197,7 +207,8 @@
       "texts": [
         "День благодарения приходится на четвёртый четверг ноября. Главный семейный спор за столом — похожа ли начинка для индейки на бабушкину. Рецепт, конечно, никто так и не записал.",
         "В некоторых семьях за праздничным столом по очереди говорят, за что благодарны. А если тот самый человек сидит рядом, можно сказать ему спасибо ещё до того, как принесут пирог."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-christmas",
@@ -216,7 +227,8 @@
       "texts": [
         "На одном крыльце гирлянда, в соседнем окне картонная звезда, через дорогу целое стадо надувных оленей. В Рождество обычная прогулка по кварталу превращается в экскурсию.",
         "Под ёлкой обычно лежит один свёрток с огромным количеством скотча и неровной подписью от руки. Именно его взрослые потом хранят дольше всех."
-      ]
+      ],
+      "classification": "religious"
     },
     {
       "id": "us-new-year",
@@ -235,7 +247,8 @@
       "texts": [
         "В полночь на Таймс-сквер тысячи людей следят за спуском светящегося шара. Утром зрителей у настенного календаря куда меньше, зато вопрос серьёзнее. С чего начать?",
         "Первая запись в новом ежедневнике может стать маленьким подарком себе. Выберите ничем не примечательный вторник и договоритесь пообедать с тем, по кому соскучились."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-mlk",
@@ -252,7 +265,8 @@
       ],
       "texts": [
         "В День Мартина Лютера Кинга многие американцы становятся волонтёрами. Утро за разбором продуктов для нуждающихся порой знакомит с соседями, которые годами жили через дорогу."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-washington",
@@ -269,7 +283,8 @@
       ],
       "texts": [
         "На февральских витринах в США пишут «День президентов», а в федеральном календаре стоит «День рождения Вашингтона». Забавно, что третий понедельник февраля никогда не выпадает на 22-е, когда он родился."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-memorial",
@@ -286,7 +301,8 @@
       ],
       "texts": [
         "В последний понедельник мая на военных кладбищах США у надгробий появляются маленькие флаги. В этот день вспоминают тех, кто погиб во время службы."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-juneteenth-observed",
@@ -304,7 +320,8 @@
       ],
       "texts": [
         "Праздник выпал на выходной (19.06.2027). Сегодня перенесённый выходной для федеральных служащих с пятидневной рабочей неделей.\n\nНазвание Juneteenth соединяет два английских слова — июнь и девятнадцатое. В этот день в 1865 году в Галвестоне, штат Техас, объявили об освобождении порабощённых людей. Переезжая, семьи увозили с собой и традицию отмечать эту дату."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-juneteenth",
@@ -321,7 +338,8 @@
       ],
       "texts": [
         "Название Juneteenth соединяет два английских слова — июнь и девятнадцатое. В этот день в 1865 году в Галвестоне, штат Техас, объявили об освобождении порабощённых людей. Переезжая, семьи увозили с собой и традицию отмечать эту дату."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-independence",
@@ -338,7 +356,8 @@
       ],
       "texts": [
         "Первый залп салюта — и все на пикнике одновременно поднимают головы. Четвёртого июля в США отмечают принятие Декларации независимости в 1776 году."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-independence-observed",
@@ -356,7 +375,8 @@
       ],
       "texts": [
         "Праздник выпал на выходной (04.07.2027). Сегодня перенесённый выходной для федеральных служащих с пятидневной рабочей неделей.\n\nПервый залп салюта — и все на пикнике одновременно поднимают головы. Четвёртого июля в США отмечают принятие Декларации независимости в 1776 году."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-labor",
@@ -373,7 +393,8 @@
       ],
       "texts": [
         "Сентябрьскими длинными выходными американцы во многом обязаны поколениям людей, боровшихся за лучшие условия труда. А для многих семей это ещё и последний шанс перед осенью привезти с пляжа полный багажник песка."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-columbus",
@@ -390,7 +411,8 @@
       ],
       "texts": [
         "В федеральном календаре США второй понедельник октября — День Колумба. Во многих городах в этот же день отмечают День коренных народов и рассказывают, кто жил на этих землях задолго до появления города."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-veterans",
@@ -407,7 +429,8 @@
       ],
       "texts": [
         "11 ноября в США чествуют ветеранов вооружённых сил. Дата связана с перемирием 1918 года, когда на Западном фронте Первой мировой прекратились боевые действия."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-thanksgiving",
@@ -426,7 +449,8 @@
       "texts": [
         "День благодарения приходится на четвёртый четверг ноября. Главный семейный спор за столом — похожа ли начинка для индейки на бабушкину. Рецепт, конечно, никто так и не записал.",
         "В некоторых семьях за праздничным столом по очереди говорят, за что благодарны. А если тот самый человек сидит рядом, можно сказать ему спасибо ещё до того, как принесут пирог."
-      ]
+      ],
+      "classification": "national"
     },
     {
       "id": "us-christmas-observed",
@@ -444,7 +468,8 @@
       ],
       "texts": [
         "Праздник выпал на выходной (25.12.2027). Сегодня перенесённый выходной для федеральных служащих с пятидневной рабочей неделей.\n\nНа одном крыльце гирлянда, в соседнем окне картонная звезда, через дорогу целое стадо надувных оленей. В Рождество обычная прогулка по кварталу превращается в экскурсию."
-      ]
+      ],
+      "classification": "religious"
     },
     {
       "id": "us-christmas",
@@ -463,7 +488,8 @@
       "texts": [
         "На одном крыльце гирлянда, в соседнем окне картонная звезда, через дорогу целое стадо надувных оленей. В Рождество обычная прогулка по кварталу превращается в экскурсию.",
         "Под ёлкой обычно лежит один свёрток с огромным количеством скотча и неровной подписью от руки. Именно его взрослые потом хранят дольше всех."
-      ]
+      ],
+      "classification": "religious"
     },
     {
       "id": "us-new-year-observed",
@@ -481,10 +507,47 @@
       ],
       "texts": [
         "Праздник выпал на выходной (01.01.2028). Сегодня перенесённый выходной для федеральных служащих с пятидневной рабочей неделей.\n\nВ полночь на Таймс-сквер тысячи людей следят за спуском светящегося шара. Утром зрителей у настенного календаря куда меньше, зато вопрос серьёзнее. С чего начать?"
-      ]
+      ],
+      "classification": "national"
     }
   ],
   "observances": [
+    {
+      "id": "us-epiphany",
+      "date": "2026-01-06",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Богоявление",
+        "en": "Epiphany"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "In many Western Christian homes, the three travelers in the Nativity scene finally reach the manger today, after a long journey across the mantelpiece."
+      ],
+      "texts": [
+        "В западной христианской традиции сегодня вспоминают путь волхвов. В некоторых домах фигурки трёх путешественников только теперь добираются до рождественских яслей."
+      ]
+    },
+    {
+      "id": "us-education",
+      "date": "2026-01-24",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день образования",
+        "en": "International Day of Education"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Who taught you something you still use every week? Perhaps it was a teacher with a map, a friend with a sewing kit or a child with one more question."
+      ],
+      "texts": [
+        "Какой урок запомнился вам за пределами школы? Кто-то научил нас читать карту, кто-то — зашивать прореху, а кто-то — задавать ещё один вопрос."
+      ]
+    },
     {
       "id": "us-holocaust",
       "date": "2026-01-27",
@@ -500,6 +563,637 @@
       ],
       "texts": [
         "27 января 1945 года был освобождён лагерь Аушвиц-Биркенау. В воспоминаниях выживших за именами вновь проступают детали жизни — улица детства, голос отца или матери."
+      ],
+      "classification": "memorial"
+    },
+    {
+      "id": "us-groundhog",
+      "date": "2026-02-02",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "cultural",
+      "name": {
+        "ru": "День сурка",
+        "en": "Groundhog Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "In Pennsylvania people get up before dawn for a groundhog’s forecast. Tradition gives winter six more weeks if he sees his shadow. Perhaps keep that scarf handy."
+      ],
+      "texts": [
+        "В Пенсильвании ради прогноза весны встают ещё затемно. Если сурок заметит свою тень, по традиции зима задержится ещё на шесть недель. А шарф пока лучше оставить под рукой."
+      ]
+    },
+    {
+      "id": "us-women-science",
+      "date": "2026-02-11",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Международный день женщин и девочек в науке",
+        "en": "International Day of Women and Girls in Science"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A kitchen table can be a first laboratory. It helps to have someone nearby who hears a girl ask “Why?” and replies, “Let’s find out together.”"
+      ],
+      "texts": [
+        "У первой лаборатории может быть очень знакомый адрес — кухонный стол. Особенно хорошо, когда рядом есть человек, который в ответ на «почему?» предлагает вместе проверить."
+      ]
+    },
+    {
+      "id": "us-radio",
+      "date": "2026-02-13",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день радио",
+        "en": "World Radio Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "On a long drive through unfamiliar streets, finding a favorite radio show can feel like picking up an old friend for the rest of the journey."
+      ],
+      "texts": [
+        "За рулём в незнакомом городе иногда достаточно поймать любимую передачу. Пара знакомых голосов — и кажется, что в дороге ты уже не один."
+      ]
+    },
+    {
+      "id": "us-valentine",
+      "date": "2026-02-14",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "family",
+      "name": {
+        "ru": "День святого Валентина",
+        "en": "Valentine’s Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A love note can start with “Remember when…”. One small adventure in the rain under a shared umbrella might say more than a whole page of poetry."
+      ],
+      "texts": [
+        "Любовная записка вполне может начинаться со слов «Я помню». Например, как вы промокли под дождём и до самого дома смеялись под одним зонтом."
+      ]
+    },
+    {
+      "id": "us-lunar-new-year",
+      "date": "2026-02-17",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "cultural",
+      "name": {
+        "ru": "Лунный Новый год",
+        "en": "Lunar New Year"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Some families fold dumplings, others make rice cakes. At a reunion dinner, the most welcome sight may be the person who traveled furthest to be there."
+      ],
+      "texts": [
+        "В разных семьях к этому дню лепят пельмени, готовят рисовые пирожки или накрывают длинный стол. За ним стараются оставить место и для тех, кто приехал издалека."
+      ]
+    },
+    {
+      "id": "us-mardi-gras",
+      "date": "2026-02-17",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "cultural",
+      "name": {
+        "ru": "Марди Гра",
+        "en": "Mardi Gras"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "In New Orleans, months of sewing and float building lead up to Fat Tuesday. Some families have watched the parades from the same street corner for generations."
+      ],
+      "texts": [
+        "В Новом Орлеане к этому вторнику месяцами шьют костюмы и мастерят платформы для парада. Знакомые встречаются на любимом углу улицы, иногда из года в год."
+      ]
+    },
+    {
+      "id": "us-ash-wednesday",
+      "date": "2026-02-18",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Пепельная среда",
+        "en": "Ash Wednesday"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "For many Christians, Lent begins with a small cross of ashes. Some choose a quiet daily practice for these weeks, such as making time to visit a neighbor."
+      ],
+      "texts": [
+        "С Пепельной среды у многих христиан начинается Великий пост. Кто-то решает почаще навещать близких, а кто-то оставляет в распорядке дня время для тишины."
+      ]
+    },
+    {
+      "id": "us-ramadan",
+      "date": "2026-02-18",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Начало Рамадана",
+        "en": "Start of Ramadan"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "The first fast begins with a meal before dawn. By evening several generations may gather for iftar. The start of Ramadan can vary by community."
+      ],
+      "texts": [
+        "Первый день поста начинается с трапезы до рассвета. Вечером за ифтаром часто встречаются сразу несколько поколений. Дата может отличаться в разных общинах."
+      ]
+    },
+    {
+      "id": "us-language",
+      "date": "2026-02-21",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день родного языка",
+        "en": "International Mother Language Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Most families have a word you won’t find in a dictionary. Ask someone how it started. A small nickname can have quite a family history behind it."
+      ],
+      "texts": [
+        "У каждой семьи есть слова, которых нет ни в одном словаре. Спросите у родных, как они появились. За коротким прозвищем иногда прячется целая история."
+      ]
+    },
+    {
+      "id": "us-purim",
+      "date": "2026-03-03",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Пурим",
+        "en": "Purim"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "On Purim, the story of Esther is read aloud and friends exchange gifts of food. A little basket might hold triangular pastries filled with poppy seeds or fruit."
+      ],
+      "texts": [
+        "На Пурим читают свиток Эстер и обмениваются угощениями. В небольшой корзинке, которую приносят друзьям, часто лежит треугольное печенье с любимой начинкой."
+      ]
+    },
+    {
+      "id": "us-engineering",
+      "date": "2026-03-04",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Всемирный день инженерии",
+        "en": "World Engineering Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A low bus floor, a gentle ramp, an elevator that runs quietly. Somewhere an engineer spent a long time thinking about the few minutes it takes you to get home."
+      ],
+      "texts": [
+        "Низкий пол автобуса, удобный пандус, тихий лифт. За каждой из этих привычных вещей стоит человек, которому было важно, как мы доберёмся домой."
+      ]
+    },
+    {
+      "id": "us-women",
+      "date": "2026-03-08",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный женский день",
+        "en": "International Women’s Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Many paths we take for granted began with a woman taking a first step. Tell someone just setting out about a woman who opened a door for you."
+      ],
+      "texts": [
+        "За многими привычными сегодня возможностями стоит чей-то первый смелый шаг. Расскажите девочке, которая выбирает свой путь, о женщине, открывшей дорогу для вас."
+      ]
+    },
+    {
+      "id": "us-patrick",
+      "date": "2026-03-17",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "cultural",
+      "name": {
+        "ru": "День святого Патрика",
+        "en": "St. Patrick’s Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Behind the green ribbons and the sound of pipes, many Irish American families have a story of a journey across the Atlantic. Today is a good time to ask how it began."
+      ],
+      "texts": [
+        "За зелёными лентами и звуками волынок у многих американских семей стоит история переезда через океан. Хороший день, чтобы расспросить старших, с чего она началась."
+      ]
+    },
+    {
+      "id": "us-fitr",
+      "date": "2026-03-20",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Ураза-байрам",
+        "en": "Eid al-Fitr"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "After a month of fasting, families gather for a festive breakfast. Children open gifts and neighbors exchange sweets. The date may vary with local moon sightings."
+      ],
+      "texts": [
+        "После месяца поста за столом снова собираются на праздничный завтрак. Детям дарят подарки, соседям несут сладости. Местная община может отметить праздник в другой день."
+      ]
+    },
+    {
+      "id": "us-happiness",
+      "date": "2026-03-20",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день счастья",
+        "en": "International Day of Happiness"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "What made you smile today? If someone had a hand in it, tell them. That way a small happy moment gets to happen twice."
+      ],
+      "texts": [
+        "Вспомните, что сегодня заставило вас улыбнуться. Если это был чей-то поступок, расскажите об этом человеку. У хорошего момента появится продолжение."
+      ]
+    },
+    {
+      "id": "us-poetry",
+      "date": "2026-03-21",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день поэзии",
+        "en": "World Poetry Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A line of poetry can come back intact after years away. Try saying it out loud. Someone nearby might just remember the next one."
+      ],
+      "texts": [
+        "У стихов есть удивительное свойство возвращаться целыми строчками спустя много лет. Прочитайте одну вслух. Вдруг рядом кто-то помнит следующую?"
+      ]
+    },
+    {
+      "id": "us-water",
+      "date": "2026-03-22",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день водных ресурсов",
+        "en": "World Water Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Where did the water in your glass begin its journey? Tracing a river, reservoir or well on a map can teach you a surprising amount about the place you call home."
+      ],
+      "texts": [
+        "Откуда пришла вода в ваш стакан — из реки, озера или глубокой скважины? Если проследить её путь на карте, можно неожиданно много узнать о родном городе."
+      ]
+    },
+    {
+      "id": "us-weather",
+      "date": "2026-03-23",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Всемирный метеорологический день",
+        "en": "World Meteorological Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Behind that tiny cloud on your phone are weather stations, satellites and people who read the signs. Sometimes they save the family picnic before breakfast."
+      ],
+      "texts": [
+        "За маленькой картинкой облака в телефоне стоят метеостанции, спутники и люди, которые читают их показания. Благодаря им пикник иногда удаётся спасти ещё за завтраком."
+      ]
+    },
+    {
+      "id": "us-palm-sunday",
+      "date": "2026-03-29",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Пальмовое воскресенье",
+        "en": "Palm Sunday"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Palm leaves are handed out in many churches to remember Jesus entering Jerusalem. A few careful folds turn a long green strip into a cross to keep at home."
+      ],
+      "texts": [
+        "В память о встрече Христа в Иерусалиме в храмах раздают пальмовые ветви. Из узких листьев можно сложить маленький крест и бережно хранить его весь год."
+      ]
+    },
+    {
+      "id": "us-doctors",
+      "date": "2026-03-30",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "День врача в США",
+        "en": "National Doctors’ Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "“I feel so much better” might be the best news a doctor hears all day. If someone helped you get back to the things you love, a little update may mean a great deal."
+      ],
+      "texts": [
+        "«Мне уже гораздо лучше» — возможно, самые приятные слова, которые врач услышит за день. Если вам когда-то помогли вернуться к привычной жизни, расскажите, как у вас теперь дела."
+      ]
+    },
+    {
+      "id": "us-april-fools",
+      "date": "2026-04-01",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "cultural",
+      "name": {
+        "ru": "День смеха",
+        "en": "April Fools’ Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Give the milk carton a pair of paper eyes and a very serious expression. A good prank leaves the person opening the fridge laughing too."
+      ],
+      "texts": [
+        "Приклейте бумажные глазки ко всему, что стоит в холодильнике. У хорошей шутки есть верная примета — первым смеётся тот, кого разыграли."
+      ]
+    },
+    {
+      "id": "us-passover",
+      "date": "2026-04-02",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Песах",
+        "en": "Passover"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Passover begins at sunset the evening before. At the Seder, children’s questions help the whole table tell the story of the Exodus from Egypt."
+      ],
+      "texts": [
+        "Первый день Песаха начинается накануне с заходом солнца. За седером младшие задают вопросы, а старшие рассказывают историю исхода из Египта."
+      ]
+    },
+    {
+      "id": "us-good-friday",
+      "date": "2026-04-03",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Страстная пятница",
+        "en": "Good Friday"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "On the Friday before Easter, Christians remember the crucifixion of Jesus. In many churches, familiar hymns and readings are interspersed with long stretches of silence."
+      ],
+      "texts": [
+        "В пятницу перед Пасхой христиане вспоминают распятие Иисуса. Во многих храмах в этот день звучат старинные песнопения, а между чтениями надолго наступает тишина."
+      ]
+    },
+    {
+      "id": "us-easter",
+      "date": "2026-04-05",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Пасха",
+        "en": "Easter Sunday"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Easter morning might begin with a sunrise service or small footsteps in the garden. Whoever hid the chocolate eggs last night is probably giving clues by now."
+      ],
+      "texts": [
+        "Пасхальное утро может начаться с рассветной службы или с тихих шагов в саду. Вчера кто-то очень старался спрятать шоколадные яйца, а сегодня подсказывает, где искать."
+      ]
+    },
+    {
+      "id": "us-health",
+      "date": "2026-04-07",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день здоровья",
+        "en": "World Health Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Sometimes looking after yourself starts with a little space in the calendar. Set aside half an hour for a walk with a friend you’ve been meaning to see."
+      ],
+      "texts": [
+        "Иногда забота о себе начинается с места в расписании. Оставьте полчаса на прогулку с другом, с которым давно собирались встретиться."
+      ]
+    },
+    {
+      "id": "us-orthodox-easter",
+      "date": "2026-04-12",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Православная Пасха",
+        "en": "Orthodox Easter"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "After the midnight service, families share festive bread and brightly dyed eggs. The Easter greeting passes from one person to the next in dozens of languages."
+      ],
+      "texts": [
+        "После ночной службы в доме зажигают свечи и делят праздничный хлеб. У каждой семьи свой рецепт, а знакомое пасхальное приветствие звучит на десятках языков."
+      ]
+    },
+    {
+      "id": "us-administrative",
+      "date": "2026-04-22",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "День административных работников",
+        "en": "Administrative Professionals Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Two clashing meetings are untangled, the visitor badge is ready and the right document is in your inbox. Today is a good day to thank the person behind all that calm."
+      ],
+      "texts": [
+        "Две встречи разъехались по времени, пропуск готов, а в письме уже лежит нужный документ. За этим порядком стоит человек, которому сегодня особенно приятно услышать спасибо."
+      ]
+    },
+    {
+      "id": "us-earth",
+      "date": "2026-04-22",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "День Земли",
+        "en": "Earth Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Choose a tree on your way home and take a picture today. A year from now you could have a portrait of four seasons, all taken from the very same spot."
+      ],
+      "texts": [
+        "Выберите дерево на пути домой и сфотографируйте его сегодня. Через год у вас может собраться история четырёх сезонов, снятая с одного и того же места."
+      ]
+    },
+    {
+      "id": "us-vet",
+      "date": "2026-04-25",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Всемирный день ветеринарного врача",
+        "en": "World Veterinary Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "The patient is hiding in a carrier and won’t answer questions. A vet reads the tilt of an ear and the way a paw lands, then finds a kind word for the person holding the carrier."
+      ],
+      "texts": [
+        "Пациент прячется в переноске и на вопросы не отвечает. Ветеринару приходится замечать, как он ставит лапу и поворачивает уши, а заодно успокаивать того, кто держит переноску."
+      ]
+    },
+    {
+      "id": "us-jazz",
+      "date": "2026-04-30",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день джаза",
+        "en": "International Jazz Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Play two jazz musicians’ versions of the same tune. Somewhere along the way one of them will turn a familiar corner and take you somewhere entirely new."
+      ],
+      "texts": [
+        "Послушайте, как знакомую мелодию играют два разных джазовых музыканта. В какой-то момент один из них обязательно свернёт туда, где вы ещё не бывали."
+      ]
+    },
+    {
+      "id": "us-firefighters",
+      "date": "2026-05-04",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Международный день пожарных",
+        "en": "International Firefighters’ Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Fire crews practice the same movements again and again. In a smoky room, that practice can help someone find a way out by following a calm voice."
+      ],
+      "texts": [
+        "Пожарные снова и снова отрабатывают одни и те же движения. В нужную минуту эта выучка помогает найти дорогу и вывести из дыма человека, который сам уже ничего не видит."
+      ]
+    },
+    {
+      "id": "us-midwives",
+      "date": "2026-05-05",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Международный день акушерок",
+        "en": "International Day of the Midwife"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A calm voice can stay in a birth story for a lifetime. If you remember the words a midwife said to you, today might be a lovely day to send them back with thanks."
+      ],
+      "texts": [
+        "В рассказах о рождении ребёнка порой на всю жизнь остаётся чей-то спокойный голос. Сегодня можно передать спасибо акушерке, чей голос вы помните."
+      ]
+    },
+    {
+      "id": "us-teacher-appreciation",
+      "date": "2026-05-05",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "День благодарности учителям в США",
+        "en": "National Teacher Appreciation Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Tell a teacher where you used something they taught you. They may still be showing a new class the very same experiment with magnets that you remember so well."
+      ],
+      "texts": [
+        "Напишите учителю, где вам пригодился его урок. Возможно, он до сих пор рассказывает новым классам про тот самый опыт с магнитами, который вы помните с детства."
+      ]
+    },
+    {
+      "id": "us-national-nurses",
+      "date": "2026-05-06",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "День медсестёр и медбратьев в США",
+        "en": "National Nurses Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "National Nurses Week begins today. Of all the moments in a long hospital shift, a patient may remember the minute someone pulled up a chair and explained what came next."
+      ],
+      "texts": [
+        "С этого дня в США начинается Неделя медсестёр и медбратьев. Иногда из долгого дежурства пациенту особенно запоминается минута, когда кто-то присел рядом и всё объяснил."
+      ]
+    },
+    {
+      "id": "us-mothers",
+      "date": "2026-05-10",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "family",
+      "name": {
+        "ru": "День матери",
+        "en": "Mother’s Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "On the second Sunday in May, try bringing back a little ritual of Mom’s. Make breakfast, pour her coffee just the way she likes it and stay for the conversation."
+      ],
+      "texts": [
+        "Во второе воскресенье мая можно вернуть маме один из её любимых ритуалов. Приготовить завтрак, заварить чай именно так, как она любит, и остаться поболтать."
       ]
     },
     {
@@ -517,6 +1211,367 @@
       ],
       "texts": [
         "Международный день медсестёр отмечают в день рождения Флоренс Найтингейл. Она умела работать со статистикой. На её диаграммах становилось видно то, что легко пропустить на страницах числовых таблиц."
+      ],
+      "classification": "professional"
+    },
+    {
+      "id": "us-ascension",
+      "date": "2026-05-14",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Вознесение Господне",
+        "en": "Ascension Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Ascension Day falls on the fortieth day of Easter. Some congregations walk up a hill for worship, trading a familiar church roof for a wide stretch of sky."
+      ],
+      "texts": [
+        "В западной традиции это сороковой день Пасхи. В некоторых приходах на службу поднимаются на холм, и сегодня над головами прихожан вместо свода храма — открытое небо."
+      ]
+    },
+    {
+      "id": "us-families",
+      "date": "2026-05-15",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день семей",
+        "en": "International Day of Families"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Every family has its own way of saying “I love you.” Sometimes it sounds like “Did you get home safely?” or “I saved you the best piece.”"
+      ],
+      "texts": [
+        "У каждой семьи свой способ сказать «люблю». Иногда он звучит как «ты доехал?» или «я оставила тебе самый вкусный кусочек»."
+      ]
+    },
+    {
+      "id": "us-armed-forces",
+      "date": "2026-05-16",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "День Вооружённых сил США",
+        "en": "Armed Forces Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Armed Forces Day honors people currently serving in the U.S. military. For someone stationed far away, a letter full of ordinary news from home can be a treasured gift."
+      ],
+      "texts": [
+        "Сегодня в США благодарят тех, кто сейчас проходит военную службу. Для человека вдали от дома письмо с новостями родной улицы может оказаться особенно дорогим."
+      ]
+    },
+    {
+      "id": "us-maritime",
+      "date": "2026-05-22",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "День торгового флота США",
+        "en": "National Maritime Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Behind each line on a shipping map are months of work at sea. Today honors merchant mariners and the families who count the days until the ship comes home."
+      ],
+      "texts": [
+        "За каждой линией на карте морских путей стоят месяцы работы экипажей. Сегодня вспоминают моряков торгового флота и семьи, которые ждут их возвращения в порт."
+      ]
+    },
+    {
+      "id": "us-shavuot",
+      "date": "2026-05-22",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Шавуот",
+        "en": "Shavuot"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Shavuot celebrates the giving of the Torah. Some people study through the night, sharing questions and cups of tea until the first light comes through the windows."
+      ],
+      "texts": [
+        "В Шавуот вспоминают дарование Торы. Есть традиция провести ночь за учёбой, и к рассвету на столе рядом с раскрытыми книгами появляются чашки чая."
+      ]
+    },
+    {
+      "id": "us-pentecost",
+      "date": "2026-05-24",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Пятидесятница",
+        "en": "Pentecost"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "The Pentecost story tells of people hearing the apostles in their own languages. Some churches mark the day by inviting readers to share a passage in their mother tongues."
+      ],
+      "texts": [
+        "В этот день вспоминают, как люди из разных стран услышали речь апостолов на родных языках. Во многих церквях сегодня и правда читают отрывки на нескольких языках."
+      ]
+    },
+    {
+      "id": "us-adha",
+      "date": "2026-05-27",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Курбан-байрам",
+        "en": "Eid al-Adha"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "After Eid prayers, families visit loved ones and share food with neighbors and people in need. The date may vary according to local moon sightings."
+      ],
+      "texts": [
+        "После праздничной молитвы семьи навещают близких и делятся угощением с соседями и с теми, кому нужна поддержка. Дата праздника может отличаться в разных общинах."
+      ]
+    },
+    {
+      "id": "us-bicycle",
+      "date": "2026-06-03",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день велосипеда",
+        "en": "World Bicycle Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A bike changes the scale of a town. The park turns out to be closer than you thought, and there is a little bakery you never noticed from the bus."
+      ],
+      "texts": [
+        "На велосипеде город меняет масштаб. До парка оказывается ближе, чем казалось, а за поворотом находится маленькая пекарня, которую из автобуса не видно."
+      ]
+    },
+    {
+      "id": "us-environment",
+      "date": "2026-06-05",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день окружающей среды",
+        "en": "World Environment Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A patch of native flowers outside the front door can be a whole dining room for bumblebees. Pull up a chair for a minute and see who drops in."
+      ],
+      "texts": [
+        "Небольшой уголок с местными цветами у дома может стать целой столовой для шмелей. Устройтесь рядом на минутку и посмотрите, кто сегодня прилетел."
+      ]
+    },
+    {
+      "id": "us-oceans",
+      "date": "2026-06-08",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день океанов",
+        "en": "World Oceans Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Even a town far inland may have a thread connecting it to the ocean. Follow your nearest river on a map and see how many places it visits along the way."
+      ],
+      "texts": [
+        "Даже в городе за тысячи километров от моря есть ниточка, которая ведёт к океану. Попробуйте проследить на карте, куда впадает ближайшая река."
+      ]
+    },
+    {
+      "id": "us-donor",
+      "date": "2026-06-14",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день донора крови",
+        "en": "World Blood Donor Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A blood donor and the person they helped may never meet. Today is a chance to say thank you on behalf of someone who would love to say it in person."
+      ],
+      "texts": [
+        "Донор и человек, которому помогла его кровь, чаще всего никогда не встретятся. Сегодня можно сказать спасибо от имени всех, кто хотел бы сделать это лично."
+      ]
+    },
+    {
+      "id": "us-flag",
+      "date": "2026-06-14",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "cultural",
+      "name": {
+        "ru": "День флага США",
+        "en": "Flag Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Sometimes the flag that comes out of the hall closet in June has a family story of its own. Ask who first hung it on the porch and how long ago that was."
+      ],
+      "texts": [
+        "Порой у флага, который достают из шкафа в июне, есть собственная семейная история. Спросите, кто первым вывесил его на этом крыльце и сколько лет прошло с тех пор."
+      ]
+    },
+    {
+      "id": "us-refugee",
+      "date": "2026-06-20",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день беженцев",
+        "en": "World Refugee Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Starting over in an unfamiliar town means learning a thousand small things. Someone who walks the route to school with a new family may be remembered for years."
+      ],
+      "texts": [
+        "В новом городе многое приходится узнавать заново. Человек, который показал дорогу в школу или помог разобраться с расписанием, порой запоминается на годы."
+      ]
+    },
+    {
+      "id": "us-fathers",
+      "date": "2026-06-21",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "family",
+      "name": {
+        "ru": "День отца",
+        "en": "Father’s Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "There was a moment on that first bike ride when a steady hand let go of the saddle. It takes a surprising amount of faith to be the one who lets go."
+      ],
+      "texts": [
+        "Кто научил вас держать руль, пока велосипед ещё вилял по дорожке? Иногда именно в тот момент, когда папа отпустил седло, и стало ясно, как сильно он в вас верит."
+      ]
+    },
+    {
+      "id": "us-parents",
+      "date": "2026-07-26",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "family",
+      "name": {
+        "ru": "День родителей",
+        "en": "Parents’ Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Caring for a child often sounds as ordinary as “I’ll come pick you up.” Think of the person who said that to you most often. Perhaps it’s your turn to offer a ride."
+      ],
+      "texts": [
+        "Родительская забота часто звучит буднично — «я заеду за тобой». Сегодня можно вспомнить, кто чаще всего говорил вам эти слова, и самому предложить заехать."
+      ]
+    },
+    {
+      "id": "us-friendship",
+      "date": "2026-07-30",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день дружбы",
+        "en": "International Day of Friendship"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Found an old photo that still makes you laugh? Send it to the friend who was behind the camera. There’s the first line of your conversation."
+      ],
+      "texts": [
+        "Нашли старую фотографию, над которой смешно до сих пор? Отправьте её тому, кто стоял по другую сторону объектива. Вот и начало разговора."
+      ]
+    },
+    {
+      "id": "us-sysadmin",
+      "date": "2026-07-31",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "День системного администратора",
+        "en": "System Administrator Appreciation Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "The mail arrived, the backup worked and the video call started on time. Your remarkably quiet morning may have cost a system administrator a very busy night."
+      ],
+      "texts": [
+        "Почта пришла, резервная копия на месте, видеозвонок начался вовремя. За таким подозрительно спокойным утром может стоять очень беспокойная ночь системного администратора."
+      ]
+    },
+    {
+      "id": "us-equality",
+      "date": "2026-08-26",
+      "type": "observance",
+      "category": "memorial",
+      "classification": "memorial",
+      "name": {
+        "ru": "День равноправия женщин в США",
+        "en": "Women’s Equality Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Today recalls the long campaign for women’s suffrage and the barriers many women still faced afterward. A family album may hold a small part of that history."
+      ],
+      "texts": [
+        "Этот день напоминает о борьбе женщин за право голоса и о том, как долго многим ещё приходилось добиваться доступа к выборам. В семейном архиве тоже может храниться часть этой истории."
+      ]
+    },
+    {
+      "id": "us-literacy",
+      "date": "2026-09-08",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день грамотности",
+        "en": "International Literacy Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "The first words a child reads alone might be on a sign outside a bus window. Suddenly a whole city becomes a book waiting to be read."
+      ],
+      "texts": [
+        "Первой самостоятельно прочитанной фразой бывает вывеска за окном автобуса. И вдруг весь город превращается в огромную открытую книгу."
+      ]
+    },
+    {
+      "id": "us-physio",
+      "date": "2026-09-08",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Всемирный день физиотерапии",
+        "en": "World PT Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "In the clinic it is a short flight of practice steps. At home it means getting back into the garden. Physiotherapists know how much work one small step can take."
+      ],
+      "texts": [
+        "В кабинете это всего несколько ступенек. Дома — возможность снова самому выйти в сад. Физиотерапевты знают, сколько труда порой стоит один такой шаг."
       ]
     },
     {
@@ -534,6 +1589,169 @@
       ],
       "texts": [
         "На церемониях памяти 11 сентября по одному зачитывают имена погибших. За каждым именем — целая жизнь, о которой так мало говорит одна дата 2001 года."
+      ],
+      "classification": "memorial"
+    },
+    {
+      "id": "us-rosh-hashanah",
+      "date": "2026-09-12",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Рош ха-Шана",
+        "en": "Rosh Hashanah"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A slice of apple dipped in honey carries a wish for a sweet year ahead. It is a small gesture that even the youngest guest can share at the Jewish New Year table."
+      ],
+      "texts": [
+        "За праздничным столом дольки яблока обмакивают в мёд. Так на еврейский Новый год желают друг другу, чтобы наступающий год был добрым и сладким."
+      ]
+    },
+    {
+      "id": "us-grandparents",
+      "date": "2026-09-13",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "family",
+      "name": {
+        "ru": "День бабушек и дедушек",
+        "en": "National Grandparents Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Ask a grandparent to help label an old photograph. By the time you have the names, you may know why everyone dressed up and who missed the picture."
+      ],
+      "texts": [
+        "Попросите бабушку или дедушку подписать старую фотографию. Пока вы записываете имена, наверняка выяснится, куда все так нарядились и кто опоздал в кадр."
+      ]
+    },
+    {
+      "id": "us-peace",
+      "date": "2026-09-21",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день мира",
+        "en": "International Day of Peace"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A walk to school, an open library, everyone home for supper. These ordinary things are part of what peace means. May more people have days like these."
+      ],
+      "texts": [
+        "Мирные будни складываются из самых обычных вещей — дороги в школу, открытой библиотеки, ужина всей семьёй. Пусть таких дней у каждого будет больше."
+      ]
+    },
+    {
+      "id": "us-yom-kippur",
+      "date": "2026-09-21",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Йом-кипур",
+        "en": "Yom Kippur"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Yom Kippur is a Jewish day of atonement and reflection. In the days leading up to it, many people reach out to those they may have hurt and ask forgiveness."
+      ],
+      "texts": [
+        "День искупления в еврейской традиции посвящён молитве и размышлению. В предшествующие дни принято попросить прощения у тех, кого мы могли обидеть."
+      ]
+    },
+    {
+      "id": "us-pharmacy",
+      "date": "2026-09-25",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Всемирный день фармацевта",
+        "en": "World Pharmacists Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "The question you meant to ask often comes back just as you leave the doctor’s office. Today is a chance to thank the pharmacist who takes the time to answer it."
+      ],
+      "texts": [
+        "В аптеке всегда найдётся человек, которому можно задать тот самый вопрос, что вспомнился уже за дверью кабинета врача. Спасибо за терпеливые и понятные ответы."
+      ]
+    },
+    {
+      "id": "us-sukkot",
+      "date": "2026-09-26",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Суккот",
+        "en": "Sukkot"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "For Sukkot, families build temporary shelters with roofs of branches. Guests gather for meals beneath the leaves, sometimes with a glimpse of stars overhead."
+      ],
+      "texts": [
+        "На Суккот во дворах и на балконах появляются шалаши с крышей из веток. Под такой крышей собираются за столом, а сквозь листву вечером можно разглядеть звёзды."
+      ]
+    },
+    {
+      "id": "us-translation",
+      "date": "2026-09-30",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Международный день переводчика",
+        "en": "International Translation Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A room laughs in three languages at once. Somewhere behind the glass an interpreter has just found a way to carry an almost impossible joke across a border."
+      ],
+      "texts": [
+        "В зале засмеялись одновременно на трёх языках. Кто-то за стеклом только что за несколько секунд придумал, как перевести совершенно непереводимую шутку."
+      ]
+    },
+    {
+      "id": "us-older-people",
+      "date": "2026-10-01",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день пожилых людей",
+        "en": "International Day of Older Persons"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Ask an older friend where everyone used to meet when they were young. You might walk past the beginning of a great story on your way to work every day."
+      ],
+      "texts": [
+        "Спросите у старших, где в молодости они встречались с друзьями. Возможно, мимо места, где началась большая история, вы каждый день ходите на работу."
+      ]
+    },
+    {
+      "id": "us-architecture",
+      "date": "2026-10-05",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Всемирный день архитектуры",
+        "en": "World Architecture Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Your favorite spot in town might be a broad step on the sunny side of a square. Someone once drew that step on a plan and imagined people sitting there."
+      ],
+      "texts": [
+        "Бывает, что любимое место в городе — широкая ступенька на солнечной стороне площади. Кто-то однажды нарисовал её на плане и представил, как здесь будут сидеть люди."
       ]
     },
     {
@@ -551,6 +1769,79 @@
       ],
       "texts": [
         "Вспомните учителя, с которым сложная тема вдруг стала понятной. Наверняка в памяти всплывёт рисунок на доске, опыт или смешной пример, после которого всё встало на место."
+      ],
+      "classification": "professional"
+    },
+    {
+      "id": "us-post",
+      "date": "2026-10-09",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Всемирный день почты",
+        "en": "World Post Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Sometimes you know who wrote before you read the return address. A whole chain of postal workers has brought that familiar handwriting to your door."
+      ],
+      "texts": [
+        "Письмо можно узнать ещё до того, как прочтёшь обратный адрес. За возможность увидеть на конверте знакомый почерк сегодня хочется поблагодарить почтовых работников."
+      ]
+    },
+    {
+      "id": "us-mental-health",
+      "date": "2026-10-10",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день психического здоровья",
+        "en": "World Mental Health Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "“I’ve got time” can be a lovely thing to hear. If you ask someone how they are today, leave a little room in your day for the whole answer."
+      ],
+      "texts": [
+        "Бывает очень ценно услышать «Я никуда не спешу». Если сегодня спрашиваете близкого человека, как у него дела, оставьте время на настоящий ответ."
+      ]
+    },
+    {
+      "id": "us-food",
+      "date": "2026-10-16",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день продовольствия",
+        "en": "World Food Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Even a simple slice of toast has passed through many hands. Breakfast is a good time to remember the people who grew the grain, milled the flour and baked the loaf."
+      ],
+      "texts": [
+        "От поля до тарелки даже простой ломтик хлеба проходит через множество рук. Сегодня за завтраком есть повод вспомнить тех, кто вырастил зерно, смолол муку и испёк хлеб."
+      ]
+    },
+    {
+      "id": "us-controllers",
+      "date": "2026-10-20",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Международный день авиадиспетчера",
+        "en": "International Day of the Air Traffic Controller"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "From a window seat you see clouds and a wing. On the ground a controller follows dozens of crossing paths and helps each crew find its place in the flow."
+      ],
+      "texts": [
+        "Из иллюминатора видны облака и крыло. На земле диспетчер видит, как пересекаются десятки маршрутов, и помогает каждому экипажу вовремя занять свою полосу."
       ]
     },
     {
@@ -568,6 +1859,223 @@
       ],
       "texts": [
         "Поставьте у двери миску со сладостями и дайте самым маленьким гостям время. Динозавру в варежках нужны обе лапы, чтобы переправить шоколадку в ведёрко-тыкву."
+      ],
+      "classification": "cultural"
+    },
+    {
+      "id": "us-diwali",
+      "date": "2026-11-08",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Дивали",
+        "en": "Diwali"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Bright rangoli designs welcome visitors at the door, and small lamps glow as evening falls. Stories and dates for the festival of lights vary across communities."
+      ],
+      "texts": [
+        "У входа в дом появляются узоры ранголи, а к вечеру зажигаются маленькие лампы. У разных общин свои истории праздника света и свои даты торжеств."
+      ]
+    },
+    {
+      "id": "us-radiography",
+      "date": "2026-11-08",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Всемирный день рентгенографии",
+        "en": "World Radiography Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "“Hold still for just a moment.” Behind those words is the skill to get a clear image while helping someone in pain find a comfortable position."
+      ],
+      "texts": [
+        "«Ещё секунду, не двигайтесь». За короткой просьбой — умение получить чёткий снимок и помочь человеку, которому больно, найти удобное положение."
+      ]
+    },
+    {
+      "id": "us-hanukkah",
+      "date": "2026-12-05",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Ханука",
+        "en": "Hanukkah"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "The first Hanukkah light is kindled the evening before. For eight nights the glow grows a little brighter, one light at a time, as people gather by the window."
+      ],
+      "texts": [
+        "Первый огонёк зажигают с вечера накануне. Восемь вечеров подряд в окне становится чуть светлее, и каждый раз у свечей собираются близкие."
+      ]
+    },
+    {
+      "id": "us-volunteer",
+      "date": "2026-12-05",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день добровольцев",
+        "en": "International Volunteer Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "After the last guest leaves, someone is still stacking chairs and giving people lifts home. Today is a good day to thank the volunteers who stay until the end."
+      ],
+      "texts": [
+        "Когда праздник закончился и гости разошлись, кто-то ещё складывает стулья и развозит людей по домам. Сегодня особенно хочется поблагодарить тех, кто остаётся до конца."
+      ]
+    },
+    {
+      "id": "us-aviation",
+      "date": "2026-12-07",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Международный день гражданской авиации",
+        "en": "International Civil Aviation Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Someone is waiting at arrivals with flowers. Think of all the people, from the first mechanic on the ramp to the last member of the cabin crew, who made that reunion possible."
+      ],
+      "texts": [
+        "За дверями зала прилёта кого-то ждут с цветами. От первого техника у самолёта до последнего сотрудника у трапа — сколько людей помогли этой встрече состояться!"
+      ]
+    },
+    {
+      "id": "us-pearl-harbor",
+      "date": "2026-12-07",
+      "type": "observance",
+      "category": "memorial",
+      "classification": "memorial",
+      "name": {
+        "ru": "День памяти погибших в Пёрл-Харборе",
+        "en": "National Pearl Harbor Remembrance Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Today remembers those who died in the attack on Pearl Harbor on December 7, 1941. Letters and photographs help preserve the stories of their lives before that morning."
+      ],
+      "texts": [
+        "В годовщину нападения на Пёрл-Харбор вспоминают погибших 7 декабря 1941 года. Письма и фотографии помогают сохранить память о людях и их жизни до того утра."
+      ]
+    },
+    {
+      "id": "us-rights",
+      "date": "2026-12-10",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "День прав человека",
+        "en": "Human Rights Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Ask around the table what fairness means to each person. Even the youngest voice there will probably have a very clear example to share."
+      ],
+      "texts": [
+        "Спросите за семейным столом, что для каждого значит справедливость. Даже у самых маленьких участников разговора наверняка найдётся убедительный пример."
+      ]
+    },
+    {
+      "id": "us-christmas-eve",
+      "date": "2026-12-24",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Рождественский сочельник",
+        "en": "Christmas Eve"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "There is a clatter from the kitchen and a rustle of paper next door. Someone has a carol to sing tonight, and someone has one last parcel to slip under the tree."
+      ],
+      "texts": [
+        "Из кухни доносится стук посуды, из соседней комнаты — шорох бумаги. Кому-то сегодня предстоит спеть в хоре, а кому-то — тихонько доложить под ёлку последний подарок."
+      ]
+    },
+    {
+      "id": "us-kwanzaa",
+      "date": "2026-12-26",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "cultural",
+      "name": {
+        "ru": "Начало Кванзы",
+        "en": "Kwanzaa Begins"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Umoja, or unity, is the first of Kwanzaa’s seven principles. Families gather to remember how they supported one another this year and what they might do together next."
+      ],
+      "texts": [
+        "Первый из семи дней Кванзы посвящён единству — умоджа. За семейным столом вспоминают, как помогали друг другу в этом году и что можно сделать вместе в следующем."
+      ]
+    },
+    {
+      "id": "us-new-years-eve",
+      "date": "2026-12-31",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "cultural",
+      "name": {
+        "ru": "Канун Нового года",
+        "en": "New Year’s Eve"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Try picking one happy memory from each month. By midnight you might have a dozen little stories you would happily live all over again."
+      ],
+      "texts": [
+        "Попробуйте вспомнить один хороший день из каждого месяца. К полуночи может оказаться, что у уходящего года гораздо больше любимых страниц, чем казалось."
+      ]
+    },
+    {
+      "id": "us-epiphany",
+      "date": "2027-01-06",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Богоявление",
+        "en": "Epiphany"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "In many Western Christian homes, the three travelers in the Nativity scene finally reach the manger today, after a long journey across the mantelpiece."
+      ],
+      "texts": [
+        "В западной христианской традиции сегодня вспоминают путь волхвов. В некоторых домах фигурки трёх путешественников только теперь добираются до рождественских яслей."
+      ]
+    },
+    {
+      "id": "us-education",
+      "date": "2027-01-24",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день образования",
+        "en": "International Day of Education"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Who taught you something you still use every week? Perhaps it was a teacher with a map, a friend with a sewing kit or a child with one more question."
+      ],
+      "texts": [
+        "Какой урок запомнился вам за пределами школы? Кто-то научил нас читать карту, кто-то — зашивать прореху, а кто-то — задавать ещё один вопрос."
       ]
     },
     {
@@ -585,6 +2093,655 @@
       ],
       "texts": [
         "27 января 1945 года был освобождён лагерь Аушвиц-Биркенау. В воспоминаниях выживших за именами вновь проступают детали жизни — улица детства, голос отца или матери."
+      ],
+      "classification": "memorial"
+    },
+    {
+      "id": "us-groundhog",
+      "date": "2027-02-02",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "cultural",
+      "name": {
+        "ru": "День сурка",
+        "en": "Groundhog Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "In Pennsylvania people get up before dawn for a groundhog’s forecast. Tradition gives winter six more weeks if he sees his shadow. Perhaps keep that scarf handy."
+      ],
+      "texts": [
+        "В Пенсильвании ради прогноза весны встают ещё затемно. Если сурок заметит свою тень, по традиции зима задержится ещё на шесть недель. А шарф пока лучше оставить под рукой."
+      ]
+    },
+    {
+      "id": "us-lunar-new-year",
+      "date": "2027-02-06",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "cultural",
+      "name": {
+        "ru": "Лунный Новый год",
+        "en": "Lunar New Year"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Some families fold dumplings, others make rice cakes. At a reunion dinner, the most welcome sight may be the person who traveled furthest to be there."
+      ],
+      "texts": [
+        "В разных семьях к этому дню лепят пельмени, готовят рисовые пирожки или накрывают длинный стол. За ним стараются оставить место и для тех, кто приехал издалека."
+      ]
+    },
+    {
+      "id": "us-ramadan",
+      "date": "2027-02-08",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Начало Рамадана",
+        "en": "Start of Ramadan"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "The first fast begins with a meal before dawn. By evening several generations may gather for iftar. The start of Ramadan can vary by community."
+      ],
+      "texts": [
+        "Первый день поста начинается с трапезы до рассвета. Вечером за ифтаром часто встречаются сразу несколько поколений. Дата может отличаться в разных общинах."
+      ]
+    },
+    {
+      "id": "us-mardi-gras",
+      "date": "2027-02-09",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "cultural",
+      "name": {
+        "ru": "Марди Гра",
+        "en": "Mardi Gras"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "In New Orleans, months of sewing and float building lead up to Fat Tuesday. Some families have watched the parades from the same street corner for generations."
+      ],
+      "texts": [
+        "В Новом Орлеане к этому вторнику месяцами шьют костюмы и мастерят платформы для парада. Знакомые встречаются на любимом углу улицы, иногда из года в год."
+      ]
+    },
+    {
+      "id": "us-ash-wednesday",
+      "date": "2027-02-10",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Пепельная среда",
+        "en": "Ash Wednesday"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "For many Christians, Lent begins with a small cross of ashes. Some choose a quiet daily practice for these weeks, such as making time to visit a neighbor."
+      ],
+      "texts": [
+        "С Пепельной среды у многих христиан начинается Великий пост. Кто-то решает почаще навещать близких, а кто-то оставляет в распорядке дня время для тишины."
+      ]
+    },
+    {
+      "id": "us-women-science",
+      "date": "2027-02-11",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Международный день женщин и девочек в науке",
+        "en": "International Day of Women and Girls in Science"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A kitchen table can be a first laboratory. It helps to have someone nearby who hears a girl ask “Why?” and replies, “Let’s find out together.”"
+      ],
+      "texts": [
+        "У первой лаборатории может быть очень знакомый адрес — кухонный стол. Особенно хорошо, когда рядом есть человек, который в ответ на «почему?» предлагает вместе проверить."
+      ]
+    },
+    {
+      "id": "us-radio",
+      "date": "2027-02-13",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день радио",
+        "en": "World Radio Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "On a long drive through unfamiliar streets, finding a favorite radio show can feel like picking up an old friend for the rest of the journey."
+      ],
+      "texts": [
+        "За рулём в незнакомом городе иногда достаточно поймать любимую передачу. Пара знакомых голосов — и кажется, что в дороге ты уже не один."
+      ]
+    },
+    {
+      "id": "us-valentine",
+      "date": "2027-02-14",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "family",
+      "name": {
+        "ru": "День святого Валентина",
+        "en": "Valentine’s Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A love note can start with “Remember when…”. One small adventure in the rain under a shared umbrella might say more than a whole page of poetry."
+      ],
+      "texts": [
+        "Любовная записка вполне может начинаться со слов «Я помню». Например, как вы промокли под дождём и до самого дома смеялись под одним зонтом."
+      ]
+    },
+    {
+      "id": "us-language",
+      "date": "2027-02-21",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день родного языка",
+        "en": "International Mother Language Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Most families have a word you won’t find in a dictionary. Ask someone how it started. A small nickname can have quite a family history behind it."
+      ],
+      "texts": [
+        "У каждой семьи есть слова, которых нет ни в одном словаре. Спросите у родных, как они появились. За коротким прозвищем иногда прячется целая история."
+      ]
+    },
+    {
+      "id": "us-engineering",
+      "date": "2027-03-04",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Всемирный день инженерии",
+        "en": "World Engineering Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A low bus floor, a gentle ramp, an elevator that runs quietly. Somewhere an engineer spent a long time thinking about the few minutes it takes you to get home."
+      ],
+      "texts": [
+        "Низкий пол автобуса, удобный пандус, тихий лифт. За каждой из этих привычных вещей стоит человек, которому было важно, как мы доберёмся домой."
+      ]
+    },
+    {
+      "id": "us-women",
+      "date": "2027-03-08",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный женский день",
+        "en": "International Women’s Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Many paths we take for granted began with a woman taking a first step. Tell someone just setting out about a woman who opened a door for you."
+      ],
+      "texts": [
+        "За многими привычными сегодня возможностями стоит чей-то первый смелый шаг. Расскажите девочке, которая выбирает свой путь, о женщине, открывшей дорогу для вас."
+      ]
+    },
+    {
+      "id": "us-fitr",
+      "date": "2027-03-10",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Ураза-байрам",
+        "en": "Eid al-Fitr"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "After a month of fasting, families gather for a festive breakfast. Children open gifts and neighbors exchange sweets. The date may vary with local moon sightings."
+      ],
+      "texts": [
+        "После месяца поста за столом снова собираются на праздничный завтрак. Детям дарят подарки, соседям несут сладости. Местная община может отметить праздник в другой день."
+      ]
+    },
+    {
+      "id": "us-patrick",
+      "date": "2027-03-17",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "cultural",
+      "name": {
+        "ru": "День святого Патрика",
+        "en": "St. Patrick’s Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Behind the green ribbons and the sound of pipes, many Irish American families have a story of a journey across the Atlantic. Today is a good time to ask how it began."
+      ],
+      "texts": [
+        "За зелёными лентами и звуками волынок у многих американских семей стоит история переезда через океан. Хороший день, чтобы расспросить старших, с чего она началась."
+      ]
+    },
+    {
+      "id": "us-happiness",
+      "date": "2027-03-20",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день счастья",
+        "en": "International Day of Happiness"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "What made you smile today? If someone had a hand in it, tell them. That way a small happy moment gets to happen twice."
+      ],
+      "texts": [
+        "Вспомните, что сегодня заставило вас улыбнуться. Если это был чей-то поступок, расскажите об этом человеку. У хорошего момента появится продолжение."
+      ]
+    },
+    {
+      "id": "us-palm-sunday",
+      "date": "2027-03-21",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Пальмовое воскресенье",
+        "en": "Palm Sunday"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Palm leaves are handed out in many churches to remember Jesus entering Jerusalem. A few careful folds turn a long green strip into a cross to keep at home."
+      ],
+      "texts": [
+        "В память о встрече Христа в Иерусалиме в храмах раздают пальмовые ветви. Из узких листьев можно сложить маленький крест и бережно хранить его весь год."
+      ]
+    },
+    {
+      "id": "us-poetry",
+      "date": "2027-03-21",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день поэзии",
+        "en": "World Poetry Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A line of poetry can come back intact after years away. Try saying it out loud. Someone nearby might just remember the next one."
+      ],
+      "texts": [
+        "У стихов есть удивительное свойство возвращаться целыми строчками спустя много лет. Прочитайте одну вслух. Вдруг рядом кто-то помнит следующую?"
+      ]
+    },
+    {
+      "id": "us-water",
+      "date": "2027-03-22",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день водных ресурсов",
+        "en": "World Water Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Where did the water in your glass begin its journey? Tracing a river, reservoir or well on a map can teach you a surprising amount about the place you call home."
+      ],
+      "texts": [
+        "Откуда пришла вода в ваш стакан — из реки, озера или глубокой скважины? Если проследить её путь на карте, можно неожиданно много узнать о родном городе."
+      ]
+    },
+    {
+      "id": "us-purim",
+      "date": "2027-03-23",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Пурим",
+        "en": "Purim"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "On Purim, the story of Esther is read aloud and friends exchange gifts of food. A little basket might hold triangular pastries filled with poppy seeds or fruit."
+      ],
+      "texts": [
+        "На Пурим читают свиток Эстер и обмениваются угощениями. В небольшой корзинке, которую приносят друзьям, часто лежит треугольное печенье с любимой начинкой."
+      ]
+    },
+    {
+      "id": "us-weather",
+      "date": "2027-03-23",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Всемирный метеорологический день",
+        "en": "World Meteorological Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Behind that tiny cloud on your phone are weather stations, satellites and people who read the signs. Sometimes they save the family picnic before breakfast."
+      ],
+      "texts": [
+        "За маленькой картинкой облака в телефоне стоят метеостанции, спутники и люди, которые читают их показания. Благодаря им пикник иногда удаётся спасти ещё за завтраком."
+      ]
+    },
+    {
+      "id": "us-good-friday",
+      "date": "2027-03-26",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Страстная пятница",
+        "en": "Good Friday"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "On the Friday before Easter, Christians remember the crucifixion of Jesus. In many churches, familiar hymns and readings are interspersed with long stretches of silence."
+      ],
+      "texts": [
+        "В пятницу перед Пасхой христиане вспоминают распятие Иисуса. Во многих храмах в этот день звучат старинные песнопения, а между чтениями надолго наступает тишина."
+      ]
+    },
+    {
+      "id": "us-easter",
+      "date": "2027-03-28",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Пасха",
+        "en": "Easter Sunday"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Easter morning might begin with a sunrise service or small footsteps in the garden. Whoever hid the chocolate eggs last night is probably giving clues by now."
+      ],
+      "texts": [
+        "Пасхальное утро может начаться с рассветной службы или с тихих шагов в саду. Вчера кто-то очень старался спрятать шоколадные яйца, а сегодня подсказывает, где искать."
+      ]
+    },
+    {
+      "id": "us-doctors",
+      "date": "2027-03-30",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "День врача в США",
+        "en": "National Doctors’ Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "“I feel so much better” might be the best news a doctor hears all day. If someone helped you get back to the things you love, a little update may mean a great deal."
+      ],
+      "texts": [
+        "«Мне уже гораздо лучше» — возможно, самые приятные слова, которые врач услышит за день. Если вам когда-то помогли вернуться к привычной жизни, расскажите, как у вас теперь дела."
+      ]
+    },
+    {
+      "id": "us-april-fools",
+      "date": "2027-04-01",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "cultural",
+      "name": {
+        "ru": "День смеха",
+        "en": "April Fools’ Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Give the milk carton a pair of paper eyes and a very serious expression. A good prank leaves the person opening the fridge laughing too."
+      ],
+      "texts": [
+        "Приклейте бумажные глазки ко всему, что стоит в холодильнике. У хорошей шутки есть верная примета — первым смеётся тот, кого разыграли."
+      ]
+    },
+    {
+      "id": "us-health",
+      "date": "2027-04-07",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день здоровья",
+        "en": "World Health Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Sometimes looking after yourself starts with a little space in the calendar. Set aside half an hour for a walk with a friend you’ve been meaning to see."
+      ],
+      "texts": [
+        "Иногда забота о себе начинается с места в расписании. Оставьте полчаса на прогулку с другом, с которым давно собирались встретиться."
+      ]
+    },
+    {
+      "id": "us-administrative",
+      "date": "2027-04-21",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "День административных работников",
+        "en": "Administrative Professionals Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Two clashing meetings are untangled, the visitor badge is ready and the right document is in your inbox. Today is a good day to thank the person behind all that calm."
+      ],
+      "texts": [
+        "Две встречи разъехались по времени, пропуск готов, а в письме уже лежит нужный документ. За этим порядком стоит человек, которому сегодня особенно приятно услышать спасибо."
+      ]
+    },
+    {
+      "id": "us-earth",
+      "date": "2027-04-22",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "День Земли",
+        "en": "Earth Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Choose a tree on your way home and take a picture today. A year from now you could have a portrait of four seasons, all taken from the very same spot."
+      ],
+      "texts": [
+        "Выберите дерево на пути домой и сфотографируйте его сегодня. Через год у вас может собраться история четырёх сезонов, снятая с одного и того же места."
+      ]
+    },
+    {
+      "id": "us-passover",
+      "date": "2027-04-22",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Песах",
+        "en": "Passover"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Passover begins at sunset the evening before. At the Seder, children’s questions help the whole table tell the story of the Exodus from Egypt."
+      ],
+      "texts": [
+        "Первый день Песаха начинается накануне с заходом солнца. За седером младшие задают вопросы, а старшие рассказывают историю исхода из Египта."
+      ]
+    },
+    {
+      "id": "us-vet",
+      "date": "2027-04-24",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Всемирный день ветеринарного врача",
+        "en": "World Veterinary Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "The patient is hiding in a carrier and won’t answer questions. A vet reads the tilt of an ear and the way a paw lands, then finds a kind word for the person holding the carrier."
+      ],
+      "texts": [
+        "Пациент прячется в переноске и на вопросы не отвечает. Ветеринару приходится замечать, как он ставит лапу и поворачивает уши, а заодно успокаивать того, кто держит переноску."
+      ]
+    },
+    {
+      "id": "us-jazz",
+      "date": "2027-04-30",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день джаза",
+        "en": "International Jazz Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Play two jazz musicians’ versions of the same tune. Somewhere along the way one of them will turn a familiar corner and take you somewhere entirely new."
+      ],
+      "texts": [
+        "Послушайте, как знакомую мелодию играют два разных джазовых музыканта. В какой-то момент один из них обязательно свернёт туда, где вы ещё не бывали."
+      ]
+    },
+    {
+      "id": "us-orthodox-easter",
+      "date": "2027-05-02",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Православная Пасха",
+        "en": "Orthodox Easter"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "After the midnight service, families share festive bread and brightly dyed eggs. The Easter greeting passes from one person to the next in dozens of languages."
+      ],
+      "texts": [
+        "После ночной службы в доме зажигают свечи и делят праздничный хлеб. У каждой семьи свой рецепт, а знакомое пасхальное приветствие звучит на десятках языков."
+      ]
+    },
+    {
+      "id": "us-firefighters",
+      "date": "2027-05-04",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Международный день пожарных",
+        "en": "International Firefighters’ Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Fire crews practice the same movements again and again. In a smoky room, that practice can help someone find a way out by following a calm voice."
+      ],
+      "texts": [
+        "Пожарные снова и снова отрабатывают одни и те же движения. В нужную минуту эта выучка помогает найти дорогу и вывести из дыма человека, который сам уже ничего не видит."
+      ]
+    },
+    {
+      "id": "us-teacher-appreciation",
+      "date": "2027-05-04",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "День благодарности учителям в США",
+        "en": "National Teacher Appreciation Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Tell a teacher where you used something they taught you. They may still be showing a new class the very same experiment with magnets that you remember so well."
+      ],
+      "texts": [
+        "Напишите учителю, где вам пригодился его урок. Возможно, он до сих пор рассказывает новым классам про тот самый опыт с магнитами, который вы помните с детства."
+      ]
+    },
+    {
+      "id": "us-midwives",
+      "date": "2027-05-05",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Международный день акушерок",
+        "en": "International Day of the Midwife"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A calm voice can stay in a birth story for a lifetime. If you remember the words a midwife said to you, today might be a lovely day to send them back with thanks."
+      ],
+      "texts": [
+        "В рассказах о рождении ребёнка порой на всю жизнь остаётся чей-то спокойный голос. Сегодня можно передать спасибо акушерке, чей голос вы помните."
+      ]
+    },
+    {
+      "id": "us-ascension",
+      "date": "2027-05-06",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Вознесение Господне",
+        "en": "Ascension Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Ascension Day falls on the fortieth day of Easter. Some congregations walk up a hill for worship, trading a familiar church roof for a wide stretch of sky."
+      ],
+      "texts": [
+        "В западной традиции это сороковой день Пасхи. В некоторых приходах на службу поднимаются на холм, и сегодня над головами прихожан вместо свода храма — открытое небо."
+      ]
+    },
+    {
+      "id": "us-national-nurses",
+      "date": "2027-05-06",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "День медсестёр и медбратьев в США",
+        "en": "National Nurses Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "National Nurses Week begins today. Of all the moments in a long hospital shift, a patient may remember the minute someone pulled up a chair and explained what came next."
+      ],
+      "texts": [
+        "С этого дня в США начинается Неделя медсестёр и медбратьев. Иногда из долгого дежурства пациенту особенно запоминается минута, когда кто-то присел рядом и всё объяснил."
+      ]
+    },
+    {
+      "id": "us-mothers",
+      "date": "2027-05-09",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "family",
+      "name": {
+        "ru": "День матери",
+        "en": "Mother’s Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "On the second Sunday in May, try bringing back a little ritual of Mom’s. Make breakfast, pour her coffee just the way she likes it and stay for the conversation."
+      ],
+      "texts": [
+        "Во второе воскресенье мая можно вернуть маме один из её любимых ритуалов. Приготовить завтрак, заварить чай именно так, как она любит, и остаться поболтать."
       ]
     },
     {
@@ -602,6 +2759,349 @@
       ],
       "texts": [
         "Международный день медсестёр отмечают в день рождения Флоренс Найтингейл. Она умела работать со статистикой. На её диаграммах становилось видно то, что легко пропустить на страницах числовых таблиц."
+      ],
+      "classification": "professional"
+    },
+    {
+      "id": "us-armed-forces",
+      "date": "2027-05-15",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "День Вооружённых сил США",
+        "en": "Armed Forces Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Armed Forces Day honors people currently serving in the U.S. military. For someone stationed far away, a letter full of ordinary news from home can be a treasured gift."
+      ],
+      "texts": [
+        "Сегодня в США благодарят тех, кто сейчас проходит военную службу. Для человека вдали от дома письмо с новостями родной улицы может оказаться особенно дорогим."
+      ]
+    },
+    {
+      "id": "us-families",
+      "date": "2027-05-15",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день семей",
+        "en": "International Day of Families"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Every family has its own way of saying “I love you.” Sometimes it sounds like “Did you get home safely?” or “I saved you the best piece.”"
+      ],
+      "texts": [
+        "У каждой семьи свой способ сказать «люблю». Иногда он звучит как «ты доехал?» или «я оставила тебе самый вкусный кусочек»."
+      ]
+    },
+    {
+      "id": "us-pentecost",
+      "date": "2027-05-16",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Пятидесятница",
+        "en": "Pentecost"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "The Pentecost story tells of people hearing the apostles in their own languages. Some churches mark the day by inviting readers to share a passage in their mother tongues."
+      ],
+      "texts": [
+        "В этот день вспоминают, как люди из разных стран услышали речь апостолов на родных языках. Во многих церквях сегодня и правда читают отрывки на нескольких языках."
+      ]
+    },
+    {
+      "id": "us-adha",
+      "date": "2027-05-17",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Курбан-байрам",
+        "en": "Eid al-Adha"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "After Eid prayers, families visit loved ones and share food with neighbors and people in need. The date may vary according to local moon sightings."
+      ],
+      "texts": [
+        "После праздничной молитвы семьи навещают близких и делятся угощением с соседями и с теми, кому нужна поддержка. Дата праздника может отличаться в разных общинах."
+      ]
+    },
+    {
+      "id": "us-maritime",
+      "date": "2027-05-22",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "День торгового флота США",
+        "en": "National Maritime Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Behind each line on a shipping map are months of work at sea. Today honors merchant mariners and the families who count the days until the ship comes home."
+      ],
+      "texts": [
+        "За каждой линией на карте морских путей стоят месяцы работы экипажей. Сегодня вспоминают моряков торгового флота и семьи, которые ждут их возвращения в порт."
+      ]
+    },
+    {
+      "id": "us-bicycle",
+      "date": "2027-06-03",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день велосипеда",
+        "en": "World Bicycle Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A bike changes the scale of a town. The park turns out to be closer than you thought, and there is a little bakery you never noticed from the bus."
+      ],
+      "texts": [
+        "На велосипеде город меняет масштаб. До парка оказывается ближе, чем казалось, а за поворотом находится маленькая пекарня, которую из автобуса не видно."
+      ]
+    },
+    {
+      "id": "us-environment",
+      "date": "2027-06-05",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день окружающей среды",
+        "en": "World Environment Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A patch of native flowers outside the front door can be a whole dining room for bumblebees. Pull up a chair for a minute and see who drops in."
+      ],
+      "texts": [
+        "Небольшой уголок с местными цветами у дома может стать целой столовой для шмелей. Устройтесь рядом на минутку и посмотрите, кто сегодня прилетел."
+      ]
+    },
+    {
+      "id": "us-oceans",
+      "date": "2027-06-08",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день океанов",
+        "en": "World Oceans Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Even a town far inland may have a thread connecting it to the ocean. Follow your nearest river on a map and see how many places it visits along the way."
+      ],
+      "texts": [
+        "Даже в городе за тысячи километров от моря есть ниточка, которая ведёт к океану. Попробуйте проследить на карте, куда впадает ближайшая река."
+      ]
+    },
+    {
+      "id": "us-shavuot",
+      "date": "2027-06-11",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Шавуот",
+        "en": "Shavuot"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Shavuot celebrates the giving of the Torah. Some people study through the night, sharing questions and cups of tea until the first light comes through the windows."
+      ],
+      "texts": [
+        "В Шавуот вспоминают дарование Торы. Есть традиция провести ночь за учёбой, и к рассвету на столе рядом с раскрытыми книгами появляются чашки чая."
+      ]
+    },
+    {
+      "id": "us-donor",
+      "date": "2027-06-14",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день донора крови",
+        "en": "World Blood Donor Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A blood donor and the person they helped may never meet. Today is a chance to say thank you on behalf of someone who would love to say it in person."
+      ],
+      "texts": [
+        "Донор и человек, которому помогла его кровь, чаще всего никогда не встретятся. Сегодня можно сказать спасибо от имени всех, кто хотел бы сделать это лично."
+      ]
+    },
+    {
+      "id": "us-flag",
+      "date": "2027-06-14",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "cultural",
+      "name": {
+        "ru": "День флага США",
+        "en": "Flag Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Sometimes the flag that comes out of the hall closet in June has a family story of its own. Ask who first hung it on the porch and how long ago that was."
+      ],
+      "texts": [
+        "Порой у флага, который достают из шкафа в июне, есть собственная семейная история. Спросите, кто первым вывесил его на этом крыльце и сколько лет прошло с тех пор."
+      ]
+    },
+    {
+      "id": "us-fathers",
+      "date": "2027-06-20",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "family",
+      "name": {
+        "ru": "День отца",
+        "en": "Father’s Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "There was a moment on that first bike ride when a steady hand let go of the saddle. It takes a surprising amount of faith to be the one who lets go."
+      ],
+      "texts": [
+        "Кто научил вас держать руль, пока велосипед ещё вилял по дорожке? Иногда именно в тот момент, когда папа отпустил седло, и стало ясно, как сильно он в вас верит."
+      ]
+    },
+    {
+      "id": "us-refugee",
+      "date": "2027-06-20",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день беженцев",
+        "en": "World Refugee Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Starting over in an unfamiliar town means learning a thousand small things. Someone who walks the route to school with a new family may be remembered for years."
+      ],
+      "texts": [
+        "В новом городе многое приходится узнавать заново. Человек, который показал дорогу в школу или помог разобраться с расписанием, порой запоминается на годы."
+      ]
+    },
+    {
+      "id": "us-parents",
+      "date": "2027-07-25",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "family",
+      "name": {
+        "ru": "День родителей",
+        "en": "Parents’ Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Caring for a child often sounds as ordinary as “I’ll come pick you up.” Think of the person who said that to you most often. Perhaps it’s your turn to offer a ride."
+      ],
+      "texts": [
+        "Родительская забота часто звучит буднично — «я заеду за тобой». Сегодня можно вспомнить, кто чаще всего говорил вам эти слова, и самому предложить заехать."
+      ]
+    },
+    {
+      "id": "us-friendship",
+      "date": "2027-07-30",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день дружбы",
+        "en": "International Day of Friendship"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Found an old photo that still makes you laugh? Send it to the friend who was behind the camera. There’s the first line of your conversation."
+      ],
+      "texts": [
+        "Нашли старую фотографию, над которой смешно до сих пор? Отправьте её тому, кто стоял по другую сторону объектива. Вот и начало разговора."
+      ]
+    },
+    {
+      "id": "us-sysadmin",
+      "date": "2027-07-30",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "День системного администратора",
+        "en": "System Administrator Appreciation Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "The mail arrived, the backup worked and the video call started on time. Your remarkably quiet morning may have cost a system administrator a very busy night."
+      ],
+      "texts": [
+        "Почта пришла, резервная копия на месте, видеозвонок начался вовремя. За таким подозрительно спокойным утром может стоять очень беспокойная ночь системного администратора."
+      ]
+    },
+    {
+      "id": "us-equality",
+      "date": "2027-08-26",
+      "type": "observance",
+      "category": "memorial",
+      "classification": "memorial",
+      "name": {
+        "ru": "День равноправия женщин в США",
+        "en": "Women’s Equality Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Today recalls the long campaign for women’s suffrage and the barriers many women still faced afterward. A family album may hold a small part of that history."
+      ],
+      "texts": [
+        "Этот день напоминает о борьбе женщин за право голоса и о том, как долго многим ещё приходилось добиваться доступа к выборам. В семейном архиве тоже может храниться часть этой истории."
+      ]
+    },
+    {
+      "id": "us-literacy",
+      "date": "2027-09-08",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день грамотности",
+        "en": "International Literacy Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "The first words a child reads alone might be on a sign outside a bus window. Suddenly a whole city becomes a book waiting to be read."
+      ],
+      "texts": [
+        "Первой самостоятельно прочитанной фразой бывает вывеска за окном автобуса. И вдруг весь город превращается в огромную открытую книгу."
+      ]
+    },
+    {
+      "id": "us-physio",
+      "date": "2027-09-08",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Всемирный день физиотерапии",
+        "en": "World PT Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "In the clinic it is a short flight of practice steps. At home it means getting back into the garden. Physiotherapists know how much work one small step can take."
+      ],
+      "texts": [
+        "В кабинете это всего несколько ступенек. Дома — возможность снова самому выйти в сад. Физиотерапевты знают, сколько труда порой стоит один такой шаг."
       ]
     },
     {
@@ -619,6 +3119,133 @@
       ],
       "texts": [
         "На церемониях памяти 11 сентября по одному зачитывают имена погибших. За каждым именем — целая жизнь, о которой так мало говорит одна дата 2001 года."
+      ],
+      "classification": "memorial"
+    },
+    {
+      "id": "us-grandparents",
+      "date": "2027-09-12",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "family",
+      "name": {
+        "ru": "День бабушек и дедушек",
+        "en": "National Grandparents Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Ask a grandparent to help label an old photograph. By the time you have the names, you may know why everyone dressed up and who missed the picture."
+      ],
+      "texts": [
+        "Попросите бабушку или дедушку подписать старую фотографию. Пока вы записываете имена, наверняка выяснится, куда все так нарядились и кто опоздал в кадр."
+      ]
+    },
+    {
+      "id": "us-peace",
+      "date": "2027-09-21",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день мира",
+        "en": "International Day of Peace"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A walk to school, an open library, everyone home for supper. These ordinary things are part of what peace means. May more people have days like these."
+      ],
+      "texts": [
+        "Мирные будни складываются из самых обычных вещей — дороги в школу, открытой библиотеки, ужина всей семьёй. Пусть таких дней у каждого будет больше."
+      ]
+    },
+    {
+      "id": "us-pharmacy",
+      "date": "2027-09-25",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Всемирный день фармацевта",
+        "en": "World Pharmacists Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "The question you meant to ask often comes back just as you leave the doctor’s office. Today is a chance to thank the pharmacist who takes the time to answer it."
+      ],
+      "texts": [
+        "В аптеке всегда найдётся человек, которому можно задать тот самый вопрос, что вспомнился уже за дверью кабинета врача. Спасибо за терпеливые и понятные ответы."
+      ]
+    },
+    {
+      "id": "us-translation",
+      "date": "2027-09-30",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Международный день переводчика",
+        "en": "International Translation Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A room laughs in three languages at once. Somewhere behind the glass an interpreter has just found a way to carry an almost impossible joke across a border."
+      ],
+      "texts": [
+        "В зале засмеялись одновременно на трёх языках. Кто-то за стеклом только что за несколько секунд придумал, как перевести совершенно непереводимую шутку."
+      ]
+    },
+    {
+      "id": "us-older-people",
+      "date": "2027-10-01",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день пожилых людей",
+        "en": "International Day of Older Persons"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Ask an older friend where everyone used to meet when they were young. You might walk past the beginning of a great story on your way to work every day."
+      ],
+      "texts": [
+        "Спросите у старших, где в молодости они встречались с друзьями. Возможно, мимо места, где началась большая история, вы каждый день ходите на работу."
+      ]
+    },
+    {
+      "id": "us-rosh-hashanah",
+      "date": "2027-10-02",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Рош ха-Шана",
+        "en": "Rosh Hashanah"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "A slice of apple dipped in honey carries a wish for a sweet year ahead. It is a small gesture that even the youngest guest can share at the Jewish New Year table."
+      ],
+      "texts": [
+        "За праздничным столом дольки яблока обмакивают в мёд. Так на еврейский Новый год желают друг другу, чтобы наступающий год был добрым и сладким."
+      ]
+    },
+    {
+      "id": "us-architecture",
+      "date": "2027-10-04",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Всемирный день архитектуры",
+        "en": "World Architecture Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Your favorite spot in town might be a broad step on the sunny side of a square. Someone once drew that step on a plan and imagined people sitting there."
+      ],
+      "texts": [
+        "Бывает, что любимое место в городе — широкая ступенька на солнечной стороне площади. Кто-то однажды нарисовал её на плане и представил, как здесь будут сидеть люди."
       ]
     },
     {
@@ -636,6 +3263,133 @@
       ],
       "texts": [
         "Вспомните учителя, с которым сложная тема вдруг стала понятной. Наверняка в памяти всплывёт рисунок на доске, опыт или смешной пример, после которого всё встало на место."
+      ],
+      "classification": "professional"
+    },
+    {
+      "id": "us-post",
+      "date": "2027-10-09",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Всемирный день почты",
+        "en": "World Post Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Sometimes you know who wrote before you read the return address. A whole chain of postal workers has brought that familiar handwriting to your door."
+      ],
+      "texts": [
+        "Письмо можно узнать ещё до того, как прочтёшь обратный адрес. За возможность увидеть на конверте знакомый почерк сегодня хочется поблагодарить почтовых работников."
+      ]
+    },
+    {
+      "id": "us-mental-health",
+      "date": "2027-10-10",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день психического здоровья",
+        "en": "World Mental Health Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "“I’ve got time” can be a lovely thing to hear. If you ask someone how they are today, leave a little room in your day for the whole answer."
+      ],
+      "texts": [
+        "Бывает очень ценно услышать «Я никуда не спешу». Если сегодня спрашиваете близкого человека, как у него дела, оставьте время на настоящий ответ."
+      ]
+    },
+    {
+      "id": "us-yom-kippur",
+      "date": "2027-10-11",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Йом-кипур",
+        "en": "Yom Kippur"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Yom Kippur is a Jewish day of atonement and reflection. In the days leading up to it, many people reach out to those they may have hurt and ask forgiveness."
+      ],
+      "texts": [
+        "День искупления в еврейской традиции посвящён молитве и размышлению. В предшествующие дни принято попросить прощения у тех, кого мы могли обидеть."
+      ]
+    },
+    {
+      "id": "us-food",
+      "date": "2027-10-16",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Всемирный день продовольствия",
+        "en": "World Food Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Even a simple slice of toast has passed through many hands. Breakfast is a good time to remember the people who grew the grain, milled the flour and baked the loaf."
+      ],
+      "texts": [
+        "От поля до тарелки даже простой ломтик хлеба проходит через множество рук. Сегодня за завтраком есть повод вспомнить тех, кто вырастил зерно, смолол муку и испёк хлеб."
+      ]
+    },
+    {
+      "id": "us-sukkot",
+      "date": "2027-10-16",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Суккот",
+        "en": "Sukkot"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "For Sukkot, families build temporary shelters with roofs of branches. Guests gather for meals beneath the leaves, sometimes with a glimpse of stars overhead."
+      ],
+      "texts": [
+        "На Суккот во дворах и на балконах появляются шалаши с крышей из веток. Под такой крышей собираются за столом, а сквозь листву вечером можно разглядеть звёзды."
+      ]
+    },
+    {
+      "id": "us-controllers",
+      "date": "2027-10-20",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Международный день авиадиспетчера",
+        "en": "International Day of the Air Traffic Controller"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "From a window seat you see clouds and a wing. On the ground a controller follows dozens of crossing paths and helps each crew find its place in the flow."
+      ],
+      "texts": [
+        "Из иллюминатора видны облака и крыло. На земле диспетчер видит, как пересекаются десятки маршрутов, и помогает каждому экипажу вовремя занять свою полосу."
+      ]
+    },
+    {
+      "id": "us-diwali",
+      "date": "2027-10-28",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Дивали",
+        "en": "Diwali"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Bright rangoli designs welcome visitors at the door, and small lamps glow as evening falls. Stories and dates for the festival of lights vary across communities."
+      ],
+      "texts": [
+        "У входа в дом появляются узоры ранголи, а к вечеру зажигаются маленькие лампы. У разных общин свои истории праздника света и свои даты торжеств."
       ]
     },
     {
@@ -653,6 +3407,169 @@
       ],
       "texts": [
         "Поставьте у двери миску со сладостями и дайте самым маленьким гостям время. Динозавру в варежках нужны обе лапы, чтобы переправить шоколадку в ведёрко-тыкву."
+      ],
+      "classification": "cultural"
+    },
+    {
+      "id": "us-radiography",
+      "date": "2027-11-08",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Всемирный день рентгенографии",
+        "en": "World Radiography Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "“Hold still for just a moment.” Behind those words is the skill to get a clear image while helping someone in pain find a comfortable position."
+      ],
+      "texts": [
+        "«Ещё секунду, не двигайтесь». За короткой просьбой — умение получить чёткий снимок и помочь человеку, которому больно, найти удобное положение."
+      ]
+    },
+    {
+      "id": "us-volunteer",
+      "date": "2027-12-05",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "Международный день добровольцев",
+        "en": "International Volunteer Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "After the last guest leaves, someone is still stacking chairs and giving people lifts home. Today is a good day to thank the volunteers who stay until the end."
+      ],
+      "texts": [
+        "Когда праздник закончился и гости разошлись, кто-то ещё складывает стулья и развозит людей по домам. Сегодня особенно хочется поблагодарить тех, кто остаётся до конца."
+      ]
+    },
+    {
+      "id": "us-aviation",
+      "date": "2027-12-07",
+      "type": "observance",
+      "category": "professional",
+      "classification": "professional",
+      "name": {
+        "ru": "Международный день гражданской авиации",
+        "en": "International Civil Aviation Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Someone is waiting at arrivals with flowers. Think of all the people, from the first mechanic on the ramp to the last member of the cabin crew, who made that reunion possible."
+      ],
+      "texts": [
+        "За дверями зала прилёта кого-то ждут с цветами. От первого техника у самолёта до последнего сотрудника у трапа — сколько людей помогли этой встрече состояться!"
+      ]
+    },
+    {
+      "id": "us-pearl-harbor",
+      "date": "2027-12-07",
+      "type": "observance",
+      "category": "memorial",
+      "classification": "memorial",
+      "name": {
+        "ru": "День памяти погибших в Пёрл-Харборе",
+        "en": "National Pearl Harbor Remembrance Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Today remembers those who died in the attack on Pearl Harbor on December 7, 1941. Letters and photographs help preserve the stories of their lives before that morning."
+      ],
+      "texts": [
+        "В годовщину нападения на Пёрл-Харбор вспоминают погибших 7 декабря 1941 года. Письма и фотографии помогают сохранить память о людях и их жизни до того утра."
+      ]
+    },
+    {
+      "id": "us-rights",
+      "date": "2027-12-10",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "international",
+      "name": {
+        "ru": "День прав человека",
+        "en": "Human Rights Day"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Ask around the table what fairness means to each person. Even the youngest voice there will probably have a very clear example to share."
+      ],
+      "texts": [
+        "Спросите за семейным столом, что для каждого значит справедливость. Даже у самых маленьких участников разговора наверняка найдётся убедительный пример."
+      ]
+    },
+    {
+      "id": "us-christmas-eve",
+      "date": "2027-12-24",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Рождественский сочельник",
+        "en": "Christmas Eve"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "There is a clatter from the kitchen and a rustle of paper next door. Someone has a carol to sing tonight, and someone has one last parcel to slip under the tree."
+      ],
+      "texts": [
+        "Из кухни доносится стук посуды, из соседней комнаты — шорох бумаги. Кому-то сегодня предстоит спеть в хоре, а кому-то — тихонько доложить под ёлку последний подарок."
+      ]
+    },
+    {
+      "id": "us-hanukkah",
+      "date": "2027-12-25",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "religious",
+      "name": {
+        "ru": "Ханука",
+        "en": "Hanukkah"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "The first Hanukkah light is kindled the evening before. For eight nights the glow grows a little brighter, one light at a time, as people gather by the window."
+      ],
+      "texts": [
+        "Первый огонёк зажигают с вечера накануне. Восемь вечеров подряд в окне становится чуть светлее, и каждый раз у свечей собираются близкие."
+      ]
+    },
+    {
+      "id": "us-kwanzaa",
+      "date": "2027-12-26",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "cultural",
+      "name": {
+        "ru": "Начало Кванзы",
+        "en": "Kwanzaa Begins"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Umoja, or unity, is the first of Kwanzaa’s seven principles. Families gather to remember how they supported one another this year and what they might do together next."
+      ],
+      "texts": [
+        "Первый из семи дней Кванзы посвящён единству — умоджа. За семейным столом вспоминают, как помогали друг другу в этом году и что можно сделать вместе в следующем."
+      ]
+    },
+    {
+      "id": "us-new-years-eve",
+      "date": "2027-12-31",
+      "type": "observance",
+      "category": "cultural",
+      "classification": "cultural",
+      "name": {
+        "ru": "Канун Нового года",
+        "en": "New Year’s Eve"
+      },
+      "nonWorking": false,
+      "textsEn": [
+        "Try picking one happy memory from each month. By midnight you might have a dozen little stories you would happily live all over again."
+      ],
+      "texts": [
+        "Попробуйте вспомнить один хороший день из каждого месяца. К полуночи может оказаться, что у уходящего года гораздо больше любимых страниц, чем казалось."
       ]
     }
   ]
