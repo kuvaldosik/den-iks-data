@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "version": 2026122801,
+  "version": 2026122802,
   "country": "gb",
   "years": [
     2026,
@@ -17,7 +17,15 @@
         "en": "New Year’s Day"
       },
       "nonWorking": true,
-      "region": "england-and-wales"
+      "region": "england-and-wales",
+      "textsEn": [
+        "In Scotland, the first person through the door after midnight has a special role. A first-footer might bring shortbread, a drink or a piece of coal for warmth and good luck.",
+        "By the time the last verse of Auld Lang Syne comes round, quite a few singers have run out of words. A good hum and a warm hand to hold will get you to the end."
+      ],
+      "texts": [
+        "В Шотландии у первого гостя после полуночи особая роль. На счастье он может принести песочное печенье, напиток или кусочек угля, чтобы в доме было тепло.",
+        "К последнему куплету новогодней песни Auld Lang Syne слова помнят уже немногие. Можно просто напевать мелодию и покрепче держать за руку того, кто рядом."
+      ]
     },
     {
       "id": "gb-good-friday",
@@ -29,7 +37,13 @@
         "en": "Good Friday"
       },
       "nonWorking": true,
-      "region": "england-and-wales"
+      "region": "england-and-wales",
+      "textsEn": [
+        "On Good Friday, many British bakeries smell of cinnamon and dried fruit. The cross on a hot cross bun is a small reminder of the meaning of this quiet day in Holy Week."
+      ],
+      "texts": [
+        "В Страстную пятницу из британских пекарен доносится запах корицы и изюма. Светлый крест на пряной булочке напоминает о смысле этого дня Страстной недели."
+      ]
     },
     {
       "id": "gb-easter-monday",
@@ -41,7 +55,13 @@
         "en": "Easter Monday"
       },
       "nonWorking": true,
-      "region": "england-and-wales"
+      "region": "england-and-wales",
+      "textsEn": [
+        "Easter Monday makes a four-day weekend with Good Friday in England, Wales and Northern Ireland. A family trip across the Scottish border can be a quick lesson in how local bank holidays work."
+      ],
+      "texts": [
+        "В Англии, Уэльсе и Северной Ирландии от Страстной пятницы до Пасхального понедельника тянутся четыре выходных. Стоит пересечь границу Шотландии, и календарь банковских выходных уже другой."
+      ]
     },
     {
       "id": "gb-early-may",
@@ -53,7 +73,13 @@
         "en": "Early May bank holiday"
       },
       "nonWorking": true,
-      "region": "england-and-wales"
+      "region": "england-and-wales",
+      "textsEn": [
+        "Watch a maypole dance from above and the paths of the dancers make a pattern. Watch the pole itself and the same pattern slowly appears in coloured ribbons."
+      ],
+      "texts": [
+        "Если смотреть на танец вокруг майского дерева сверху, видно, как танцоры выписывают узор. А на самом столбе этот же рисунок постепенно складывается из цветных лент."
+      ]
     },
     {
       "id": "gb-spring",
@@ -65,7 +91,13 @@
         "en": "Spring bank holiday"
       },
       "nonWorking": true,
-      "region": "england-and-wales"
+      "region": "england-and-wales",
+      "textsEn": [
+        "The late May bank holiday gives a British picnic party three days to find a gap in the rain. Packing a flask and sunglasses in the same bag suddenly makes perfect sense."
+      ],
+      "texts": [
+        "В конце мая у любителей пикников есть длинные выходные, чтобы поймать паузу между дождями. Термос и солнечные очки в одной сумке выглядят вполне логично."
+      ]
     },
     {
       "id": "gb-summer",
@@ -77,7 +109,13 @@
         "en": "Summer bank holiday"
       },
       "nonWorking": true,
-      "region": "england-and-wales"
+      "region": "england-and-wales",
+      "textsEn": [
+        "Scotland takes its summer bank holiday on the first Monday in August. England, Wales and Northern Ireland wait for the last. Check both calendars before promising to meet halfway."
+      ],
+      "texts": [
+        "В Шотландии летний банковский выходной приходится на первый понедельник августа, в Англии, Уэльсе и Северной Ирландии — на последний. Прежде чем договариваться о встрече на полпути, сверьте календари."
+      ]
     },
     {
       "id": "gb-christmas",
@@ -89,7 +127,15 @@
         "en": "Christmas Day"
       },
       "nonWorking": true,
-      "region": "england-and-wales"
+      "region": "england-and-wales",
+      "textsEn": [
+        "Two people pull a Christmas cracker, there’s a small bang and out tumbles a paper crown. A remarkably serious family lunch can follow, conducted entirely by people in colourful paper hats.",
+        "If the smallest person at the table has a paper crown slipping down over their eyes, a single fold at the back will usually do it. There. Christmas dinner can begin."
+      ],
+      "texts": [
+        "Двое тянут за концы рождественской хлопушки, раздаётся хлопок, и на стол выпадает бумажная корона. Дальше возможна совершенно серьёзная семейная беседа, хотя все за столом в разноцветных колпаках.",
+        "Если у самого маленького гостя бумажная корона сползает на глаза, достаточно сделать сзади одну складочку. Ну вот, теперь можно начинать рождественский обед."
+      ]
     },
     {
       "id": "gb-boxing",
@@ -101,7 +147,15 @@
         "en": "Boxing Day"
       },
       "nonWorking": true,
-      "region": "england-and-wales"
+      "region": "england-and-wales",
+      "textsEn": [
+        "On Boxing Day, yesterday’s roast may come back as a sandwich. A long walk, a football match and the search for the last roast potato are all perfectly respectable plans for December 26.",
+        "The best bit of Boxing Day can be trying out yesterday’s presents together. A board game, a new pair of walking boots or a book read aloud all work beautifully."
+      ],
+      "texts": [
+        "В День подарков вчерашнее жаркое часто возвращается на стол уже в виде сэндвича. Прогулка, футбол и поиски последней печёной картофелины — вполне солидные планы на 26 декабря.",
+        "На второй день Рождества можно вместе испытать вчерашние подарки. Сыграть в настольную игру, обкатать на прогулке новые ботинки или почитать вслух книжку."
+      ]
     },
     {
       "id": "gb-boxing-observed",
@@ -114,7 +168,13 @@
       },
       "nonWorking": true,
       "region": "england-and-wales",
-      "observedFor": "2026-12-26"
+      "observedFor": "2026-12-26",
+      "textsEn": [
+        "The holiday falls on a weekend (December 26, 2026). Today is a substitute bank holiday.\n\nOn Boxing Day, yesterday’s roast may come back as a sandwich. A long walk, a football match and the search for the last roast potato are all perfectly respectable plans for December 26."
+      ],
+      "texts": [
+        "Праздник выпал на выходной (26.12.2026). Сегодня перенесённый банковский выходной.\n\nВ День подарков вчерашнее жаркое часто возвращается на стол уже в виде сэндвича. Прогулка, футбол и поиски последней печёной картофелины — вполне солидные планы на 26 декабря."
+      ]
     },
     {
       "id": "gb-new-year",
@@ -126,7 +186,15 @@
         "en": "New Year’s Day"
       },
       "nonWorking": true,
-      "region": "england-and-wales"
+      "region": "england-and-wales",
+      "textsEn": [
+        "In Scotland, the first person through the door after midnight has a special role. A first-footer might bring shortbread, a drink or a piece of coal for warmth and good luck.",
+        "By the time the last verse of Auld Lang Syne comes round, quite a few singers have run out of words. A good hum and a warm hand to hold will get you to the end."
+      ],
+      "texts": [
+        "В Шотландии у первого гостя после полуночи особая роль. На счастье он может принести песочное печенье, напиток или кусочек угля, чтобы в доме было тепло.",
+        "К последнему куплету новогодней песни Auld Lang Syne слова помнят уже немногие. Можно просто напевать мелодию и покрепче держать за руку того, кто рядом."
+      ]
     },
     {
       "id": "gb-good-friday",
@@ -138,7 +206,13 @@
         "en": "Good Friday"
       },
       "nonWorking": true,
-      "region": "england-and-wales"
+      "region": "england-and-wales",
+      "textsEn": [
+        "On Good Friday, many British bakeries smell of cinnamon and dried fruit. The cross on a hot cross bun is a small reminder of the meaning of this quiet day in Holy Week."
+      ],
+      "texts": [
+        "В Страстную пятницу из британских пекарен доносится запах корицы и изюма. Светлый крест на пряной булочке напоминает о смысле этого дня Страстной недели."
+      ]
     },
     {
       "id": "gb-easter-monday",
@@ -150,7 +224,13 @@
         "en": "Easter Monday"
       },
       "nonWorking": true,
-      "region": "england-and-wales"
+      "region": "england-and-wales",
+      "textsEn": [
+        "Easter Monday makes a four-day weekend with Good Friday in England, Wales and Northern Ireland. A family trip across the Scottish border can be a quick lesson in how local bank holidays work."
+      ],
+      "texts": [
+        "В Англии, Уэльсе и Северной Ирландии от Страстной пятницы до Пасхального понедельника тянутся четыре выходных. Стоит пересечь границу Шотландии, и календарь банковских выходных уже другой."
+      ]
     },
     {
       "id": "gb-early-may",
@@ -162,7 +242,13 @@
         "en": "Early May bank holiday"
       },
       "nonWorking": true,
-      "region": "england-and-wales"
+      "region": "england-and-wales",
+      "textsEn": [
+        "Watch a maypole dance from above and the paths of the dancers make a pattern. Watch the pole itself and the same pattern slowly appears in coloured ribbons."
+      ],
+      "texts": [
+        "Если смотреть на танец вокруг майского дерева сверху, видно, как танцоры выписывают узор. А на самом столбе этот же рисунок постепенно складывается из цветных лент."
+      ]
     },
     {
       "id": "gb-spring",
@@ -174,7 +260,13 @@
         "en": "Spring bank holiday"
       },
       "nonWorking": true,
-      "region": "england-and-wales"
+      "region": "england-and-wales",
+      "textsEn": [
+        "The late May bank holiday gives a British picnic party three days to find a gap in the rain. Packing a flask and sunglasses in the same bag suddenly makes perfect sense."
+      ],
+      "texts": [
+        "В конце мая у любителей пикников есть длинные выходные, чтобы поймать паузу между дождями. Термос и солнечные очки в одной сумке выглядят вполне логично."
+      ]
     },
     {
       "id": "gb-summer",
@@ -186,7 +278,13 @@
         "en": "Summer bank holiday"
       },
       "nonWorking": true,
-      "region": "england-and-wales"
+      "region": "england-and-wales",
+      "textsEn": [
+        "Scotland takes its summer bank holiday on the first Monday in August. England, Wales and Northern Ireland wait for the last. Check both calendars before promising to meet halfway."
+      ],
+      "texts": [
+        "В Шотландии летний банковский выходной приходится на первый понедельник августа, в Англии, Уэльсе и Северной Ирландии — на последний. Прежде чем договариваться о встрече на полпути, сверьте календари."
+      ]
     },
     {
       "id": "gb-christmas",
@@ -198,7 +296,15 @@
         "en": "Christmas Day"
       },
       "nonWorking": true,
-      "region": "england-and-wales"
+      "region": "england-and-wales",
+      "textsEn": [
+        "Two people pull a Christmas cracker, there’s a small bang and out tumbles a paper crown. A remarkably serious family lunch can follow, conducted entirely by people in colourful paper hats.",
+        "If the smallest person at the table has a paper crown slipping down over their eyes, a single fold at the back will usually do it. There. Christmas dinner can begin."
+      ],
+      "texts": [
+        "Двое тянут за концы рождественской хлопушки, раздаётся хлопок, и на стол выпадает бумажная корона. Дальше возможна совершенно серьёзная семейная беседа, хотя все за столом в разноцветных колпаках.",
+        "Если у самого маленького гостя бумажная корона сползает на глаза, достаточно сделать сзади одну складочку. Ну вот, теперь можно начинать рождественский обед."
+      ]
     },
     {
       "id": "gb-boxing",
@@ -210,7 +316,15 @@
         "en": "Boxing Day"
       },
       "nonWorking": true,
-      "region": "england-and-wales"
+      "region": "england-and-wales",
+      "textsEn": [
+        "On Boxing Day, yesterday’s roast may come back as a sandwich. A long walk, a football match and the search for the last roast potato are all perfectly respectable plans for December 26.",
+        "The best bit of Boxing Day can be trying out yesterday’s presents together. A board game, a new pair of walking boots or a book read aloud all work beautifully."
+      ],
+      "texts": [
+        "В День подарков вчерашнее жаркое часто возвращается на стол уже в виде сэндвича. Прогулка, футбол и поиски последней печёной картофелины — вполне солидные планы на 26 декабря.",
+        "На второй день Рождества можно вместе испытать вчерашние подарки. Сыграть в настольную игру, обкатать на прогулке новые ботинки или почитать вслух книжку."
+      ]
     },
     {
       "id": "gb-christmas-observed",
@@ -223,7 +337,13 @@
       },
       "nonWorking": true,
       "region": "england-and-wales",
-      "observedFor": "2027-12-25"
+      "observedFor": "2027-12-25",
+      "textsEn": [
+        "The holiday falls on a weekend (December 25, 2027). Today is a substitute bank holiday.\n\nTwo people pull a Christmas cracker, there’s a small bang and out tumbles a paper crown. A remarkably serious family lunch can follow, conducted entirely by people in colourful paper hats."
+      ],
+      "texts": [
+        "Праздник выпал на выходной (25.12.2027). Сегодня перенесённый банковский выходной.\n\nДвое тянут за концы рождественской хлопушки, раздаётся хлопок, и на стол выпадает бумажная корона. Дальше возможна совершенно серьёзная семейная беседа, хотя все за столом в разноцветных колпаках."
+      ]
     },
     {
       "id": "gb-boxing-observed",
@@ -236,7 +356,13 @@
       },
       "nonWorking": true,
       "region": "england-and-wales",
-      "observedFor": "2027-12-26"
+      "observedFor": "2027-12-26",
+      "textsEn": [
+        "The holiday falls on a weekend (December 26, 2027). Today is a substitute bank holiday.\n\nOn Boxing Day, yesterday’s roast may come back as a sandwich. A long walk, a football match and the search for the last roast potato are all perfectly respectable plans for December 26."
+      ],
+      "texts": [
+        "Праздник выпал на выходной (26.12.2027). Сегодня перенесённый банковский выходной.\n\nВ День подарков вчерашнее жаркое часто возвращается на стол уже в виде сэндвича. Прогулка, футбол и поиски последней печёной картофелины — вполне солидные планы на 26 декабря."
+      ]
     },
     {
       "id": "gb-new-year",
@@ -248,7 +374,15 @@
         "en": "New Year’s Day"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "In Scotland, the first person through the door after midnight has a special role. A first-footer might bring shortbread, a drink or a piece of coal for warmth and good luck.",
+        "By the time the last verse of Auld Lang Syne comes round, quite a few singers have run out of words. A good hum and a warm hand to hold will get you to the end."
+      ],
+      "texts": [
+        "В Шотландии у первого гостя после полуночи особая роль. На счастье он может принести песочное печенье, напиток или кусочек угля, чтобы в доме было тепло.",
+        "К последнему куплету новогодней песни Auld Lang Syne слова помнят уже немногие. Можно просто напевать мелодию и покрепче держать за руку того, кто рядом."
+      ]
     },
     {
       "id": "gb-patrick",
@@ -260,7 +394,13 @@
         "en": "St Patrick’s Day"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "March 17 is a bank holiday in Northern Ireland. Listen to a parade from a street away and you may hear the drums well before the first flash of green comes round the corner."
+      ],
+      "texts": [
+        "17 марта в Северной Ирландии выходной. На соседней с парадом улице уже слышны барабаны, хотя первые зелёные шляпы ещё даже не показались из-за угла."
+      ]
     },
     {
       "id": "gb-good-friday",
@@ -272,7 +412,13 @@
         "en": "Good Friday"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "On Good Friday, many British bakeries smell of cinnamon and dried fruit. The cross on a hot cross bun is a small reminder of the meaning of this quiet day in Holy Week."
+      ],
+      "texts": [
+        "В Страстную пятницу из британских пекарен доносится запах корицы и изюма. Светлый крест на пряной булочке напоминает о смысле этого дня Страстной недели."
+      ]
     },
     {
       "id": "gb-easter-monday",
@@ -284,7 +430,13 @@
         "en": "Easter Monday"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "Easter Monday makes a four-day weekend with Good Friday in England, Wales and Northern Ireland. A family trip across the Scottish border can be a quick lesson in how local bank holidays work."
+      ],
+      "texts": [
+        "В Англии, Уэльсе и Северной Ирландии от Страстной пятницы до Пасхального понедельника тянутся четыре выходных. Стоит пересечь границу Шотландии, и календарь банковских выходных уже другой."
+      ]
     },
     {
       "id": "gb-early-may",
@@ -296,7 +448,13 @@
         "en": "Early May bank holiday"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "Watch a maypole dance from above and the paths of the dancers make a pattern. Watch the pole itself and the same pattern slowly appears in coloured ribbons."
+      ],
+      "texts": [
+        "Если смотреть на танец вокруг майского дерева сверху, видно, как танцоры выписывают узор. А на самом столбе этот же рисунок постепенно складывается из цветных лент."
+      ]
     },
     {
       "id": "gb-spring",
@@ -308,7 +466,13 @@
         "en": "Spring bank holiday"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "The late May bank holiday gives a British picnic party three days to find a gap in the rain. Packing a flask and sunglasses in the same bag suddenly makes perfect sense."
+      ],
+      "texts": [
+        "В конце мая у любителей пикников есть длинные выходные, чтобы поймать паузу между дождями. Термос и солнечные очки в одной сумке выглядят вполне логично."
+      ]
     },
     {
       "id": "gb-boyne",
@@ -320,7 +484,13 @@
         "en": "Battle of the Boyne (Orangemen’s Day)"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "In Northern Ireland, July 12 is often simply called the Twelfth. The parades commemorate the Battle of the Boyne in 1690. The date carries different meanings for different communities."
+      ],
+      "texts": [
+        "В Северной Ирландии 12 июля часто называют просто Двенадцатым. В этот день проходят шествия в память о битве на реке Бойн в 1690 году. В разных общинах к этой дате относятся по-разному."
+      ]
     },
     {
       "id": "gb-boyne-observed",
@@ -333,7 +503,13 @@
       },
       "nonWorking": true,
       "region": "northern-ireland",
-      "observedFor": "2026-07-12"
+      "observedFor": "2026-07-12",
+      "textsEn": [
+        "The holiday falls on a weekend (July 12, 2026). Today is a substitute bank holiday.\n\nIn Northern Ireland, July 12 is often simply called the Twelfth. The parades commemorate the Battle of the Boyne in 1690. The date carries different meanings for different communities."
+      ],
+      "texts": [
+        "Праздник выпал на выходной (12.07.2026). Сегодня перенесённый банковский выходной.\n\nВ Северной Ирландии 12 июля часто называют просто Двенадцатым. В этот день проходят шествия в память о битве на реке Бойн в 1690 году. В разных общинах к этой дате относятся по-разному."
+      ]
     },
     {
       "id": "gb-summer",
@@ -345,7 +521,13 @@
         "en": "Summer bank holiday"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "Scotland takes its summer bank holiday on the first Monday in August. England, Wales and Northern Ireland wait for the last. Check both calendars before promising to meet halfway."
+      ],
+      "texts": [
+        "В Шотландии летний банковский выходной приходится на первый понедельник августа, в Англии, Уэльсе и Северной Ирландии — на последний. Прежде чем договариваться о встрече на полпути, сверьте календари."
+      ]
     },
     {
       "id": "gb-christmas",
@@ -357,7 +539,15 @@
         "en": "Christmas Day"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "Two people pull a Christmas cracker, there’s a small bang and out tumbles a paper crown. A remarkably serious family lunch can follow, conducted entirely by people in colourful paper hats.",
+        "If the smallest person at the table has a paper crown slipping down over their eyes, a single fold at the back will usually do it. There. Christmas dinner can begin."
+      ],
+      "texts": [
+        "Двое тянут за концы рождественской хлопушки, раздаётся хлопок, и на стол выпадает бумажная корона. Дальше возможна совершенно серьёзная семейная беседа, хотя все за столом в разноцветных колпаках.",
+        "Если у самого маленького гостя бумажная корона сползает на глаза, достаточно сделать сзади одну складочку. Ну вот, теперь можно начинать рождественский обед."
+      ]
     },
     {
       "id": "gb-boxing",
@@ -369,7 +559,15 @@
         "en": "Boxing Day"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "On Boxing Day, yesterday’s roast may come back as a sandwich. A long walk, a football match and the search for the last roast potato are all perfectly respectable plans for December 26.",
+        "The best bit of Boxing Day can be trying out yesterday’s presents together. A board game, a new pair of walking boots or a book read aloud all work beautifully."
+      ],
+      "texts": [
+        "В День подарков вчерашнее жаркое часто возвращается на стол уже в виде сэндвича. Прогулка, футбол и поиски последней печёной картофелины — вполне солидные планы на 26 декабря.",
+        "На второй день Рождества можно вместе испытать вчерашние подарки. Сыграть в настольную игру, обкатать на прогулке новые ботинки или почитать вслух книжку."
+      ]
     },
     {
       "id": "gb-boxing-observed",
@@ -382,7 +580,13 @@
       },
       "nonWorking": true,
       "region": "northern-ireland",
-      "observedFor": "2026-12-26"
+      "observedFor": "2026-12-26",
+      "textsEn": [
+        "The holiday falls on a weekend (December 26, 2026). Today is a substitute bank holiday.\n\nOn Boxing Day, yesterday’s roast may come back as a sandwich. A long walk, a football match and the search for the last roast potato are all perfectly respectable plans for December 26."
+      ],
+      "texts": [
+        "Праздник выпал на выходной (26.12.2026). Сегодня перенесённый банковский выходной.\n\nВ День подарков вчерашнее жаркое часто возвращается на стол уже в виде сэндвича. Прогулка, футбол и поиски последней печёной картофелины — вполне солидные планы на 26 декабря."
+      ]
     },
     {
       "id": "gb-new-year",
@@ -394,7 +598,15 @@
         "en": "New Year’s Day"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "In Scotland, the first person through the door after midnight has a special role. A first-footer might bring shortbread, a drink or a piece of coal for warmth and good luck.",
+        "By the time the last verse of Auld Lang Syne comes round, quite a few singers have run out of words. A good hum and a warm hand to hold will get you to the end."
+      ],
+      "texts": [
+        "В Шотландии у первого гостя после полуночи особая роль. На счастье он может принести песочное печенье, напиток или кусочек угля, чтобы в доме было тепло.",
+        "К последнему куплету новогодней песни Auld Lang Syne слова помнят уже немногие. Можно просто напевать мелодию и покрепче держать за руку того, кто рядом."
+      ]
     },
     {
       "id": "gb-patrick",
@@ -406,7 +618,13 @@
         "en": "St Patrick’s Day"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "March 17 is a bank holiday in Northern Ireland. Listen to a parade from a street away and you may hear the drums well before the first flash of green comes round the corner."
+      ],
+      "texts": [
+        "17 марта в Северной Ирландии выходной. На соседней с парадом улице уже слышны барабаны, хотя первые зелёные шляпы ещё даже не показались из-за угла."
+      ]
     },
     {
       "id": "gb-good-friday",
@@ -418,7 +636,13 @@
         "en": "Good Friday"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "On Good Friday, many British bakeries smell of cinnamon and dried fruit. The cross on a hot cross bun is a small reminder of the meaning of this quiet day in Holy Week."
+      ],
+      "texts": [
+        "В Страстную пятницу из британских пекарен доносится запах корицы и изюма. Светлый крест на пряной булочке напоминает о смысле этого дня Страстной недели."
+      ]
     },
     {
       "id": "gb-easter-monday",
@@ -430,7 +654,13 @@
         "en": "Easter Monday"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "Easter Monday makes a four-day weekend with Good Friday in England, Wales and Northern Ireland. A family trip across the Scottish border can be a quick lesson in how local bank holidays work."
+      ],
+      "texts": [
+        "В Англии, Уэльсе и Северной Ирландии от Страстной пятницы до Пасхального понедельника тянутся четыре выходных. Стоит пересечь границу Шотландии, и календарь банковских выходных уже другой."
+      ]
     },
     {
       "id": "gb-early-may",
@@ -442,7 +672,13 @@
         "en": "Early May bank holiday"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "Watch a maypole dance from above and the paths of the dancers make a pattern. Watch the pole itself and the same pattern slowly appears in coloured ribbons."
+      ],
+      "texts": [
+        "Если смотреть на танец вокруг майского дерева сверху, видно, как танцоры выписывают узор. А на самом столбе этот же рисунок постепенно складывается из цветных лент."
+      ]
     },
     {
       "id": "gb-spring",
@@ -454,7 +690,13 @@
         "en": "Spring bank holiday"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "The late May bank holiday gives a British picnic party three days to find a gap in the rain. Packing a flask and sunglasses in the same bag suddenly makes perfect sense."
+      ],
+      "texts": [
+        "В конце мая у любителей пикников есть длинные выходные, чтобы поймать паузу между дождями. Термос и солнечные очки в одной сумке выглядят вполне логично."
+      ]
     },
     {
       "id": "gb-boyne",
@@ -466,7 +708,13 @@
         "en": "Battle of the Boyne (Orangemen’s Day)"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "In Northern Ireland, July 12 is often simply called the Twelfth. The parades commemorate the Battle of the Boyne in 1690. The date carries different meanings for different communities."
+      ],
+      "texts": [
+        "В Северной Ирландии 12 июля часто называют просто Двенадцатым. В этот день проходят шествия в память о битве на реке Бойн в 1690 году. В разных общинах к этой дате относятся по-разному."
+      ]
     },
     {
       "id": "gb-summer",
@@ -478,7 +726,13 @@
         "en": "Summer bank holiday"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "Scotland takes its summer bank holiday on the first Monday in August. England, Wales and Northern Ireland wait for the last. Check both calendars before promising to meet halfway."
+      ],
+      "texts": [
+        "В Шотландии летний банковский выходной приходится на первый понедельник августа, в Англии, Уэльсе и Северной Ирландии — на последний. Прежде чем договариваться о встрече на полпути, сверьте календари."
+      ]
     },
     {
       "id": "gb-christmas",
@@ -490,7 +744,15 @@
         "en": "Christmas Day"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "Two people pull a Christmas cracker, there’s a small bang and out tumbles a paper crown. A remarkably serious family lunch can follow, conducted entirely by people in colourful paper hats.",
+        "If the smallest person at the table has a paper crown slipping down over their eyes, a single fold at the back will usually do it. There. Christmas dinner can begin."
+      ],
+      "texts": [
+        "Двое тянут за концы рождественской хлопушки, раздаётся хлопок, и на стол выпадает бумажная корона. Дальше возможна совершенно серьёзная семейная беседа, хотя все за столом в разноцветных колпаках.",
+        "Если у самого маленького гостя бумажная корона сползает на глаза, достаточно сделать сзади одну складочку. Ну вот, теперь можно начинать рождественский обед."
+      ]
     },
     {
       "id": "gb-boxing",
@@ -502,7 +764,15 @@
         "en": "Boxing Day"
       },
       "nonWorking": true,
-      "region": "northern-ireland"
+      "region": "northern-ireland",
+      "textsEn": [
+        "On Boxing Day, yesterday’s roast may come back as a sandwich. A long walk, a football match and the search for the last roast potato are all perfectly respectable plans for December 26.",
+        "The best bit of Boxing Day can be trying out yesterday’s presents together. A board game, a new pair of walking boots or a book read aloud all work beautifully."
+      ],
+      "texts": [
+        "В День подарков вчерашнее жаркое часто возвращается на стол уже в виде сэндвича. Прогулка, футбол и поиски последней печёной картофелины — вполне солидные планы на 26 декабря.",
+        "На второй день Рождества можно вместе испытать вчерашние подарки. Сыграть в настольную игру, обкатать на прогулке новые ботинки или почитать вслух книжку."
+      ]
     },
     {
       "id": "gb-christmas-observed",
@@ -515,7 +785,13 @@
       },
       "nonWorking": true,
       "region": "northern-ireland",
-      "observedFor": "2027-12-25"
+      "observedFor": "2027-12-25",
+      "textsEn": [
+        "The holiday falls on a weekend (December 25, 2027). Today is a substitute bank holiday.\n\nTwo people pull a Christmas cracker, there’s a small bang and out tumbles a paper crown. A remarkably serious family lunch can follow, conducted entirely by people in colourful paper hats."
+      ],
+      "texts": [
+        "Праздник выпал на выходной (25.12.2027). Сегодня перенесённый банковский выходной.\n\nДвое тянут за концы рождественской хлопушки, раздаётся хлопок, и на стол выпадает бумажная корона. Дальше возможна совершенно серьёзная семейная беседа, хотя все за столом в разноцветных колпаках."
+      ]
     },
     {
       "id": "gb-boxing-observed",
@@ -528,7 +804,13 @@
       },
       "nonWorking": true,
       "region": "northern-ireland",
-      "observedFor": "2027-12-26"
+      "observedFor": "2027-12-26",
+      "textsEn": [
+        "The holiday falls on a weekend (December 26, 2027). Today is a substitute bank holiday.\n\nOn Boxing Day, yesterday’s roast may come back as a sandwich. A long walk, a football match and the search for the last roast potato are all perfectly respectable plans for December 26."
+      ],
+      "texts": [
+        "Праздник выпал на выходной (26.12.2027). Сегодня перенесённый банковский выходной.\n\nВ День подарков вчерашнее жаркое часто возвращается на стол уже в виде сэндвича. Прогулка, футбол и поиски последней печёной картофелины — вполне солидные планы на 26 декабря."
+      ]
     },
     {
       "id": "gb-new-year",
@@ -540,7 +822,15 @@
         "en": "New Year’s Day"
       },
       "nonWorking": true,
-      "region": "scotland"
+      "region": "scotland",
+      "textsEn": [
+        "In Scotland, the first person through the door after midnight has a special role. A first-footer might bring shortbread, a drink or a piece of coal for warmth and good luck.",
+        "By the time the last verse of Auld Lang Syne comes round, quite a few singers have run out of words. A good hum and a warm hand to hold will get you to the end."
+      ],
+      "texts": [
+        "В Шотландии у первого гостя после полуночи особая роль. На счастье он может принести песочное печенье, напиток или кусочек угля, чтобы в доме было тепло.",
+        "К последнему куплету новогодней песни Auld Lang Syne слова помнят уже немногие. Можно просто напевать мелодию и покрепче держать за руку того, кто рядом."
+      ]
     },
     {
       "id": "gb-second-january",
@@ -552,7 +842,13 @@
         "en": "2nd January"
       },
       "nonWorking": true,
-      "region": "scotland"
+      "region": "scotland",
+      "textsEn": [
+        "Scotland gives the new year a little more room. January 2 is a bank holiday too, so there’s time for a second round of visits or a long walk after Hogmanay."
+      ],
+      "texts": [
+        "В Шотландии у Нового года чуть больше места в календаре. Второе января здесь тоже банковский выходной. После Хогманая можно ещё раз заглянуть к друзьям или устроить долгую прогулку."
+      ]
     },
     {
       "id": "gb-good-friday",
@@ -564,7 +860,13 @@
         "en": "Good Friday"
       },
       "nonWorking": true,
-      "region": "scotland"
+      "region": "scotland",
+      "textsEn": [
+        "On Good Friday, many British bakeries smell of cinnamon and dried fruit. The cross on a hot cross bun is a small reminder of the meaning of this quiet day in Holy Week."
+      ],
+      "texts": [
+        "В Страстную пятницу из британских пекарен доносится запах корицы и изюма. Светлый крест на пряной булочке напоминает о смысле этого дня Страстной недели."
+      ]
     },
     {
       "id": "gb-early-may",
@@ -576,7 +878,13 @@
         "en": "Early May bank holiday"
       },
       "nonWorking": true,
-      "region": "scotland"
+      "region": "scotland",
+      "textsEn": [
+        "Watch a maypole dance from above and the paths of the dancers make a pattern. Watch the pole itself and the same pattern slowly appears in coloured ribbons."
+      ],
+      "texts": [
+        "Если смотреть на танец вокруг майского дерева сверху, видно, как танцоры выписывают узор. А на самом столбе этот же рисунок постепенно складывается из цветных лент."
+      ]
     },
     {
       "id": "gb-spring",
@@ -588,7 +896,13 @@
         "en": "Spring bank holiday"
       },
       "nonWorking": true,
-      "region": "scotland"
+      "region": "scotland",
+      "textsEn": [
+        "The late May bank holiday gives a British picnic party three days to find a gap in the rain. Packing a flask and sunglasses in the same bag suddenly makes perfect sense."
+      ],
+      "texts": [
+        "В конце мая у любителей пикников есть длинные выходные, чтобы поймать паузу между дождями. Термос и солнечные очки в одной сумке выглядят вполне логично."
+      ]
     },
     {
       "id": "gb-world-cup-2026",
@@ -600,7 +914,13 @@
         "en": "World Cup bank holiday"
       },
       "nonWorking": true,
-      "region": "scotland"
+      "region": "scotland",
+      "textsEn": [
+        "A football fixture made it into the Scottish bank holiday calendar. This one-off Monday in June marks Scotland’s return to the men’s World Cup finals for the first time since 1998."
+      ],
+      "texts": [
+        "Футбол попал в шотландский календарь банковских выходных. Этот июньский понедельник сделали выходным в честь первого с 1998 года участия мужской сборной Шотландии в финальной части чемпионата мира."
+      ]
     },
     {
       "id": "gb-summer",
@@ -612,7 +932,13 @@
         "en": "Summer bank holiday"
       },
       "nonWorking": true,
-      "region": "scotland"
+      "region": "scotland",
+      "textsEn": [
+        "Scotland takes its summer bank holiday on the first Monday in August. England, Wales and Northern Ireland wait for the last. Check both calendars before promising to meet halfway."
+      ],
+      "texts": [
+        "В Шотландии летний банковский выходной приходится на первый понедельник августа, в Англии, Уэльсе и Северной Ирландии — на последний. Прежде чем договариваться о встрече на полпути, сверьте календари."
+      ]
     },
     {
       "id": "gb-andrew",
@@ -624,7 +950,13 @@
         "en": "St Andrew’s Day"
       },
       "nonWorking": true,
-      "region": "scotland"
+      "region": "scotland",
+      "textsEn": [
+        "Look up at Scotland’s flag and you’ll see a white diagonal cross on blue. The Saltire is the cross of St Andrew, Scotland’s patron saint, whose day falls on November 30."
+      ],
+      "texts": [
+        "На синем флаге Шотландии виден белый косой крест. Это крест святого Андрея, покровителя страны. Его день отмечают 30 ноября."
+      ]
     },
     {
       "id": "gb-christmas",
@@ -636,7 +968,15 @@
         "en": "Christmas Day"
       },
       "nonWorking": true,
-      "region": "scotland"
+      "region": "scotland",
+      "textsEn": [
+        "Two people pull a Christmas cracker, there’s a small bang and out tumbles a paper crown. A remarkably serious family lunch can follow, conducted entirely by people in colourful paper hats.",
+        "If the smallest person at the table has a paper crown slipping down over their eyes, a single fold at the back will usually do it. There. Christmas dinner can begin."
+      ],
+      "texts": [
+        "Двое тянут за концы рождественской хлопушки, раздаётся хлопок, и на стол выпадает бумажная корона. Дальше возможна совершенно серьёзная семейная беседа, хотя все за столом в разноцветных колпаках.",
+        "Если у самого маленького гостя бумажная корона сползает на глаза, достаточно сделать сзади одну складочку. Ну вот, теперь можно начинать рождественский обед."
+      ]
     },
     {
       "id": "gb-boxing",
@@ -648,7 +988,15 @@
         "en": "Boxing Day"
       },
       "nonWorking": true,
-      "region": "scotland"
+      "region": "scotland",
+      "textsEn": [
+        "On Boxing Day, yesterday’s roast may come back as a sandwich. A long walk, a football match and the search for the last roast potato are all perfectly respectable plans for December 26.",
+        "The best bit of Boxing Day can be trying out yesterday’s presents together. A board game, a new pair of walking boots or a book read aloud all work beautifully."
+      ],
+      "texts": [
+        "В День подарков вчерашнее жаркое часто возвращается на стол уже в виде сэндвича. Прогулка, футбол и поиски последней печёной картофелины — вполне солидные планы на 26 декабря.",
+        "На второй день Рождества можно вместе испытать вчерашние подарки. Сыграть в настольную игру, обкатать на прогулке новые ботинки или почитать вслух книжку."
+      ]
     },
     {
       "id": "gb-boxing-observed",
@@ -661,7 +1009,13 @@
       },
       "nonWorking": true,
       "region": "scotland",
-      "observedFor": "2026-12-26"
+      "observedFor": "2026-12-26",
+      "textsEn": [
+        "The holiday falls on a weekend (December 26, 2026). Today is a substitute bank holiday.\n\nOn Boxing Day, yesterday’s roast may come back as a sandwich. A long walk, a football match and the search for the last roast potato are all perfectly respectable plans for December 26."
+      ],
+      "texts": [
+        "Праздник выпал на выходной (26.12.2026). Сегодня перенесённый банковский выходной.\n\nВ День подарков вчерашнее жаркое часто возвращается на стол уже в виде сэндвича. Прогулка, футбол и поиски последней печёной картофелины — вполне солидные планы на 26 декабря."
+      ]
     },
     {
       "id": "gb-new-year",
@@ -673,7 +1027,15 @@
         "en": "New Year’s Day"
       },
       "nonWorking": true,
-      "region": "scotland"
+      "region": "scotland",
+      "textsEn": [
+        "In Scotland, the first person through the door after midnight has a special role. A first-footer might bring shortbread, a drink or a piece of coal for warmth and good luck.",
+        "By the time the last verse of Auld Lang Syne comes round, quite a few singers have run out of words. A good hum and a warm hand to hold will get you to the end."
+      ],
+      "texts": [
+        "В Шотландии у первого гостя после полуночи особая роль. На счастье он может принести песочное печенье, напиток или кусочек угля, чтобы в доме было тепло.",
+        "К последнему куплету новогодней песни Auld Lang Syne слова помнят уже немногие. Можно просто напевать мелодию и покрепче держать за руку того, кто рядом."
+      ]
     },
     {
       "id": "gb-second-january",
@@ -685,7 +1047,13 @@
         "en": "2nd January"
       },
       "nonWorking": true,
-      "region": "scotland"
+      "region": "scotland",
+      "textsEn": [
+        "Scotland gives the new year a little more room. January 2 is a bank holiday too, so there’s time for a second round of visits or a long walk after Hogmanay."
+      ],
+      "texts": [
+        "В Шотландии у Нового года чуть больше места в календаре. Второе января здесь тоже банковский выходной. После Хогманая можно ещё раз заглянуть к друзьям или устроить долгую прогулку."
+      ]
     },
     {
       "id": "gb-second-january-observed",
@@ -698,7 +1066,13 @@
       },
       "nonWorking": true,
       "region": "scotland",
-      "observedFor": "2027-01-02"
+      "observedFor": "2027-01-02",
+      "textsEn": [
+        "The holiday falls on a weekend (January 2, 2027). Today is a substitute bank holiday.\n\nScotland gives the new year a little more room. January 2 is a bank holiday too, so there’s time for a second round of visits or a long walk after Hogmanay."
+      ],
+      "texts": [
+        "Праздник выпал на выходной (02.01.2027). Сегодня перенесённый банковский выходной.\n\nВ Шотландии у Нового года чуть больше места в календаре. Второе января здесь тоже банковский выходной. После Хогманая можно ещё раз заглянуть к друзьям или устроить долгую прогулку."
+      ]
     },
     {
       "id": "gb-good-friday",
@@ -710,7 +1084,13 @@
         "en": "Good Friday"
       },
       "nonWorking": true,
-      "region": "scotland"
+      "region": "scotland",
+      "textsEn": [
+        "On Good Friday, many British bakeries smell of cinnamon and dried fruit. The cross on a hot cross bun is a small reminder of the meaning of this quiet day in Holy Week."
+      ],
+      "texts": [
+        "В Страстную пятницу из британских пекарен доносится запах корицы и изюма. Светлый крест на пряной булочке напоминает о смысле этого дня Страстной недели."
+      ]
     },
     {
       "id": "gb-early-may",
@@ -722,7 +1102,13 @@
         "en": "Early May bank holiday"
       },
       "nonWorking": true,
-      "region": "scotland"
+      "region": "scotland",
+      "textsEn": [
+        "Watch a maypole dance from above and the paths of the dancers make a pattern. Watch the pole itself and the same pattern slowly appears in coloured ribbons."
+      ],
+      "texts": [
+        "Если смотреть на танец вокруг майского дерева сверху, видно, как танцоры выписывают узор. А на самом столбе этот же рисунок постепенно складывается из цветных лент."
+      ]
     },
     {
       "id": "gb-spring",
@@ -734,7 +1120,13 @@
         "en": "Spring bank holiday"
       },
       "nonWorking": true,
-      "region": "scotland"
+      "region": "scotland",
+      "textsEn": [
+        "The late May bank holiday gives a British picnic party three days to find a gap in the rain. Packing a flask and sunglasses in the same bag suddenly makes perfect sense."
+      ],
+      "texts": [
+        "В конце мая у любителей пикников есть длинные выходные, чтобы поймать паузу между дождями. Термос и солнечные очки в одной сумке выглядят вполне логично."
+      ]
     },
     {
       "id": "gb-summer",
@@ -746,7 +1138,13 @@
         "en": "Summer bank holiday"
       },
       "nonWorking": true,
-      "region": "scotland"
+      "region": "scotland",
+      "textsEn": [
+        "Scotland takes its summer bank holiday on the first Monday in August. England, Wales and Northern Ireland wait for the last. Check both calendars before promising to meet halfway."
+      ],
+      "texts": [
+        "В Шотландии летний банковский выходной приходится на первый понедельник августа, в Англии, Уэльсе и Северной Ирландии — на последний. Прежде чем договариваться о встрече на полпути, сверьте календари."
+      ]
     },
     {
       "id": "gb-andrew",
@@ -758,7 +1156,13 @@
         "en": "St Andrew’s Day"
       },
       "nonWorking": true,
-      "region": "scotland"
+      "region": "scotland",
+      "textsEn": [
+        "Look up at Scotland’s flag and you’ll see a white diagonal cross on blue. The Saltire is the cross of St Andrew, Scotland’s patron saint, whose day falls on November 30."
+      ],
+      "texts": [
+        "На синем флаге Шотландии виден белый косой крест. Это крест святого Андрея, покровителя страны. Его день отмечают 30 ноября."
+      ]
     },
     {
       "id": "gb-christmas",
@@ -770,7 +1174,15 @@
         "en": "Christmas Day"
       },
       "nonWorking": true,
-      "region": "scotland"
+      "region": "scotland",
+      "textsEn": [
+        "Two people pull a Christmas cracker, there’s a small bang and out tumbles a paper crown. A remarkably serious family lunch can follow, conducted entirely by people in colourful paper hats.",
+        "If the smallest person at the table has a paper crown slipping down over their eyes, a single fold at the back will usually do it. There. Christmas dinner can begin."
+      ],
+      "texts": [
+        "Двое тянут за концы рождественской хлопушки, раздаётся хлопок, и на стол выпадает бумажная корона. Дальше возможна совершенно серьёзная семейная беседа, хотя все за столом в разноцветных колпаках.",
+        "Если у самого маленького гостя бумажная корона сползает на глаза, достаточно сделать сзади одну складочку. Ну вот, теперь можно начинать рождественский обед."
+      ]
     },
     {
       "id": "gb-boxing",
@@ -782,7 +1194,15 @@
         "en": "Boxing Day"
       },
       "nonWorking": true,
-      "region": "scotland"
+      "region": "scotland",
+      "textsEn": [
+        "On Boxing Day, yesterday’s roast may come back as a sandwich. A long walk, a football match and the search for the last roast potato are all perfectly respectable plans for December 26.",
+        "The best bit of Boxing Day can be trying out yesterday’s presents together. A board game, a new pair of walking boots or a book read aloud all work beautifully."
+      ],
+      "texts": [
+        "В День подарков вчерашнее жаркое часто возвращается на стол уже в виде сэндвича. Прогулка, футбол и поиски последней печёной картофелины — вполне солидные планы на 26 декабря.",
+        "На второй день Рождества можно вместе испытать вчерашние подарки. Сыграть в настольную игру, обкатать на прогулке новые ботинки или почитать вслух книжку."
+      ]
     },
     {
       "id": "gb-christmas-observed",
@@ -795,7 +1215,13 @@
       },
       "nonWorking": true,
       "region": "scotland",
-      "observedFor": "2027-12-25"
+      "observedFor": "2027-12-25",
+      "textsEn": [
+        "The holiday falls on a weekend (December 25, 2027). Today is a substitute bank holiday.\n\nTwo people pull a Christmas cracker, there’s a small bang and out tumbles a paper crown. A remarkably serious family lunch can follow, conducted entirely by people in colourful paper hats."
+      ],
+      "texts": [
+        "Праздник выпал на выходной (25.12.2027). Сегодня перенесённый банковский выходной.\n\nДвое тянут за концы рождественской хлопушки, раздаётся хлопок, и на стол выпадает бумажная корона. Дальше возможна совершенно серьёзная семейная беседа, хотя все за столом в разноцветных колпаках."
+      ]
     },
     {
       "id": "gb-boxing-observed",
@@ -808,7 +1234,13 @@
       },
       "nonWorking": true,
       "region": "scotland",
-      "observedFor": "2027-12-26"
+      "observedFor": "2027-12-26",
+      "textsEn": [
+        "The holiday falls on a weekend (December 26, 2027). Today is a substitute bank holiday.\n\nOn Boxing Day, yesterday’s roast may come back as a sandwich. A long walk, a football match and the search for the last roast potato are all perfectly respectable plans for December 26."
+      ],
+      "texts": [
+        "Праздник выпал на выходной (26.12.2027). Сегодня перенесённый банковский выходной.\n\nВ День подарков вчерашнее жаркое часто возвращается на стол уже в виде сэндвича. Прогулка, футбол и поиски последней печёной картофелины — вполне солидные планы на 26 декабря."
+      ]
     }
   ],
   "observances": [
@@ -821,7 +1253,13 @@
         "ru": "Международный день памяти жертв Холокоста",
         "en": "International Holocaust Remembrance Day"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "January 27 marks the liberation of Auschwitz-Birkenau in 1945. Reading a survivor’s account can restore the details behind a name, from a childhood street to the sound of a parent’s voice."
+      ],
+      "texts": [
+        "27 января 1945 года был освобождён лагерь Аушвиц-Биркенау. В воспоминаниях выживших за именами вновь проступают детали жизни — улица детства, голос отца или матери."
+      ]
     },
     {
       "id": "gb-nurses",
@@ -832,7 +1270,13 @@
         "ru": "Международный день медицинской сестры",
         "en": "International Nurses Day"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "International Nurses Day falls on Florence Nightingale’s birthday. Her skill with statistics helped make patterns of illness visible. A carefully drawn chart could tell a story that pages of numbers could hide."
+      ],
+      "texts": [
+        "Международный день медсестёр отмечают в день рождения Флоренс Найтингейл. Она умела работать со статистикой. На её диаграммах становилось видно то, что легко пропустить на страницах числовых таблиц."
+      ]
     },
     {
       "id": "gb-teachers",
@@ -843,7 +1287,13 @@
         "ru": "Всемирный день учителя",
         "en": "World Teachers’ Day"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Think back to a teacher who made a difficult idea click. Chances are you can still picture the drawing, the experiment or the slightly ridiculous example that finally did it."
+      ],
+      "texts": [
+        "Вспомните учителя, с которым сложная тема вдруг стала понятной. Наверняка в памяти всплывёт рисунок на доске, опыт или смешной пример, после которого всё встало на место."
+      ]
     },
     {
       "id": "gb-bonfire",
@@ -854,7 +1304,13 @@
         "ru": "Ночь Гая Фокса",
         "en": "Bonfire Night"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Remember, remember the fifth of November. The rhyme recalls the failed Gunpowder Plot of 1605. Today the soundtrack is usually the crackle of a bonfire and the long whistle before a firework bursts."
+      ],
+      "texts": [
+        "«Помни, помни пятое ноября» — так начинается английская считалка о неудавшемся Пороховом заговоре 1605 года. Сейчас у вечера свой звук — треск костра и долгий свист перед вспышкой фейерверка."
+      ]
     },
     {
       "id": "gb-armistice",
@@ -865,7 +1321,13 @@
         "ru": "День перемирия",
         "en": "Armistice Day"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "At eleven on the eleventh day of the eleventh month, people across Britain pause for two minutes. In a busy station, the sudden quiet can be more striking than any speech."
+      ],
+      "texts": [
+        "В одиннадцать часов одиннадцатого дня одиннадцатого месяца в Британии наступают две минуты молчания. На оживлённом вокзале эта внезапная тишина порой сильнее любой речи."
+      ]
     },
     {
       "id": "gb-holocaust",
@@ -876,7 +1338,13 @@
         "ru": "Международный день памяти жертв Холокоста",
         "en": "International Holocaust Remembrance Day"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "January 27 marks the liberation of Auschwitz-Birkenau in 1945. Reading a survivor’s account can restore the details behind a name, from a childhood street to the sound of a parent’s voice."
+      ],
+      "texts": [
+        "27 января 1945 года был освобождён лагерь Аушвиц-Биркенау. В воспоминаниях выживших за именами вновь проступают детали жизни — улица детства, голос отца или матери."
+      ]
     },
     {
       "id": "gb-nurses",
@@ -887,7 +1355,13 @@
         "ru": "Международный день медицинской сестры",
         "en": "International Nurses Day"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "International Nurses Day falls on Florence Nightingale’s birthday. Her skill with statistics helped make patterns of illness visible. A carefully drawn chart could tell a story that pages of numbers could hide."
+      ],
+      "texts": [
+        "Международный день медсестёр отмечают в день рождения Флоренс Найтингейл. Она умела работать со статистикой. На её диаграммах становилось видно то, что легко пропустить на страницах числовых таблиц."
+      ]
     },
     {
       "id": "gb-teachers",
@@ -898,7 +1372,13 @@
         "ru": "Всемирный день учителя",
         "en": "World Teachers’ Day"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Think back to a teacher who made a difficult idea click. Chances are you can still picture the drawing, the experiment or the slightly ridiculous example that finally did it."
+      ],
+      "texts": [
+        "Вспомните учителя, с которым сложная тема вдруг стала понятной. Наверняка в памяти всплывёт рисунок на доске, опыт или смешной пример, после которого всё встало на место."
+      ]
     },
     {
       "id": "gb-bonfire",
@@ -909,7 +1389,13 @@
         "ru": "Ночь Гая Фокса",
         "en": "Bonfire Night"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Remember, remember the fifth of November. The rhyme recalls the failed Gunpowder Plot of 1605. Today the soundtrack is usually the crackle of a bonfire and the long whistle before a firework bursts."
+      ],
+      "texts": [
+        "«Помни, помни пятое ноября» — так начинается английская считалка о неудавшемся Пороховом заговоре 1605 года. Сейчас у вечера свой звук — треск костра и долгий свист перед вспышкой фейерверка."
+      ]
     },
     {
       "id": "gb-armistice",
@@ -920,7 +1406,13 @@
         "ru": "День перемирия",
         "en": "Armistice Day"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "At eleven on the eleventh day of the eleventh month, people across Britain pause for two minutes. In a busy station, the sudden quiet can be more striking than any speech."
+      ],
+      "texts": [
+        "В одиннадцать часов одиннадцатого дня одиннадцатого месяца в Британии наступают две минуты молчания. На оживлённом вокзале эта внезапная тишина порой сильнее любой речи."
+      ]
     }
   ]
 }

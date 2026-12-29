@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "version": 2026122801,
+  "version": 2026122802,
   "country": "ru",
   "years": [
     2026,
@@ -16,7 +16,14 @@
         "ru": "Новый год",
         "en": "New Year’s Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The clock on Moscow’s Spasskaya Tower begins to chime. In the next twelve strokes there’s a wish to make, a glass to raise and, somewhere in the kitchen, a bowl of Olivier salad big enough to see the family through January.",
+        "Someone has fallen asleep on the sofa with ten minutes to go. There’s always a small debate about waking them. Then the first chime sounds and somehow everyone is there."
+      ],
+      "texts": [
+        "Единственная ночь в году, когда загадывать желание — это не суеверие, а национальная традиция. Успей за 12 ударов курантов написать желание на бумажке, сжечь её, бросить пепел в шампанское и выпить.\n\nСпойлер: с первого раза почти ни у кого не получается. Значит, будет повод тренироваться и в следующем году."
+      ]
     },
     {
       "id": "new-year-break-01-02",
@@ -27,7 +34,13 @@
         "ru": "Новогодние каникулы",
         "en": "New Year holidays"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The first week of January has its own sense of time. Ask what day it is at breakfast and somebody’s bound to reach for a calendar."
+      ],
+      "texts": [
+        "Январские каникулы живут по своим часам. Спросите за завтраком, какой сегодня день недели. Кто-нибудь обязательно потянется за календарём."
+      ]
     },
     {
       "id": "new-year-break-01-03",
@@ -38,7 +51,13 @@
         "ru": "Новогодние каникулы",
         "en": "New Year holidays"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The first week of January has its own sense of time. Ask what day it is at breakfast and somebody’s bound to reach for a calendar."
+      ],
+      "texts": [
+        "Январские каникулы живут по своим часам. Спросите за завтраком, какой сегодня день недели. Кто-нибудь обязательно потянется за календарём."
+      ]
     },
     {
       "id": "new-year-break-01-04",
@@ -49,7 +68,13 @@
         "ru": "Новогодние каникулы",
         "en": "New Year holidays"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The first week of January has its own sense of time. Ask what day it is at breakfast and somebody’s bound to reach for a calendar."
+      ],
+      "texts": [
+        "Январские каникулы живут по своим часам. Спросите за завтраком, какой сегодня день недели. Кто-нибудь обязательно потянется за календарём."
+      ]
     },
     {
       "id": "new-year-break-01-05",
@@ -60,7 +85,13 @@
         "ru": "Новогодние каникулы",
         "en": "New Year holidays"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The first week of January has its own sense of time. Ask what day it is at breakfast and somebody’s bound to reach for a calendar."
+      ],
+      "texts": [
+        "Январские каникулы живут по своим часам. Спросите за завтраком, какой сегодня день недели. Кто-нибудь обязательно потянется за календарём."
+      ]
     },
     {
       "id": "new-year-break-01-06",
@@ -71,7 +102,13 @@
         "ru": "Новогодние каникулы",
         "en": "New Year holidays"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The first week of January has its own sense of time. Ask what day it is at breakfast and somebody’s bound to reach for a calendar."
+      ],
+      "texts": [
+        "Январские каникулы живут по своим часам. Спросите за завтраком, какой сегодня день недели. Кто-нибудь обязательно потянется за календарём."
+      ]
     },
     {
       "id": "christmas",
@@ -82,7 +119,14 @@
         "ru": "Рождество Христово",
         "en": "Orthodox Christmas"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "In many Russian families, Christmas Eve supper waits for the first star. On a cloudy January evening, the youngest person at the window has quite a responsibility.",
+        "At a crowded Christmas table there’s a little trick to making room for one more person. Everyone moves their chair a few inches, and suddenly there’s space by the window."
+      ],
+      "texts": [
+        "Светлый праздник, который в России отмечают 7 января — по юлианскому календарю. В сочельник, 6 января, по традиции не едят «до первой звезды», а потом садятся за стол с сочивом: кашей из пшеницы или риса с мёдом, орехами и маком.\n\nА ещё с Рождества начинаются **святки** — время колядок, ряженых и девичьих гаданий."
+      ]
     },
     {
       "id": "new-year-break-01-08",
@@ -93,7 +137,13 @@
         "ru": "Новогодние каникулы",
         "en": "New Year holidays"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The first week of January has its own sense of time. Ask what day it is at breakfast and somebody’s bound to reach for a calendar."
+      ],
+      "texts": [
+        "Январские каникулы живут по своим часам. Спросите за завтраком, какой сегодня день недели. Кто-нибудь обязательно потянется за календарём."
+      ]
     },
     {
       "id": "ru-off-2026-01-09",
@@ -104,7 +154,13 @@
         "ru": "Перенесённый выходной",
         "en": "Day off in lieu"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "An extra day off in the Russian five-day working calendar. Check the weekday before you set your usual morning alarm."
+      ],
+      "texts": [
+        "Дополнительный выходной по российскому календарю пятидневной рабочей недели. Стоит проверить, на какой день заведён утренний будильник."
+      ]
     },
     {
       "id": "defender-day",
@@ -115,7 +171,14 @@
         "ru": "День защитника Отечества",
         "en": "Defender of the Fatherland Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "A faded photograph, a field postcard, a name written on the back. Today is a good day to ask who’s in the picture and write down the story while someone can still tell it.",
+        "Open an old family album and look at the backs of the photographs. A pencilled “To Mum, with love” can tell you something a whole page of dates would miss."
+      ],
+      "texts": [
+        "Праздник всех, кто служил, служит или просто всегда готов прикрыть своих.\n\nНоски и пена для бритья — классика жанра, но можно удивить: **впечатление** вроде картинга, тира или полёта в аэротрубе запомнится дольше любого набора для бритья."
+      ]
     },
     {
       "id": "womens-day",
@@ -126,7 +189,14 @@
         "ru": "Международный женский день",
         "en": "International Women’s Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "There can still be snow piled high on the pavements when the first sprigs of yellow mimosa appear at flower stalls. In Russia, March 8 often brings spring indoors a few weeks early.",
+        "There’s a schoolchild somewhere trying to get a handmade card home without bending the corners. The glue is still drying, the tulips lean a little to the left, and the card is going straight on the fridge."
+      ],
+      "texts": [
+        "День, когда мимоза внезапно становится самым популярным цветком страны. Праздник появился в начале XX века как день борьбы женщин за равные права, а у нас давно стал праздником весны, внимания и заботы.\n\n• Цветы — обязательно\n• Завтрак в постель — очень желательно\n• Помыть посуду без напоминания — бесценно"
+      ]
     },
     {
       "id": "ru-off-2026-03-09",
@@ -137,7 +207,13 @@
         "ru": "Перенесённый выходной",
         "en": "Day off in lieu"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "An extra day off in the Russian five-day working calendar. Check the weekday before you set your usual morning alarm."
+      ],
+      "texts": [
+        "Дополнительный выходной по российскому календарю пятидневной рабочей недели. Стоит проверить, на какой день заведён утренний будильник."
+      ]
     },
     {
       "id": "spring-labour-day",
@@ -148,7 +224,14 @@
         "ru": "Праздник Весны и Труда",
         "en": "Spring and Labor Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "For some, May Day means a parade. For others, it’s the first trip of the year to the dacha. The seedlings that spent March on the windowsill finally get a seat in the car.",
+        "There’s always a neighbour at the dacha with one more tomato seedling than they can use. By the end of May a whole street can be growing the same tomatoes."
+      ],
+      "texts": [
+        "Первомай — это шашлыки, первая поездка на дачу и плавный разгон майских. Когда-то здесь были демонстрации с транспарантами, а сейчас главный лозунг дня звучит примерно так: **«Мир! Труд! Мангал!»**"
+      ]
     },
     {
       "id": "victory-day",
@@ -159,7 +242,14 @@
         "ru": "День Победы",
         "en": "Victory Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "On May 9, families remember the end of the war in Europe in 1945. A name on a memorial may also belong to the person who planted the apple tree in a family garden.",
+        "If there’s a wartime letter in your family, today might be a good day to read it aloud together. Sometimes the line everyone remembers is a small question about home. Did the apple tree blossom this year?"
+      ],
+      "texts": [
+        "День памяти и благодарности. 9 мая 1945 года закончилась Великая Отечественная война. В этот день вспоминают тех, кто воевал и трудился в тылу, приходят к Вечному огню, поют фронтовые песни и пересматривают старые семейные фотографии.\n\nХороший повод позвонить старшим родственникам и расспросить, что они помнят о своих дедах."
+      ]
     },
     {
       "id": "ru-off-2026-05-11",
@@ -170,7 +260,13 @@
         "ru": "Перенесённый выходной",
         "en": "Day off in lieu"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "An extra day off in the Russian five-day working calendar. Check the weekday before you set your usual morning alarm."
+      ],
+      "texts": [
+        "Дополнительный выходной по российскому календарю пятидневной рабочей недели. Стоит проверить, на какой день заведён утренний будильник."
+      ]
     },
     {
       "id": "russia-day",
@@ -181,7 +277,14 @@
         "ru": "День России",
         "en": "Russia Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "On June 12, 1990, the Russian republic adopted its declaration of state sovereignty. A more personal map of the country might start with a childhood street and a railway station where someone always came to meet you.",
+        "Ask three friends to describe home without naming a place. One might give you the smell of a pine forest, another the sound of a tram and the third a grandmother’s kitchen after a long train ride."
+      ],
+      "texts": [
+        "12 июня 1990 года была принята Декларация о государственном суверенитете РСФСР, поэтому праздник иногда в шутку называют днём рождения страны.\n\nДля большинства это просто длинные летние выходные: идеальное время для первой поездки к воде."
+      ]
     },
     {
       "id": "unity-day",
@@ -192,7 +295,14 @@
         "ru": "День народного единства",
         "en": "National Unity Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The story of this day starts in Nizhny Novgorod, where Kuzma Minin helped gather a volunteer force led by Dmitry Pozharsky in 1612. Their monument now stands on Red Square in Moscow.",
+        "At a long table everyone brings a dish from home. By the time the plates are empty, someone’s aunt has agreed to share a recipe and two strangers have discovered they grew up on the same street."
+      ],
+      "texts": [
+        "Праздник в честь 1612 года: ополчение Минина и Пожарского освободило Москву от польских интервентов. Тогда люди самых разных сословий объединились ради общего дела — отсюда и название.\n\nСовременная трактовка проще и теплее: короткая осенняя пауза, чтобы собраться с близкими.\n\nПочитать на праздниках: [мысли об игре «Смута»](https://habr.com/ru/articles/870334/) — как события 1612 года превратили в компьютерную игру и что из этого вышло. А для любителей детективов — [история «китайской Борхес»](https://habr.com/ru/company/ruvds/blog/674562), которая три года сочиняла в Википедии несуществующую историю русских княжеств, и ей верили."
+      ]
     },
     {
       "id": "ru-off-2026-12-31",
@@ -203,7 +313,13 @@
         "ru": "Перенесённый выходной",
         "en": "Day off in lieu"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "An extra day off in the Russian five-day working calendar. Check the weekday before you set your usual morning alarm."
+      ],
+      "texts": [
+        "Дополнительный выходной по российскому календарю пятидневной рабочей недели. Стоит проверить, на какой день заведён утренний будильник."
+      ]
     },
     {
       "id": "new-year",
@@ -214,7 +330,14 @@
         "ru": "Новый год",
         "en": "New Year’s Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The clock on Moscow’s Spasskaya Tower begins to chime. In the next twelve strokes there’s a wish to make, a glass to raise and, somewhere in the kitchen, a bowl of Olivier salad big enough to see the family through January.",
+        "Someone has fallen asleep on the sofa with ten minutes to go. There’s always a small debate about waking them. Then the first chime sounds and somehow everyone is there."
+      ],
+      "texts": [
+        "Единственная ночь в году, когда загадывать желание — это не суеверие, а национальная традиция. Успей за 12 ударов курантов написать желание на бумажке, сжечь её, бросить пепел в шампанское и выпить.\n\nСпойлер: с первого раза почти ни у кого не получается. Значит, будет повод тренироваться и в следующем году."
+      ]
     },
     {
       "id": "new-year-break-01-02",
@@ -225,7 +348,13 @@
         "ru": "Новогодние каникулы",
         "en": "New Year holidays"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The first week of January has its own sense of time. Ask what day it is at breakfast and somebody’s bound to reach for a calendar."
+      ],
+      "texts": [
+        "Январские каникулы живут по своим часам. Спросите за завтраком, какой сегодня день недели. Кто-нибудь обязательно потянется за календарём."
+      ]
     },
     {
       "id": "new-year-break-01-03",
@@ -236,7 +365,13 @@
         "ru": "Новогодние каникулы",
         "en": "New Year holidays"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The first week of January has its own sense of time. Ask what day it is at breakfast and somebody’s bound to reach for a calendar."
+      ],
+      "texts": [
+        "Январские каникулы живут по своим часам. Спросите за завтраком, какой сегодня день недели. Кто-нибудь обязательно потянется за календарём."
+      ]
     },
     {
       "id": "new-year-break-01-04",
@@ -247,7 +382,13 @@
         "ru": "Новогодние каникулы",
         "en": "New Year holidays"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The first week of January has its own sense of time. Ask what day it is at breakfast and somebody’s bound to reach for a calendar."
+      ],
+      "texts": [
+        "Январские каникулы живут по своим часам. Спросите за завтраком, какой сегодня день недели. Кто-нибудь обязательно потянется за календарём."
+      ]
     },
     {
       "id": "new-year-break-01-05",
@@ -258,7 +399,13 @@
         "ru": "Новогодние каникулы",
         "en": "New Year holidays"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The first week of January has its own sense of time. Ask what day it is at breakfast and somebody’s bound to reach for a calendar."
+      ],
+      "texts": [
+        "Январские каникулы живут по своим часам. Спросите за завтраком, какой сегодня день недели. Кто-нибудь обязательно потянется за календарём."
+      ]
     },
     {
       "id": "new-year-break-01-06",
@@ -269,7 +416,13 @@
         "ru": "Новогодние каникулы",
         "en": "New Year holidays"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The first week of January has its own sense of time. Ask what day it is at breakfast and somebody’s bound to reach for a calendar."
+      ],
+      "texts": [
+        "Январские каникулы живут по своим часам. Спросите за завтраком, какой сегодня день недели. Кто-нибудь обязательно потянется за календарём."
+      ]
     },
     {
       "id": "christmas",
@@ -280,7 +433,14 @@
         "ru": "Рождество Христово",
         "en": "Orthodox Christmas"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "In many Russian families, Christmas Eve supper waits for the first star. On a cloudy January evening, the youngest person at the window has quite a responsibility.",
+        "At a crowded Christmas table there’s a little trick to making room for one more person. Everyone moves their chair a few inches, and suddenly there’s space by the window."
+      ],
+      "texts": [
+        "Светлый праздник, который в России отмечают 7 января — по юлианскому календарю. В сочельник, 6 января, по традиции не едят «до первой звезды», а потом садятся за стол с сочивом: кашей из пшеницы или риса с мёдом, орехами и маком.\n\nА ещё с Рождества начинаются **святки** — время колядок, ряженых и девичьих гаданий."
+      ]
     },
     {
       "id": "new-year-break-01-08",
@@ -291,7 +451,13 @@
         "ru": "Новогодние каникулы",
         "en": "New Year holidays"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The first week of January has its own sense of time. Ask what day it is at breakfast and somebody’s bound to reach for a calendar."
+      ],
+      "texts": [
+        "Январские каникулы живут по своим часам. Спросите за завтраком, какой сегодня день недели. Кто-нибудь обязательно потянется за календарём."
+      ]
     },
     {
       "id": "ru-work-2027-02-20",
@@ -302,7 +468,13 @@
         "ru": "Рабочая суббота",
         "en": "Working Saturday"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "This Saturday is a working day on the standard five-day calendar. The day off moves to Monday, February 22, just before the holiday on the 23rd."
+      ],
+      "texts": [
+        "В эту субботу на пятидневке работают. Зато понедельник 22 февраля станет выходным и соединится с праздником 23 февраля."
+      ]
     },
     {
       "id": "ru-off-2027-02-22",
@@ -313,7 +485,13 @@
         "ru": "Перенесённый выходной",
         "en": "Day off in lieu"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "An extra day off in the Russian five-day working calendar. Check the weekday before you set your usual morning alarm."
+      ],
+      "texts": [
+        "Дополнительный выходной по российскому календарю пятидневной рабочей недели. Стоит проверить, на какой день заведён утренний будильник."
+      ]
     },
     {
       "id": "defender-day",
@@ -324,7 +502,14 @@
         "ru": "День защитника Отечества",
         "en": "Defender of the Fatherland Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "A faded photograph, a field postcard, a name written on the back. Today is a good day to ask who’s in the picture and write down the story while someone can still tell it.",
+        "Open an old family album and look at the backs of the photographs. A pencilled “To Mum, with love” can tell you something a whole page of dates would miss."
+      ],
+      "texts": [
+        "Праздник всех, кто служил, служит или просто всегда готов прикрыть своих.\n\nНоски и пена для бритья — классика жанра, но можно удивить: **впечатление** вроде картинга, тира или полёта в аэротрубе запомнится дольше любого набора для бритья."
+      ]
     },
     {
       "id": "womens-day",
@@ -335,7 +520,14 @@
         "ru": "Международный женский день",
         "en": "International Women’s Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "There can still be snow piled high on the pavements when the first sprigs of yellow mimosa appear at flower stalls. In Russia, March 8 often brings spring indoors a few weeks early.",
+        "There’s a schoolchild somewhere trying to get a handmade card home without bending the corners. The glue is still drying, the tulips lean a little to the left, and the card is going straight on the fridge."
+      ],
+      "texts": [
+        "День, когда мимоза внезапно становится самым популярным цветком страны. Праздник появился в начале XX века как день борьбы женщин за равные права, а у нас давно стал праздником весны, внимания и заботы.\n\n• Цветы — обязательно\n• Завтрак в постель — очень желательно\n• Помыть посуду без напоминания — бесценно"
+      ]
     },
     {
       "id": "spring-labour-day",
@@ -346,7 +538,14 @@
         "ru": "Праздник Весны и Труда",
         "en": "Spring and Labor Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "For some, May Day means a parade. For others, it’s the first trip of the year to the dacha. The seedlings that spent March on the windowsill finally get a seat in the car.",
+        "There’s always a neighbour at the dacha with one more tomato seedling than they can use. By the end of May a whole street can be growing the same tomatoes."
+      ],
+      "texts": [
+        "Первомай — это шашлыки, первая поездка на дачу и плавный разгон майских. Когда-то здесь были демонстрации с транспарантами, а сейчас главный лозунг дня звучит примерно так: **«Мир! Труд! Мангал!»**"
+      ]
     },
     {
       "id": "ru-off-2027-05-03",
@@ -357,7 +556,13 @@
         "ru": "Перенесённый выходной",
         "en": "Day off in lieu"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "An extra day off in the Russian five-day working calendar. Check the weekday before you set your usual morning alarm."
+      ],
+      "texts": [
+        "Дополнительный выходной по российскому календарю пятидневной рабочей недели. Стоит проверить, на какой день заведён утренний будильник."
+      ]
     },
     {
       "id": "victory-day",
@@ -368,7 +573,14 @@
         "ru": "День Победы",
         "en": "Victory Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "On May 9, families remember the end of the war in Europe in 1945. A name on a memorial may also belong to the person who planted the apple tree in a family garden.",
+        "If there’s a wartime letter in your family, today might be a good day to read it aloud together. Sometimes the line everyone remembers is a small question about home. Did the apple tree blossom this year?"
+      ],
+      "texts": [
+        "День памяти и благодарности. 9 мая 1945 года закончилась Великая Отечественная война. В этот день вспоминают тех, кто воевал и трудился в тылу, приходят к Вечному огню, поют фронтовые песни и пересматривают старые семейные фотографии.\n\nХороший повод позвонить старшим родственникам и расспросить, что они помнят о своих дедах."
+      ]
     },
     {
       "id": "ru-off-2027-05-10",
@@ -379,7 +591,13 @@
         "ru": "Перенесённый выходной",
         "en": "Day off in lieu"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "An extra day off in the Russian five-day working calendar. Check the weekday before you set your usual morning alarm."
+      ],
+      "texts": [
+        "Дополнительный выходной по российскому календарю пятидневной рабочей недели. Стоит проверить, на какой день заведён утренний будильник."
+      ]
     },
     {
       "id": "russia-day",
@@ -390,7 +608,14 @@
         "ru": "День России",
         "en": "Russia Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "On June 12, 1990, the Russian republic adopted its declaration of state sovereignty. A more personal map of the country might start with a childhood street and a railway station where someone always came to meet you.",
+        "Ask three friends to describe home without naming a place. One might give you the smell of a pine forest, another the sound of a tram and the third a grandmother’s kitchen after a long train ride."
+      ],
+      "texts": [
+        "12 июня 1990 года была принята Декларация о государственном суверенитете РСФСР, поэтому праздник иногда в шутку называют днём рождения страны.\n\nДля большинства это просто длинные летние выходные: идеальное время для первой поездки к воде."
+      ]
     },
     {
       "id": "ru-off-2027-06-14",
@@ -401,7 +626,13 @@
         "ru": "Перенесённый выходной",
         "en": "Day off in lieu"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "An extra day off in the Russian five-day working calendar. Check the weekday before you set your usual morning alarm."
+      ],
+      "texts": [
+        "Дополнительный выходной по российскому календарю пятидневной рабочей недели. Стоит проверить, на какой день заведён утренний будильник."
+      ]
     },
     {
       "id": "unity-day",
@@ -412,7 +643,14 @@
         "ru": "День народного единства",
         "en": "National Unity Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The story of this day starts in Nizhny Novgorod, where Kuzma Minin helped gather a volunteer force led by Dmitry Pozharsky in 1612. Their monument now stands on Red Square in Moscow.",
+        "At a long table everyone brings a dish from home. By the time the plates are empty, someone’s aunt has agreed to share a recipe and two strangers have discovered they grew up on the same street."
+      ],
+      "texts": [
+        "Праздник в честь 1612 года: ополчение Минина и Пожарского освободило Москву от польских интервентов. Тогда люди самых разных сословий объединились ради общего дела — отсюда и название.\n\nСовременная трактовка проще и теплее: короткая осенняя пауза, чтобы собраться с близкими.\n\nПочитать на праздниках: [мысли об игре «Смута»](https://habr.com/ru/articles/870334/) — как события 1612 года превратили в компьютерную игру и что из этого вышло. А для любителей детективов — [история «китайской Борхес»](https://habr.com/ru/company/ruvds/blog/674562), которая три года сочиняла в Википедии несуществующую историю русских княжеств, и ей верили."
+      ]
     },
     {
       "id": "ru-off-2027-11-05",
@@ -423,7 +661,13 @@
         "ru": "Перенесённый выходной",
         "en": "Day off in lieu"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "An extra day off in the Russian five-day working calendar. Check the weekday before you set your usual morning alarm."
+      ],
+      "texts": [
+        "Дополнительный выходной по российскому календарю пятидневной рабочей недели. Стоит проверить, на какой день заведён утренний будильник."
+      ]
     },
     {
       "id": "ru-off-2027-12-31",
@@ -434,7 +678,13 @@
         "ru": "Перенесённый выходной",
         "en": "Day off in lieu"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "An extra day off in the Russian five-day working calendar. Check the weekday before you set your usual morning alarm."
+      ],
+      "texts": [
+        "Дополнительный выходной по российскому календарю пятидневной рабочей недели. Стоит проверить, на какой день заведён утренний будильник."
+      ]
     }
   ],
   "holidays": [
@@ -463,7 +713,11 @@
         "en": "New Year’s Day"
       },
       "category": "state",
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The clock on Moscow’s Spasskaya Tower begins to chime. In the next twelve strokes there’s a wish to make, a glass to raise and, somewhere in the kitchen, a bowl of Olivier salad big enough to see the family through January.",
+        "Someone has fallen asleep on the sofa with ten minutes to go. There’s always a small debate about waking them. Then the first chime sounds and somehow everyone is there."
+      ]
     },
     {
       "id": "old-new-year",
@@ -484,7 +738,12 @@
         "en": "Old New Year"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "A change of calendars gave Russia a second New Year. January 1 on the old Julian calendar now falls on January 14. For anyone who made an ambitious resolution two weeks ago, here’s a second starting line.",
+        "Still have the fairy lights up? Good. Put the kettle on and call the person you kept meaning to ring during the holidays. You’ve got one more chance to say Happy New Year."
+      ],
+      "labelEn": "Unofficial holiday"
     },
     {
       "id": "christmas",
@@ -510,7 +769,11 @@
         "en": "Orthodox Christmas"
       },
       "category": "state",
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "In many Russian families, Christmas Eve supper waits for the first star. On a cloudy January evening, the youngest person at the window has quite a responsibility.",
+        "At a crowded Christmas table there’s a little trick to making room for one more person. Everyone moves their chair a few inches, and suddenly there’s space by the window."
+      ]
     },
     {
       "id": "defender-day",
@@ -536,7 +799,11 @@
         "en": "Defender of the Fatherland Day"
       },
       "category": "state",
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "A faded photograph, a field postcard, a name written on the back. Today is a good day to ask who’s in the picture and write down the story while someone can still tell it.",
+        "Open an old family album and look at the backs of the photographs. A pencilled “To Mum, with love” can tell you something a whole page of dates would miss."
+      ]
     },
     {
       "id": "womens-day",
@@ -562,7 +829,11 @@
         "en": "International Women’s Day"
       },
       "category": "state",
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "There can still be snow piled high on the pavements when the first sprigs of yellow mimosa appear at flower stalls. In Russia, March 8 often brings spring indoors a few weeks early.",
+        "There’s a schoolchild somewhere trying to get a handmade card home without bending the corners. The glue is still drying, the tulips lean a little to the left, and the card is going straight on the fridge."
+      ]
     },
     {
       "id": "spring-labour-day",
@@ -588,7 +859,11 @@
         "en": "Spring and Labor Day"
       },
       "category": "state",
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "For some, May Day means a parade. For others, it’s the first trip of the year to the dacha. The seedlings that spent March on the windowsill finally get a seat in the car.",
+        "There’s always a neighbour at the dacha with one more tomato seedling than they can use. By the end of May a whole street can be growing the same tomatoes."
+      ]
     },
     {
       "id": "victory-day",
@@ -608,7 +883,11 @@
         "en": "Victory Day"
       },
       "category": "state",
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "On May 9, families remember the end of the war in Europe in 1945. A name on a memorial may also belong to the person who planted the apple tree in a family garden.",
+        "If there’s a wartime letter in your family, today might be a good day to read it aloud together. Sometimes the line everyone remembers is a small question about home. Did the apple tree blossom this year?"
+      ]
     },
     {
       "id": "russia-day",
@@ -633,7 +912,11 @@
         "en": "Russia Day"
       },
       "category": "state",
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "On June 12, 1990, the Russian republic adopted its declaration of state sovereignty. A more personal map of the country might start with a childhood street and a railway station where someone always came to meet you.",
+        "Ask three friends to describe home without naming a place. One might give you the smell of a pine forest, another the sound of a tram and the third a grandmother’s kitchen after a long train ride."
+      ]
     },
     {
       "id": "unity-day",
@@ -653,7 +936,11 @@
         "en": "National Unity Day"
       },
       "category": "state",
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The story of this day starts in Nizhny Novgorod, where Kuzma Minin helped gather a volunteer force led by Dmitry Pozharsky in 1612. Their monument now stands on Red Square in Moscow.",
+        "At a long table everyone brings a dish from home. By the time the plates are empty, someone’s aunt has agreed to share a recipe and two strangers have discovered they grew up on the same street."
+      ]
     },
     {
       "id": "forgiveness-sunday",
@@ -672,7 +959,10 @@
         "en": "Forgiveness Sunday"
       },
       "category": "religious",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "The last day of Maslenitsa comes with a difficult little custom. Before Lent begins, people ask one another for forgiveness. Sometimes it’s easier to start the conversation over one last pancake."
+      ]
     },
     {
       "id": "great-lent",
@@ -691,7 +981,10 @@
         "en": "Start of Great Lent"
       },
       "category": "religious",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "The first day of Orthodox Lent is known as Clean Monday. In a season of setting things aside, a few quiet minutes can be surprisingly hard to find."
+      ]
     },
     {
       "id": "palm-sunday",
@@ -710,7 +1003,10 @@
         "en": "Palm Sunday"
       },
       "category": "religious",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "What do you wave on Palm Sunday when the rivers are still thawing? In Russia, the first soft buds of pussy willow stand in for palm branches. The Russian name for the day even means Willow Sunday."
+      ]
     },
     {
       "id": "easter",
@@ -736,7 +1032,10 @@
         "en": "Orthodox Easter"
       },
       "category": "religious",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "On Orthodox Easter morning, red eggs share the table with tall, iced loaves of kulich. Choose your egg carefully. Somewhere at that table is a cousin who’s been practising the egg-tapping game for years."
+      ]
     },
     {
       "id": "radonitsa",
@@ -755,7 +1054,10 @@
         "en": "Radonitsa"
       },
       "category": "religious",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "On the Tuesday after Easter week, families visit the graves of people they miss. The spring visit is a chance to tidy a headstone, leave flowers and tell the children a story about someone they never met."
+      ]
     },
     {
       "id": "ascension",
@@ -774,7 +1076,10 @@
         "en": "Ascension Day"
       },
       "category": "religious",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Count Easter Sunday as day one and the fortieth day will always be a Thursday. That little piece of calendar arithmetic explains why Ascension moves each year but never changes weekday."
+      ]
     },
     {
       "id": "trinity",
@@ -793,7 +1098,10 @@
         "en": "Pentecost"
       },
       "category": "religious",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Look inside an Orthodox church on Trinity Sunday and you may find a little forest. Birch branches, flowers and fresh grass bring the scent of early summer indoors."
+      ]
     },
     {
       "id": "epiphany",
@@ -813,7 +1121,10 @@
         "en": "Epiphany"
       },
       "category": "religious",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "The blessing of water is at the heart of Orthodox Epiphany. The photographs tend to show ice holes and snowy riverbanks. For many families the lasting image is a small bottle carried carefully home."
+      ]
     },
     {
       "id": "candlemas",
@@ -833,7 +1144,10 @@
         "en": "Presentation of Jesus"
       },
       "category": "religious",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "The Russian name Sretenie means a meeting. It recalls the infant Jesus being brought to the Temple, and in folk calendars it’s also the day winter meets spring."
+      ]
     },
     {
       "id": "annunciation",
@@ -853,7 +1167,10 @@
         "en": "Annunciation"
       },
       "category": "religious",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "The Annunciation tells the story of Gabriel bringing news to Mary. In the Russian church calendar the feast falls on April 7, exactly nine calendar months before Christmas on January 7."
+      ]
     },
     {
       "id": "apple-spas",
@@ -878,7 +1195,10 @@
         "en": "Apple Feast of the Savior"
       },
       "category": "religious",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "The feast of the Transfiguration has a wonderfully fragrant Russian nickname, Apple Spas. Baskets of apples are brought to church for a blessing, and the kitchen starts to smell like the first pie of the harvest."
+      ]
     },
     {
       "id": "dormition",
@@ -898,7 +1218,10 @@
         "en": "Dormition of the Mother of God"
       },
       "category": "religious",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "The Dormition marks the end of a two-week Orthodox fast. Its name comes from a word meaning falling asleep, a gentle image for the death of the Mother of God."
+      ]
     },
     {
       "id": "nativity-theotokos",
@@ -918,7 +1241,10 @@
         "en": "Nativity of the Virgin Mary"
       },
       "category": "religious",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "This feast celebrates the birth of Mary. It comes near the beginning of the Orthodox church year, just as the first yellow leaves begin to collect on the steps."
+      ]
     },
     {
       "id": "exaltation-cross",
@@ -938,7 +1264,10 @@
         "en": "Exaltation of the Holy Cross"
       },
       "category": "religious",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "On this feast a cross is raised where the whole congregation can see it. Even the name of the day describes a gesture you can watch."
+      ]
     },
     {
       "id": "intercession",
@@ -958,7 +1287,10 @@
         "en": "Protection of the Mother of God"
       },
       "category": "religious",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "The Russian word Pokrov can mean a covering or a veil. The feast recalls the protection of the Mother of God, and folk tradition pictures the first snow drawing a white cover over the fields."
+      ]
     },
     {
       "id": "presentation-temple",
@@ -978,7 +1310,10 @@
         "en": "Entry of the Mother of God into the Temple"
       },
       "category": "religious",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Orthodox icons of this feast show a small girl climbing the steps of the Temple. Look for the contrast between the size of the building and the tiny figure of Mary."
+      ]
     },
     {
       "id": "uraza-bayram",
@@ -998,7 +1333,10 @@
         "en": "Eid al-Fitr"
       },
       "category": "religious",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Eid al-Fitr marks the end of Ramadan. After a month of fasting by day, one of the most memorable parts of the celebration can be the simple pleasure of sharing breakfast again."
+      ]
     },
     {
       "id": "kurban-bayram",
@@ -1018,7 +1356,10 @@
         "en": "Eid al-Adha"
       },
       "category": "religious",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Eid al-Adha recalls Ibrahim’s faith. Sharing food with relatives, neighbours and people in need gives the feast a reach far beyond a single family table."
+      ]
     },
     {
       "id": "catholic-christmas",
@@ -1043,7 +1384,10 @@
         "en": "Christmas Day"
       },
       "category": "religious",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "For families who celebrate Christmas on December 25, the night might begin with a church service or a crowded supper. By morning, the smallest pair of feet in the house is usually awake first."
+      ]
     },
     {
       "id": "halloween",
@@ -1070,7 +1414,11 @@
         "en": "Halloween"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "A pumpkin looks cheerful until you put the eyebrows on. Two small changes of angle and the same face can welcome the neighbours or send them straight back down the path."
+      ],
+      "labelEn": "Unofficial holiday"
     },
     {
       "id": "prosecutor-day",
@@ -1095,7 +1443,10 @@
         "en": "Prosecutors’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "One date in a file can change the order of an entire story. Today honours the people whose work includes checking the evidence and asking whether the law has been followed."
+      ]
     },
     {
       "id": "press-day",
@@ -1120,7 +1471,10 @@
         "en": "Russian Press Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Russia’s Press Day recalls the early issues of Vedomosti under Peter the Great. Three centuries later the editor’s hardest question still fits in four words. How do we know?"
+      ]
     },
     {
       "id": "students-day",
@@ -1147,7 +1501,11 @@
         "en": "St. Tatiana’s Day · Students’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "January 25 is also Tatiana’s Day. The link to students goes back to the founding of Moscow University in 1755. The modern celebration has the added attraction of arriving around the end of winter exams."
+      ],
+      "labelEn": "Student celebration"
     },
     {
       "id": "science-day",
@@ -1172,7 +1530,10 @@
         "en": "Russian Science Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "A surprising result might be a discovery. It might also be a loose cable. Today belongs to the people curious enough to run the experiment again."
+      ]
     },
     {
       "id": "diplomat-day",
@@ -1197,7 +1558,10 @@
         "en": "Diplomats’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Imagine spending an afternoon agreeing on a single verb. In diplomacy the distance between may and will can be measured in months of negotiations."
+      ]
     },
     {
       "id": "valentines-day",
@@ -1224,7 +1588,11 @@
         "en": "Valentine’s Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "The most convincing love letters sometimes consist of five ordinary words. I saved you the last one."
+      ],
+      "labelEn": "Unofficial holiday"
     },
     {
       "id": "utilities-day",
@@ -1250,7 +1618,10 @@
         "en": "Public Utilities and Services Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Turn a tap, take a warm shower, step onto a cleared pavement. An entire team has already been at work before most of us have found our keys."
+      ]
     },
     {
       "id": "theatre-day",
@@ -1276,7 +1647,11 @@
         "en": "World Theatre Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "From the stalls, a door opens onto a moonlit garden. From the wings, somebody is holding the door steady, somebody is making moonlight and somebody has exactly six seconds to move a tree."
+      ],
+      "labelEn": "International observance"
     },
     {
       "id": "cosmonautics-day",
@@ -1303,7 +1678,11 @@
         "en": "Cosmonautics Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "On April 12, 1961, Yuri Gagarin became the first person in space. His flight lasted 108 minutes. In the time it takes to watch a film, he went round the Earth."
+      ],
+      "labelEn": "Day of remembrance"
     },
     {
       "id": "ambulance-day",
@@ -1328,7 +1707,10 @@
         "en": "Emergency Medical Services Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "The crew on the way to a call has to turn an address, a few words and a ticking clock into a plan. Today celebrates the people on both ends of that radio."
+      ]
     },
     {
       "id": "fire-service-day",
@@ -1353,7 +1735,10 @@
         "en": "Firefighters’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "A fire engine can leave the station in moments because someone checked every hose, mask and coupling long before the alarm sounded."
+      ]
     },
     {
       "id": "radio-day",
@@ -1378,7 +1763,10 @@
         "en": "Radio Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "An aerial catches a tiny change in an electromagnetic field. A moment later a familiar voice is in your kitchen. Radio Day is a good excuse to tune in somewhere new."
+      ]
     },
     {
       "id": "nurse-day",
@@ -1403,7 +1791,10 @@
         "en": "International Nurses Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "A nurse may be the first to notice that a patient who joked through breakfast has gone very quiet. Careful observation is one of the least visible skills on a busy ward."
+      ]
     },
     {
       "id": "library-day",
@@ -1428,7 +1819,10 @@
         "en": "Russian Library Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Try asking a librarian for the book with a blue cover and a ship, the one you read years ago. Watch how quickly a vague memory turns into a very precise set of questions."
+      ]
     },
     {
       "id": "border-guard-day",
@@ -1453,7 +1847,10 @@
         "en": "Border Guards’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "On a map, a border is a thin line. On the ground it can be a river in flood, a mountain pass or a railway platform in the middle of the night."
+      ]
     },
     {
       "id": "chemist-day",
@@ -1478,7 +1875,10 @@
         "en": "Chemists’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "The smell of fresh bread, the colour of autumn leaves and the stubborn ring inside a kettle all have chemistry in common. A laboratory is only one place to look for it."
+      ]
     },
     {
       "id": "children-day",
@@ -1505,7 +1905,11 @@
         "en": "Children’s Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Ask a child to draw the way home. The map may leave out three streets but include every good puddle, a friendly dog and the tree with the best climbing branch."
+      ],
+      "labelEn": "International observance"
     },
     {
       "id": "ecologist-day",
@@ -1530,7 +1934,10 @@
         "en": "Environment Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "One spring sighting of a bird is a pleasure. Thirty years of sightings, with dates and locations, can reveal how a whole landscape is changing."
+      ]
     },
     {
       "id": "social-worker-day",
@@ -1555,7 +1962,10 @@
         "en": "Social Workers’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "An appointment booked, a form explained, a familiar knock at the door. A social worker often knows exactly which small obstacle is keeping a much bigger problem in place."
+      ]
     },
     {
       "id": "medical-worker-day",
@@ -1582,7 +1992,10 @@
         "en": "Healthcare Workers’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "A single diagnosis can bring together a receptionist, a laboratory team, a radiographer, nurses and a doctor. Most patients never meet everyone who helped them."
+      ]
     },
     {
       "id": "combat-veterans-day",
@@ -1603,7 +2016,11 @@
         "en": "Combat Veterans Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Some memories are shared around a table. Others stay private. Today is a chance to make time for veterans and to let them choose which stories to tell."
+      ],
+      "labelEn": "Day of remembrance"
     },
     {
       "id": "family-day",
@@ -1630,7 +2047,11 @@
         "en": "Family, Love and Fidelity Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "In Russia the daisy is a symbol of the Day of Family, Love and Fidelity. A single flower fits neatly in the smallest hand on the walk home."
+      ],
+      "labelEn": "Family celebration"
     },
     {
       "id": "fisherman-day",
@@ -1657,7 +2078,10 @@
         "en": "Fishermen’s Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Ask three anglers when the fish started biting and you’ll get four answers. Ask who brought the hot tea at dawn and everyone remembers."
+      ]
     },
     {
       "id": "post-day",
@@ -1683,7 +2107,10 @@
         "en": "Russian Post Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "A letter can travel thousands of miles on the strength of a few handwritten lines. The last stretch may depend on someone who knows which of two identical gates leads to number seven."
+      ]
     },
     {
       "id": "metallurgist-day",
@@ -1709,7 +2136,10 @@
         "en": "Metalworkers’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "The steel in a sewing needle and the steel in a railway line need very different qualities. A small change in composition or cooling can make a world of difference."
+      ]
     },
     {
       "id": "trade-worker-day",
@@ -1735,7 +2165,10 @@
         "en": "Retail Workers’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "A well-stocked shelf is a forecast someone made days or weeks ago. Today is for the people who guessed how much ice cream the neighbourhood would want on the first hot afternoon."
+      ]
     },
     {
       "id": "sysadmin-day",
@@ -1761,7 +2194,10 @@
         "en": "System Administrator Appreciation Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "The network stayed up, the backup restored and nobody noticed a thing. If that sounds like a quiet day, your system administrator deserves a particularly good cup of coffee."
+      ]
     },
     {
       "id": "navy-day",
@@ -1786,7 +2222,10 @@
         "en": "Navy Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "A ship has its own kitchen, workshop, power supply and night shift. Keeping all of them running at sea takes a remarkable number of different trades."
+      ]
     },
     {
       "id": "airborne-day",
@@ -1811,7 +2250,10 @@
         "en": "Airborne Forces Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "A parachute opens in seconds. Folding it for that moment takes a great deal longer, and the person doing the packing has someone else’s trust in their hands."
+      ]
     },
     {
       "id": "sports-day",
@@ -1838,7 +2280,10 @@
         "en": "Sports Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "The most important number on a running track might be two. That’s the second time you turned up, when the novelty had worn off and the sofa was looking particularly inviting."
+      ]
     },
     {
       "id": "builder-day",
@@ -1864,7 +2309,10 @@
         "en": "Builders’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Before there’s a front door or a roof there’s a string pulled tight between two pegs. Walk down a finished street and try to picture where the first line went."
+      ]
     },
     {
       "id": "miner-day",
@@ -1889,7 +2337,10 @@
         "en": "Miners’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "At the end of an underground shift, even an overcast sky can look dazzling. Today recognises the crews below ground and the teams who help bring them home."
+      ]
     },
     {
       "id": "knowledge-day",
@@ -1916,7 +2367,11 @@
         "en": "Knowledge Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "On the first day of school in Russia, a first-grader may carry a bouquet almost as tall as they are. Then the first bell rings and a very big building begins to feel a little smaller."
+      ],
+      "labelEn": "School celebration"
     },
     {
       "id": "oil-gas-day",
@@ -1942,7 +2397,10 @@
         "en": "Oil and Gas Workers’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "A pipeline can cross rivers, forests and frozen ground. Somewhere along it a person is looking at a pressure reading and deciding whether a tiny change needs a closer look."
+      ]
     },
     {
       "id": "tester-day",
@@ -1967,7 +2425,10 @@
         "en": "Software Testers’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "A tester walks into a café and orders zero coffees, one coffee and a coffee with a name a thousand letters long. Then a customer walks in and asks where the door went."
+      ]
     },
     {
       "id": "tank-day",
@@ -1993,7 +2454,10 @@
         "en": "Tank Crew Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Look at the tracks on a heavy vehicle. Spreading its weight over a larger patch of ground helps explain how something so heavy can cross soft earth."
+      ]
     },
     {
       "id": "programmer-day",
@@ -2020,7 +2484,10 @@
         "en": "Programmers’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Programmer’s Day falls on day 256 of the year. That’s how many different values fit into eight bits, and why a leap year moves the celebration one square back on the calendar."
+      ]
     },
     {
       "id": "preschool-teacher-day",
@@ -2045,7 +2512,10 @@
         "en": "Early Childhood Educators’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Getting twenty small children into winter clothes is an achievement. Finding the owner of the last unclaimed mitten takes a special kind of detective."
+      ]
     },
     {
       "id": "machine-builder-day",
@@ -2070,7 +2540,10 @@
         "en": "Mechanical Engineers’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Two parts made in different cities meet for the first time on an assembly line. When they fit perfectly, a lot of people have been very precise about very small distances."
+      ]
     },
     {
       "id": "elderly-day",
@@ -2096,7 +2569,11 @@
         "en": "International Day of Older Persons"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Ask someone older to describe the view from their childhood window. You might get a guided tour of a neighbourhood that no longer exists."
+      ],
+      "labelEn": "International observance"
     },
     {
       "id": "electronics-day",
@@ -2122,7 +2599,10 @@
         "en": "Electronics Industry Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "The path from a fingertip on a screen to a photograph on display passes through a crowd of tiny components. Somewhere an engineer spent a week making one of them a little smaller."
+      ]
     },
     {
       "id": "teacher-day",
@@ -2148,7 +2628,10 @@
         "en": "Teachers’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Years later you may have forgotten the equation but still remember the teacher who waited while you worked it out. Today is a fine day to send that person a note."
+      ]
     },
     {
       "id": "fathers-day",
@@ -2177,7 +2660,11 @@
         "en": "Father’s Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "A crooked shelf, a first bicycle ride, a favourite recipe measured by eye. A surprising amount of family knowledge travels in the words “Here, you try.”"
+      ],
+      "labelEn": "Family celebration"
     },
     {
       "id": "grandparents-day",
@@ -2203,7 +2690,11 @@
         "en": "Grandparents’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "If a family recipe says “a little flour”, ask to watch it being made. The right amount may turn out to be exactly what fits in a particular pair of hands."
+      ],
+      "labelEn": "Family celebration"
     },
     {
       "id": "motorist-day",
@@ -2229,7 +2720,10 @@
         "en": "Motorists’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "There’s a special bond between drivers who remember a road before the bypass. They can still point out the old bend, the best pie shop and the place the car once gave up."
+      ]
     },
     {
       "id": "police-day",
@@ -2254,7 +2748,10 @@
         "en": "Police Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "A lost child may remember a brightly coloured coat more clearly than a street name. Sometimes finding the right question is the first step towards getting someone safely home."
+      ]
     },
     {
       "id": "accountant-day",
@@ -2279,7 +2776,10 @@
         "en": "Accountants’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Somewhere in a perfectly respectable spreadsheet a single digit is in the wrong column. Today is for the person who can find it before the coffee gets cold."
+      ]
     },
     {
       "id": "psychologist-day",
@@ -2304,7 +2804,10 @@
         "en": "Psychologists’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "A well-timed question can stay with you for years. So can the experience of having enough silence to think about the answer."
+      ]
     },
     {
       "id": "mothers-day",
@@ -2332,7 +2835,11 @@
         "en": "Mother’s Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Some family phrases travel from one generation to the next without anyone noticing. Then one day you hear your mother’s exact words coming out of your own mouth."
+      ],
+      "labelEn": "Family celebration"
     },
     {
       "id": "lawyer-day",
@@ -2358,7 +2865,10 @@
         "en": "Lawyers’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Move a comma in a contract and you may change who owes what to whom. A good lawyer can tell you which comma to worry about and explain why in plain language."
+      ]
     },
     {
       "id": "constitution-day",
@@ -2379,7 +2889,11 @@
         "en": "Constitution Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "The Russian Constitution was adopted by popular vote on December 12, 1993. Reading a single article slowly can make an abstract idea feel very close to everyday life."
+      ],
+      "labelEn": "Day of remembrance"
     },
     {
       "id": "security-service-day",
@@ -2404,7 +2918,10 @@
         "en": "Security Services Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "When someone in the family works an unpredictable shift, a small kitchen light can say a great deal. We’re up, there’s soup on the stove, and we’re glad you’re home."
+      ]
     },
     {
       "id": "energy-day",
@@ -2429,7 +2946,10 @@
         "en": "Power Engineers’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "As the winter evenings draw in, thousands of lights come on within minutes of each other. Behind that familiar view is a team balancing supply and demand in real time."
+      ]
     },
     {
       "id": "rescuer-day",
@@ -2454,7 +2974,11 @@
         "en": "Rescue Workers’ Day"
       },
       "category": "professional",
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "To a rescue crew, a bend in a river or the colour of a roof can be a vital clue. To the person waiting, the best sound in the world might be a voice calling their name.",
+        "Sometimes the first thing a person hears after a very long wait is a stranger saying “We’ve found you.” Today is for the people who keep looking."
+      ]
     }
   ],
   "production": {

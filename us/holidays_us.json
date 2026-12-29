@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "version": 2026122801,
+  "version": 2026122802,
   "country": "us",
   "years": [
     2026,
@@ -16,7 +16,15 @@
         "ru": "Новый год",
         "en": "New Year’s Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "At midnight in Times Square, thousands of people look up at a descending ball. By breakfast, a much smaller audience is staring at a calendar and wondering where to begin.",
+        "The first entry in a new diary can be a tiny act of kindness towards your future self. Pick an ordinary Tuesday and pencil in lunch with someone you miss."
+      ],
+      "texts": [
+        "В полночь на Таймс-сквер тысячи людей следят за спуском светящегося шара. Утром зрителей у настенного календаря куда меньше, зато вопрос серьёзнее. С чего начать?",
+        "Первая запись в новом ежедневнике может стать маленьким подарком себе. Выберите ничем не примечательный вторник и договоритесь пообедать с тем, по кому соскучились."
+      ]
     },
     {
       "id": "us-mlk",
@@ -27,7 +35,13 @@
         "ru": "День Мартина Лютера Кинга",
         "en": "Martin Luther King Jr. Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "One way Americans mark Martin Luther King Jr. Day is by volunteering. A morning sorting food at a neighbourhood pantry can introduce you to people who live just a block away."
+      ],
+      "texts": [
+        "В День Мартина Лютера Кинга многие американцы становятся волонтёрами. Утро за разбором продуктов для нуждающихся порой знакомит с соседями, которые годами жили через дорогу."
+      ]
     },
     {
       "id": "us-washington",
@@ -38,7 +52,13 @@
         "ru": "День рождения Вашингтона",
         "en": "Washington’s Birthday"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "Look at a shop window in February and you may see Presidents’ Day. Look at the federal calendar and you’ll find Washington’s Birthday. The third Monday can never actually fall on February 22, his birthday."
+      ],
+      "texts": [
+        "На февральских витринах в США пишут «День президентов», а в федеральном календаре стоит «День рождения Вашингтона». Забавно, что третий понедельник февраля никогда не выпадает на 22-е, когда он родился."
+      ]
     },
     {
       "id": "us-memorial",
@@ -49,7 +69,13 @@
         "ru": "День памяти",
         "en": "Memorial Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "A small flag beside a headstone is a familiar sight on Memorial Day. On the last Monday in May, Americans remember those who died while serving in the armed forces."
+      ],
+      "texts": [
+        "В последний понедельник мая на военных кладбищах США у надгробий появляются маленькие флаги. В этот день вспоминают тех, кто погиб во время службы."
+      ]
     },
     {
       "id": "us-juneteenth",
@@ -60,7 +86,13 @@
         "ru": "День освобождения от рабства",
         "en": "Juneteenth National Independence Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The name folds June and nineteenth into a single word. On that date in 1865, news of emancipation was announced in Galveston, Texas. Families carried the anniversary with them as they moved across the country."
+      ],
+      "texts": [
+        "Название Juneteenth соединяет два английских слова — июнь и девятнадцатое. В этот день в 1865 году в Галвестоне, штат Техас, объявили об освобождении порабощённых людей. Переезжая, семьи увозили с собой и традицию отмечать эту дату."
+      ]
     },
     {
       "id": "us-independence-observed",
@@ -72,7 +104,13 @@
         "en": "Observed · Independence Day"
       },
       "nonWorking": true,
-      "observedFor": "2026-07-04"
+      "observedFor": "2026-07-04",
+      "textsEn": [
+        "The holiday falls on a weekend (July 4, 2026). Today is the day off for federal staff on a Monday-to-Friday schedule.\n\nThe first firework goes up and everyone on the picnic blanket looks in the same direction. The Fourth of July marks the adoption of the Declaration of Independence in 1776."
+      ],
+      "texts": [
+        "Праздник выпал на выходной (04.07.2026). Сегодня перенесённый выходной для федеральных служащих с пятидневной рабочей неделей.\n\nПервый залп салюта — и все на пикнике одновременно поднимают головы. Четвёртого июля в США отмечают принятие Декларации независимости в 1776 году."
+      ]
     },
     {
       "id": "us-independence",
@@ -83,7 +121,13 @@
         "ru": "День независимости",
         "en": "Independence Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The first firework goes up and everyone on the picnic blanket looks in the same direction. The Fourth of July marks the adoption of the Declaration of Independence in 1776."
+      ],
+      "texts": [
+        "Первый залп салюта — и все на пикнике одновременно поднимают головы. Четвёртого июля в США отмечают принятие Декларации независимости в 1776 году."
+      ]
     },
     {
       "id": "us-labor",
@@ -94,7 +138,13 @@
         "ru": "День труда",
         "en": "Labor Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "A three-day weekend in September owes a great deal to generations of workers who organised for better conditions. For many families it’s also the last chance to get sand in the car before autumn."
+      ],
+      "texts": [
+        "Сентябрьскими длинными выходными американцы во многом обязаны поколениям людей, боровшихся за лучшие условия труда. А для многих семей это ещё и последний шанс перед осенью привезти с пляжа полный багажник песка."
+      ]
     },
     {
       "id": "us-columbus",
@@ -105,7 +155,13 @@
         "ru": "День Колумба",
         "en": "Columbus Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "Federal calendars call the second Monday in October Columbus Day. In many communities the same date is Indigenous Peoples’ Day, an occasion to learn whose homelands a town was built on."
+      ],
+      "texts": [
+        "В федеральном календаре США второй понедельник октября — День Колумба. Во многих городах в этот же день отмечают День коренных народов и рассказывают, кто жил на этих землях задолго до появления города."
+      ]
     },
     {
       "id": "us-veterans",
@@ -116,7 +172,13 @@
         "ru": "День ветеранов",
         "en": "Veterans Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "November 11 honours people who have served in the US armed forces. The date comes from the armistice that brought fighting on the Western Front to a halt in 1918."
+      ],
+      "texts": [
+        "11 ноября в США чествуют ветеранов вооружённых сил. Дата связана с перемирием 1918 года, когда на Западном фронте Первой мировой прекратились боевые действия."
+      ]
     },
     {
       "id": "us-thanksgiving",
@@ -127,7 +189,15 @@
         "ru": "День благодарения",
         "en": "Thanksgiving Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "Thanksgiving falls on the fourth Thursday in November. The biggest debate at the table may be whether the stuffing should taste exactly like Grandma’s, even though nobody ever wrote down her recipe.",
+        "Some families go round the Thanksgiving table saying what they’re grateful for. If the person you’d name is sitting next to you, you could always tell them before the pie arrives."
+      ],
+      "texts": [
+        "День благодарения приходится на четвёртый четверг ноября. Главный семейный спор за столом — похожа ли начинка для индейки на бабушкину. Рецепт, конечно, никто так и не записал.",
+        "В некоторых семьях за праздничным столом по очереди говорят, за что благодарны. А если тот самый человек сидит рядом, можно сказать ему спасибо ещё до того, как принесут пирог."
+      ]
     },
     {
       "id": "us-christmas",
@@ -138,7 +208,15 @@
         "ru": "Рождество",
         "en": "Christmas Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "A string of lights on one porch, a cardboard star in the next window, a whole herd of inflatable reindeer across the road. At Christmas an ordinary walk around the block can turn into a neighbourhood tour.",
+        "There’s usually one parcel under the tree with far too much sticky tape and a wobbly handwritten label. It’s often the one the grown-ups keep long after the wrapping paper has gone."
+      ],
+      "texts": [
+        "На одном крыльце гирлянда, в соседнем окне картонная звезда, через дорогу целое стадо надувных оленей. В Рождество обычная прогулка по кварталу превращается в экскурсию.",
+        "Под ёлкой обычно лежит один свёрток с огромным количеством скотча и неровной подписью от руки. Именно его взрослые потом хранят дольше всех."
+      ]
     },
     {
       "id": "us-new-year",
@@ -149,7 +227,15 @@
         "ru": "Новый год",
         "en": "New Year’s Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "At midnight in Times Square, thousands of people look up at a descending ball. By breakfast, a much smaller audience is staring at a calendar and wondering where to begin.",
+        "The first entry in a new diary can be a tiny act of kindness towards your future self. Pick an ordinary Tuesday and pencil in lunch with someone you miss."
+      ],
+      "texts": [
+        "В полночь на Таймс-сквер тысячи людей следят за спуском светящегося шара. Утром зрителей у настенного календаря куда меньше, зато вопрос серьёзнее. С чего начать?",
+        "Первая запись в новом ежедневнике может стать маленьким подарком себе. Выберите ничем не примечательный вторник и договоритесь пообедать с тем, по кому соскучились."
+      ]
     },
     {
       "id": "us-mlk",
@@ -160,7 +246,13 @@
         "ru": "День Мартина Лютера Кинга",
         "en": "Martin Luther King Jr. Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "One way Americans mark Martin Luther King Jr. Day is by volunteering. A morning sorting food at a neighbourhood pantry can introduce you to people who live just a block away."
+      ],
+      "texts": [
+        "В День Мартина Лютера Кинга многие американцы становятся волонтёрами. Утро за разбором продуктов для нуждающихся порой знакомит с соседями, которые годами жили через дорогу."
+      ]
     },
     {
       "id": "us-washington",
@@ -171,7 +263,13 @@
         "ru": "День рождения Вашингтона",
         "en": "Washington’s Birthday"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "Look at a shop window in February and you may see Presidents’ Day. Look at the federal calendar and you’ll find Washington’s Birthday. The third Monday can never actually fall on February 22, his birthday."
+      ],
+      "texts": [
+        "На февральских витринах в США пишут «День президентов», а в федеральном календаре стоит «День рождения Вашингтона». Забавно, что третий понедельник февраля никогда не выпадает на 22-е, когда он родился."
+      ]
     },
     {
       "id": "us-memorial",
@@ -182,7 +280,13 @@
         "ru": "День памяти",
         "en": "Memorial Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "A small flag beside a headstone is a familiar sight on Memorial Day. On the last Monday in May, Americans remember those who died while serving in the armed forces."
+      ],
+      "texts": [
+        "В последний понедельник мая на военных кладбищах США у надгробий появляются маленькие флаги. В этот день вспоминают тех, кто погиб во время службы."
+      ]
     },
     {
       "id": "us-juneteenth-observed",
@@ -194,7 +298,13 @@
         "en": "Observed · Juneteenth National Independence Day"
       },
       "nonWorking": true,
-      "observedFor": "2027-06-19"
+      "observedFor": "2027-06-19",
+      "textsEn": [
+        "The holiday falls on a weekend (June 19, 2027). Today is the day off for federal staff on a Monday-to-Friday schedule.\n\nThe name folds June and nineteenth into a single word. On that date in 1865, news of emancipation was announced in Galveston, Texas. Families carried the anniversary with them as they moved across the country."
+      ],
+      "texts": [
+        "Праздник выпал на выходной (19.06.2027). Сегодня перенесённый выходной для федеральных служащих с пятидневной рабочей неделей.\n\nНазвание Juneteenth соединяет два английских слова — июнь и девятнадцатое. В этот день в 1865 году в Галвестоне, штат Техас, объявили об освобождении порабощённых людей. Переезжая, семьи увозили с собой и традицию отмечать эту дату."
+      ]
     },
     {
       "id": "us-juneteenth",
@@ -205,7 +315,13 @@
         "ru": "День освобождения от рабства",
         "en": "Juneteenth National Independence Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The name folds June and nineteenth into a single word. On that date in 1865, news of emancipation was announced in Galveston, Texas. Families carried the anniversary with them as they moved across the country."
+      ],
+      "texts": [
+        "Название Juneteenth соединяет два английских слова — июнь и девятнадцатое. В этот день в 1865 году в Галвестоне, штат Техас, объявили об освобождении порабощённых людей. Переезжая, семьи увозили с собой и традицию отмечать эту дату."
+      ]
     },
     {
       "id": "us-independence",
@@ -216,7 +332,13 @@
         "ru": "День независимости",
         "en": "Independence Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "The first firework goes up and everyone on the picnic blanket looks in the same direction. The Fourth of July marks the adoption of the Declaration of Independence in 1776."
+      ],
+      "texts": [
+        "Первый залп салюта — и все на пикнике одновременно поднимают головы. Четвёртого июля в США отмечают принятие Декларации независимости в 1776 году."
+      ]
     },
     {
       "id": "us-independence-observed",
@@ -228,7 +350,13 @@
         "en": "Observed · Independence Day"
       },
       "nonWorking": true,
-      "observedFor": "2027-07-04"
+      "observedFor": "2027-07-04",
+      "textsEn": [
+        "The holiday falls on a weekend (July 4, 2027). Today is the day off for federal staff on a Monday-to-Friday schedule.\n\nThe first firework goes up and everyone on the picnic blanket looks in the same direction. The Fourth of July marks the adoption of the Declaration of Independence in 1776."
+      ],
+      "texts": [
+        "Праздник выпал на выходной (04.07.2027). Сегодня перенесённый выходной для федеральных служащих с пятидневной рабочей неделей.\n\nПервый залп салюта — и все на пикнике одновременно поднимают головы. Четвёртого июля в США отмечают принятие Декларации независимости в 1776 году."
+      ]
     },
     {
       "id": "us-labor",
@@ -239,7 +367,13 @@
         "ru": "День труда",
         "en": "Labor Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "A three-day weekend in September owes a great deal to generations of workers who organised for better conditions. For many families it’s also the last chance to get sand in the car before autumn."
+      ],
+      "texts": [
+        "Сентябрьскими длинными выходными американцы во многом обязаны поколениям людей, боровшихся за лучшие условия труда. А для многих семей это ещё и последний шанс перед осенью привезти с пляжа полный багажник песка."
+      ]
     },
     {
       "id": "us-columbus",
@@ -250,7 +384,13 @@
         "ru": "День Колумба",
         "en": "Columbus Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "Federal calendars call the second Monday in October Columbus Day. In many communities the same date is Indigenous Peoples’ Day, an occasion to learn whose homelands a town was built on."
+      ],
+      "texts": [
+        "В федеральном календаре США второй понедельник октября — День Колумба. Во многих городах в этот же день отмечают День коренных народов и рассказывают, кто жил на этих землях задолго до появления города."
+      ]
     },
     {
       "id": "us-veterans",
@@ -261,7 +401,13 @@
         "ru": "День ветеранов",
         "en": "Veterans Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "November 11 honours people who have served in the US armed forces. The date comes from the armistice that brought fighting on the Western Front to a halt in 1918."
+      ],
+      "texts": [
+        "11 ноября в США чествуют ветеранов вооружённых сил. Дата связана с перемирием 1918 года, когда на Западном фронте Первой мировой прекратились боевые действия."
+      ]
     },
     {
       "id": "us-thanksgiving",
@@ -272,7 +418,15 @@
         "ru": "День благодарения",
         "en": "Thanksgiving Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "Thanksgiving falls on the fourth Thursday in November. The biggest debate at the table may be whether the stuffing should taste exactly like Grandma’s, even though nobody ever wrote down her recipe.",
+        "Some families go round the Thanksgiving table saying what they’re grateful for. If the person you’d name is sitting next to you, you could always tell them before the pie arrives."
+      ],
+      "texts": [
+        "День благодарения приходится на четвёртый четверг ноября. Главный семейный спор за столом — похожа ли начинка для индейки на бабушкину. Рецепт, конечно, никто так и не записал.",
+        "В некоторых семьях за праздничным столом по очереди говорят, за что благодарны. А если тот самый человек сидит рядом, можно сказать ему спасибо ещё до того, как принесут пирог."
+      ]
     },
     {
       "id": "us-christmas-observed",
@@ -284,7 +438,13 @@
         "en": "Observed · Christmas Day"
       },
       "nonWorking": true,
-      "observedFor": "2027-12-25"
+      "observedFor": "2027-12-25",
+      "textsEn": [
+        "The holiday falls on a weekend (December 25, 2027). Today is the day off for federal staff on a Monday-to-Friday schedule.\n\nA string of lights on one porch, a cardboard star in the next window, a whole herd of inflatable reindeer across the road. At Christmas an ordinary walk around the block can turn into a neighbourhood tour."
+      ],
+      "texts": [
+        "Праздник выпал на выходной (25.12.2027). Сегодня перенесённый выходной для федеральных служащих с пятидневной рабочей неделей.\n\nНа одном крыльце гирлянда, в соседнем окне картонная звезда, через дорогу целое стадо надувных оленей. В Рождество обычная прогулка по кварталу превращается в экскурсию."
+      ]
     },
     {
       "id": "us-christmas",
@@ -295,7 +455,15 @@
         "ru": "Рождество",
         "en": "Christmas Day"
       },
-      "nonWorking": true
+      "nonWorking": true,
+      "textsEn": [
+        "A string of lights on one porch, a cardboard star in the next window, a whole herd of inflatable reindeer across the road. At Christmas an ordinary walk around the block can turn into a neighbourhood tour.",
+        "There’s usually one parcel under the tree with far too much sticky tape and a wobbly handwritten label. It’s often the one the grown-ups keep long after the wrapping paper has gone."
+      ],
+      "texts": [
+        "На одном крыльце гирлянда, в соседнем окне картонная звезда, через дорогу целое стадо надувных оленей. В Рождество обычная прогулка по кварталу превращается в экскурсию.",
+        "Под ёлкой обычно лежит один свёрток с огромным количеством скотча и неровной подписью от руки. Именно его взрослые потом хранят дольше всех."
+      ]
     },
     {
       "id": "us-new-year-observed",
@@ -307,7 +475,13 @@
         "en": "Observed · New Year’s Day"
       },
       "nonWorking": true,
-      "observedFor": "2028-01-01"
+      "observedFor": "2028-01-01",
+      "textsEn": [
+        "The holiday falls on a weekend (January 1, 2028). Today is the day off for federal staff on a Monday-to-Friday schedule.\n\nAt midnight in Times Square, thousands of people look up at a descending ball. By breakfast, a much smaller audience is staring at a calendar and wondering where to begin."
+      ],
+      "texts": [
+        "Праздник выпал на выходной (01.01.2028). Сегодня перенесённый выходной для федеральных служащих с пятидневной рабочей неделей.\n\nВ полночь на Таймс-сквер тысячи людей следят за спуском светящегося шара. Утром зрителей у настенного календаря куда меньше, зато вопрос серьёзнее. С чего начать?"
+      ]
     }
   ],
   "observances": [
@@ -320,7 +494,13 @@
         "ru": "Международный день памяти жертв Холокоста",
         "en": "International Holocaust Remembrance Day"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "January 27 marks the liberation of Auschwitz-Birkenau in 1945. Reading a survivor’s account can restore the details behind a name, from a childhood street to the sound of a parent’s voice."
+      ],
+      "texts": [
+        "27 января 1945 года был освобождён лагерь Аушвиц-Биркенау. В воспоминаниях выживших за именами вновь проступают детали жизни — улица детства, голос отца или матери."
+      ]
     },
     {
       "id": "us-nurses",
@@ -331,7 +511,13 @@
         "ru": "Международный день медицинской сестры",
         "en": "International Nurses Day"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "International Nurses Day falls on Florence Nightingale’s birthday. Her skill with statistics helped make patterns of illness visible. A carefully drawn chart could tell a story that pages of numbers could hide."
+      ],
+      "texts": [
+        "Международный день медсестёр отмечают в день рождения Флоренс Найтингейл. Она умела работать со статистикой. На её диаграммах становилось видно то, что легко пропустить на страницах числовых таблиц."
+      ]
     },
     {
       "id": "us-patriot",
@@ -342,7 +528,13 @@
         "ru": "День патриота",
         "en": "Patriot Day"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "At memorials on September 11, names are read aloud one at a time. Each name belongs to someone whose life reached far beyond that morning in 2001."
+      ],
+      "texts": [
+        "На церемониях памяти 11 сентября по одному зачитывают имена погибших. За каждым именем — целая жизнь, о которой так мало говорит одна дата 2001 года."
+      ]
     },
     {
       "id": "us-teachers",
@@ -353,7 +545,13 @@
         "ru": "Всемирный день учителя",
         "en": "World Teachers’ Day"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Think back to a teacher who made a difficult idea click. Chances are you can still picture the drawing, the experiment or the slightly ridiculous example that finally did it."
+      ],
+      "texts": [
+        "Вспомните учителя, с которым сложная тема вдруг стала понятной. Наверняка в памяти всплывёт рисунок на доске, опыт или смешной пример, после которого всё встало на место."
+      ]
     },
     {
       "id": "us-halloween",
@@ -364,7 +562,13 @@
         "ru": "Хэллоуин",
         "en": "Halloween"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Set a bowl of candy by the door and give the smallest visitors a moment. A dinosaur in mittens may need both hands to get a chocolate bar into a pumpkin bucket."
+      ],
+      "texts": [
+        "Поставьте у двери миску со сладостями и дайте самым маленьким гостям время. Динозавру в варежках нужны обе лапы, чтобы переправить шоколадку в ведёрко-тыкву."
+      ]
     },
     {
       "id": "us-holocaust",
@@ -375,7 +579,13 @@
         "ru": "Международный день памяти жертв Холокоста",
         "en": "International Holocaust Remembrance Day"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "January 27 marks the liberation of Auschwitz-Birkenau in 1945. Reading a survivor’s account can restore the details behind a name, from a childhood street to the sound of a parent’s voice."
+      ],
+      "texts": [
+        "27 января 1945 года был освобождён лагерь Аушвиц-Биркенау. В воспоминаниях выживших за именами вновь проступают детали жизни — улица детства, голос отца или матери."
+      ]
     },
     {
       "id": "us-nurses",
@@ -386,7 +596,13 @@
         "ru": "Международный день медицинской сестры",
         "en": "International Nurses Day"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "International Nurses Day falls on Florence Nightingale’s birthday. Her skill with statistics helped make patterns of illness visible. A carefully drawn chart could tell a story that pages of numbers could hide."
+      ],
+      "texts": [
+        "Международный день медсестёр отмечают в день рождения Флоренс Найтингейл. Она умела работать со статистикой. На её диаграммах становилось видно то, что легко пропустить на страницах числовых таблиц."
+      ]
     },
     {
       "id": "us-patriot",
@@ -397,7 +613,13 @@
         "ru": "День патриота",
         "en": "Patriot Day"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "At memorials on September 11, names are read aloud one at a time. Each name belongs to someone whose life reached far beyond that morning in 2001."
+      ],
+      "texts": [
+        "На церемониях памяти 11 сентября по одному зачитывают имена погибших. За каждым именем — целая жизнь, о которой так мало говорит одна дата 2001 года."
+      ]
     },
     {
       "id": "us-teachers",
@@ -408,7 +630,13 @@
         "ru": "Всемирный день учителя",
         "en": "World Teachers’ Day"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Think back to a teacher who made a difficult idea click. Chances are you can still picture the drawing, the experiment or the slightly ridiculous example that finally did it."
+      ],
+      "texts": [
+        "Вспомните учителя, с которым сложная тема вдруг стала понятной. Наверняка в памяти всплывёт рисунок на доске, опыт или смешной пример, после которого всё встало на место."
+      ]
     },
     {
       "id": "us-halloween",
@@ -419,7 +647,13 @@
         "ru": "Хэллоуин",
         "en": "Halloween"
       },
-      "nonWorking": false
+      "nonWorking": false,
+      "textsEn": [
+        "Set a bowl of candy by the door and give the smallest visitors a moment. A dinosaur in mittens may need both hands to get a chocolate bar into a pumpkin bucket."
+      ],
+      "texts": [
+        "Поставьте у двери миску со сладостями и дайте самым маленьким гостям время. Динозавру в варежках нужны обе лапы, чтобы переправить шоколадку в ведёрко-тыкву."
+      ]
     }
   ]
 }
